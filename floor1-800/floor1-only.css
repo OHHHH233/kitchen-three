@@ -1,0 +1,12 @@
+
+.section-navigation { display: none !important; }
+.site-header .brand .version { display: inline-flex; }
+.site-header nav a[href="#space"] { display: none; }
+#annotation-toolbar, #annotation-editor, #model-annotations, #shared-annotations { display: none !important; }
+#floor2-tile-group-controls, .tile-type-switch { display: none !important; }
+.layout-section, .measurement-section, .cutting-section { scroll-margin-top: 76px; }
+.site-footer span:first-child { font-weight: 600; }
+@media (max-width: 650px) {
+  .site-header nav { gap: 10px; }
+  .site-header nav a { padding-inline: 8px; }
+}
