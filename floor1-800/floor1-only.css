@@ -2,7 +2,7 @@
 .section-navigation { display: none !important; }
 .site-header .brand .version { display: inline-flex; }
 .site-header nav a[href="#space"] { display: none; }
-#annotation-toolbar, #annotation-editor, #model-annotations, #shared-annotations { display: none !important; }
+#annotation-toolbar, #annotation-editor, #shared-annotations { display: none !important; }
 #floor2-tile-group-controls, .tile-type-switch { display: none !important; }
 .layout-section, .measurement-section, .cutting-section { scroll-margin-top: 76px; }
 .site-footer span:first-child { font-weight: 600; }
