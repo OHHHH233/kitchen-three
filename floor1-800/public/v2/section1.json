@@ -2,9 +2,9 @@
   "version": "2.0",
   "section": "板块一",
   "source": "K:\\家装修\\厨房+二楼装修_v2.blend",
-  "sourceModifiedAt": "2026-12-16T21:16:13.480721+08:00",
-  "sourceSha256": "792a12117b1b12f942d245a32c70625e8551eb0bf3fa6a877c79a91ac36915e3",
-  "exportedAt": "2026-12-16T21:16:56.622667+08:00",
+  "sourceModifiedAt": "2026-12-16T21:40:48.578554+08:00",
+  "sourceSha256": "0555ee038a8064f8bdcbee6d1f0f96292308b332cd53968a73752a86b0339009",
+  "exportedAt": "2026-12-16T21:41:26.744039+08:00",
   "unit": "m",
   "displayUnit": "mm",
   "unitScale": 1.0,
@@ -2200,6 +2200,26 @@
   "modelCompressedFile": "section1.glb.gz",
   "modelDownloadSizeBytes": 27982,
   "dimensions": [
+    {
+      "id": "硬装尺寸.001",
+      "label": "硬装尺寸.001",
+      "axis": "X",
+      "value": 0.6000007321432762,
+      "endpoints": [
+        [
+          0.03518962860107422,
+          -5.6893720626831055,
+          -0.6978873610496521
+        ],
+        [
+          0.6351903676986694,
+          -5.6893720626831055,
+          -0.6978873014450073
+        ]
+      ],
+      "source": "Blender 局部 Y 轴",
+      "fixed": false
+    },
     {
       "id": "硬装尺寸.001「固定尺寸」",
       "label": "硬装尺寸.001「固定尺寸」",
@@ -15021,7 +15041,7 @@
     }
   ],
   "checks": {
-    "rulerCount": 12,
+    "rulerCount": 13,
     "faceCount": 95,
     "sourceFaceCount": 101,
     "hiddenTopologySeams": 6,
