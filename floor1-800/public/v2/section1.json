@@ -2,9 +2,9 @@
   "version": "2.0",
   "section": "板块一",
   "source": "K:\\家装修\\厨房+二楼装修_v2.blend",
-  "sourceModifiedAt": "2026-12-16T20:51:59.056609+08:00",
-  "sourceSha256": "566f0426a10479acf2e07488405422a86a167ca0eb0edd6d039f45db297fd077",
-  "exportedAt": "2026-12-16T21:06:58.004723+08:00",
+  "sourceModifiedAt": "2026-12-16T21:16:13.480721+08:00",
+  "sourceSha256": "792a12117b1b12f942d245a32c70625e8551eb0bf3fa6a877c79a91ac36915e3",
+  "exportedAt": "2026-12-16T21:16:56.622667+08:00",
   "unit": "m",
   "displayUnit": "mm",
   "unitScale": 1.0,
@@ -2196,9 +2196,9 @@
     }
   },
   "modelFile": "section1.glb",
-  "modelFileSizeBytes": 133584,
+  "modelFileSizeBytes": 132524,
   "modelCompressedFile": "section1.glb.gz",
-  "modelDownloadSizeBytes": 28287,
+  "modelDownloadSizeBytes": 27982,
   "dimensions": [
     {
       "id": "硬装尺寸.001「固定尺寸」",
@@ -2284,10 +2284,10 @@
       "id": "硬装尺寸.005",
       "label": "硬装尺寸.005",
       "axis": "X",
-      "value": 2.599999402119505,
+      "value": 2.999999841054286,
       "endpoints": [
         [
-          -1.9648091793060303,
+          -2.364809513092041,
           -6.238018989562988,
           1.7521134614944458
         ],
@@ -2295,26 +2295,6 @@
           0.6351902484893799,
           -6.238018989562988,
           1.7521132230758667
-        ]
-      ],
-      "source": "Blender 局部 Y 轴",
-      "fixed": false
-    },
-    {
-      "id": "硬装尺寸.006",
-      "label": "硬装尺寸.006",
-      "axis": "X",
-      "value": 1.2999999303084135,
-      "endpoints": [
-        [
-          -0.8648102283477783,
-          -5.889373779296875,
-          1.202113151550293
-        ],
-        [
-          0.43518972396850586,
-          -5.889373779296875,
-          1.202113151550293
         ]
       ],
       "source": "Blender 局部 Y 轴",
@@ -2424,10 +2404,10 @@
       "id": "硬装尺寸.013",
       "label": "硬装尺寸.013",
       "axis": "X",
-      "value": 0.9042092398246722,
+      "value": 1.0000008344646805,
       "endpoints": [
         [
-          -0.8690191507339478,
+          -0.9648107290267944,
           -5.889372825622559,
           -0.6978873610496521
         ],
@@ -15041,7 +15021,7 @@
     }
   ],
   "checks": {
-    "rulerCount": 13,
+    "rulerCount": 12,
     "faceCount": 95,
     "sourceFaceCount": 101,
     "hiddenTopologySeams": 6,
