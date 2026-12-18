@@ -2,7 +2,7 @@
 // Adding a control to one section cannot make it appear in another section.
 const common = ['dimensions', 'edges', '3d', 'top', 'reset'];
 export const SECTION_CONTROLS = Object.freeze({
-  1: Object.freeze([...common, 'ceiling', 'sockets', 'wallOpacity', 'tileOverlay']),
+  1: Object.freeze([...common, 'ceiling', 'sockets', 'wallOpacity', 'tileOverlay', 'tilingAreas']),
   2: Object.freeze([...common, 'zones', 'wallOpacity', 'cabinetOpacity', 'cabinetView', 'wallCabinetView']),
   3: Object.freeze([...common, 'sockets', 'wallOpacity', 'tileSpecs']),
 });

@@ -4,9 +4,13 @@
 .site-header nav a[href="#space"] { display: none; }
 #annotation-toolbar, #annotation-editor, #shared-annotations { display: none !important; }
 #floor2-tile-group-controls, .tile-type-switch { display: none !important; }
+#tiling-area-labels { position: absolute; inset: 0; z-index: 4; pointer-events: none; overflow: hidden; }
+.tiling-area-label { position: absolute; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 7px; max-width: min(260px, 70vw); padding: 6px 9px; border: 1px solid rgba(50, 50, 50, .20); border-radius: 8px; background: rgba(255, 255, 255, .90); color: #323232; font-size: 12px; line-height: 1.25; white-space: nowrap; box-shadow: 0 2px 8px rgba(30, 30, 30, .12); }
+.tiling-area-swatch { width: 11px; height: 11px; flex: 0 0 11px; border-radius: 50%; background: var(--area-color); box-shadow: 0 0 0 1px rgba(50, 50, 50, .18); }
 .layout-section, .measurement-section, .cutting-section { scroll-margin-top: 76px; }
 .site-footer span:first-child { font-weight: 600; }
 @media (max-width: 650px) {
   .site-header nav { gap: 10px; }
   .site-header nav a { padding-inline: 8px; }
+  .tiling-area-label { max-width: 190px; padding: 5px 7px; font-size: 10px; }
 }
