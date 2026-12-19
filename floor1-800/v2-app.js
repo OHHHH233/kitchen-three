@@ -1,25 +1,25 @@
-import {syncDisplayControls,isWallObject} from './display-controls.js?v=1.35';
-import {loadCompressedGltf} from './model-loader.js?v=1.35';
-import {createSocketOutline} from './socket-outline.js?v=1.35';
-import {isSocketObject,socketEdgeStyle} from './socket-highlight.js?v=1.35';
+import {syncDisplayControls,isWallObject} from './display-controls.js?v=1.36';
+import {loadCompressedGltf} from './model-loader.js?v=1.36';
+import {createSocketOutline} from './socket-outline.js?v=1.36';
+import {isSocketObject,socketEdgeStyle} from './socket-highlight.js?v=1.36';
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
-import {bindTapToZoom,tapFocusFrame} from './tap-zoom.js?v=1.35';
-import {mm,areaM2,drawingBounds,scheduleCsv,dimensionVisible,validateSection} from './v2-math.js?v=1.35';
-import {tileSurfaceEdges,keepTileEdge,mergeTileFacesForDisplay} from './tile-edges.js?v=1.35';
-import {dedupeTopViewDimensions} from './scene-math.js?v=1.35';
-import {surfaceDepth,outlineMaterial,fitDepthRange} from './render-depth.js?v=1.35';
-import {tilePresentation,TILE_FOCUS_OBJECT} from './tile-presentation.js?v=1.35';
-import {tileUV,hatchTexture,gradientTexture,CEILING_COLORS} from './tile-gradient.js?v=1.35';
-import {cabinetMaterial,studioEnvironment} from './cabinet-materials.js?v=1.35';
-import {cuttingOutline,stockRemainderPath} from './cutting-geometry.js?v=1.35';
+import {bindTapToZoom,tapFocusFrame} from './tap-zoom.js?v=1.36';
+import {mm,areaM2,drawingBounds,scheduleCsv,dimensionVisible,validateSection} from './v2-math.js?v=1.36';
+import {tileSurfaceEdges,keepTileEdge,mergeTileFacesForDisplay} from './tile-edges.js?v=1.36';
+import {dedupeTopViewDimensions} from './scene-math.js?v=1.36';
+import {surfaceDepth,outlineMaterial,fitDepthRange} from './render-depth.js?v=1.36';
+import {tilePresentation,TILE_FOCUS_OBJECT} from './tile-presentation.js?v=1.36';
+import {tileUV,hatchTexture,gradientTexture,CEILING_COLORS} from './tile-gradient.js?v=1.36';
+import {cabinetMaterial,studioEnvironment} from './cabinet-materials.js?v=1.36';
+import {cuttingOutline,stockRemainderPath} from './cutting-geometry.js?v=1.36';
 
 const $=s=>document.querySelector(s), ns='http://www.w3.org/2000/svg';
-const releaseVersion='1.35';
+const releaseVersion='1.36';
 const isHostedRelease=document.documentElement.dataset.release==='github'||/(?:^|\.)github\.io$/i.test(location.hostname);
 document.documentElement.classList.toggle('github-release',isHostedRelease);
-const state={section:1,cabinetVisible:true,wallCabinetVisible:true,cabinetDimensions:true,wallCabinetDimensions:true,cabinetDoorsVisible:false,wallCabinetDoorsVisible:false,cabinetTransparency:70,floor2HardVisible:true,floor2SoftVisible:false,floor2Transparency:0,floor2TileType:'1200',view:'3d',perspectivePreset:null,direction:'front',edges:true,socketHighlights:{1:true,3:true},dimensions:true,tileFocus:true,tileOverlayVisible:false,tilingAreasVisible:true,ceilingVisible:false,contextTransparency:0,baseTransparency:0,tileTransparency:0,selectedRuler:null,selectedTile:null,surface:null};
+const state={section:1,cabinetVisible:true,wallCabinetVisible:true,cabinetDimensions:true,wallCabinetDimensions:true,cabinetDoorsVisible:false,wallCabinetDoorsVisible:false,cabinetTransparency:70,floor2HardVisible:true,floor2SoftVisible:false,floor2Transparency:0,floor2TileType:'1200',view:'3d',perspectivePreset:null,direction:'front',edges:true,socketHighlights:{1:true,3:true},dimensions:true,tileFocus:true,tileOverlayVisible:false,tilingAreasVisible:false,ceilingVisible:false,contextTransparency:0,baseTransparency:0,tileTransparency:0,selectedRuler:null,selectedTile:null,surface:null};
 let data,section1Dimensions,section1Surfaces,renderer,controls,camera,model,modelBounds,cameraPresets={},offset,previewRenderer,previewCamera;
 const scene=new THREE.Scene(),root=new THREE.Group(),tileRoot=new THREE.Group(),tilingAreaRoot=new THREE.Group();
 scene.background=new THREE.Color(0xf5f7fa);scene.add(root,tileRoot,tilingAreaRoot);
@@ -44,6 +44,26 @@ function addTilingAreaGeometry(){
     mesh.userData.regionId=region.id;
     tilingAreaRoot.add(mesh);
   }
+}
+function populateFirstFloorPlanSelector(surfaces){
+  const select=$('#surface-select');
+  const groups=new Map();
+  for(const surface of surfaces){
+    const name=surface.planGroupName||surface.name;
+    if(!groups.has(name)){
+      const group=document.createElement('optgroup');
+      group.label=name;
+      groups.set(name,group);
+    }
+    const option=document.createElement('option');
+    option.value=surface.id;
+    option.textContent=`${surface.name}（${surface.tiles.length}块）`;
+    groups.get(name).append(option);
+  }
+  select.replaceChildren(...groups.values());
+  select.hidden=surfaces.length<2;
+  const label=document.querySelector('.surface-label');
+  if(label)label.hidden=surfaces.length<2;
 }
 function renderTilingAreaLabels(){
   const host=$('#tiling-area-labels');
@@ -695,7 +715,7 @@ function setSection(section){
   $('#surface-select').hidden=section===3;
   $('.tile-type-switch').hidden=section!==3;
   document.querySelectorAll('button[data-section]').forEach(button=>{const active=Number(button.dataset.section)===section;button.classList.toggle('active',active);if(active)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');});
-  document.title=`O.家庭装修 V.1.35 · ${section===1?'一楼硬装':section===2?'厨房橱柜、吊柜':'二楼硬装'}`;
+  document.title=`O.家庭装修 V.1.36 · ${section===1?'一楼硬装':section===2?'厨房橱柜、吊柜':'二楼硬装'}`;
   $('#layout').hidden=section===2;document.querySelector('nav a[href="#layout"]').hidden=section===2;$('#original-cutting').hidden=section===2;
   if(section===3)selectFloor2TileType('1200');else if(section===1)selectSurface('floor');
   $('#layout-title').textContent=section===3?`二楼瓷砖铺贴平面图 · ${floor2TileLabel(state.floor2TileType)}`:'铺贴排版平面图';$('#layout .section-heading .eyebrow').textContent=section===3?'03 / 独立排版图':'02 / 独立排版图';
@@ -705,7 +725,7 @@ function setSection(section){
   $('#measurement-title').textContent=section===1?'硬装尺寸':section===2?'橱柜吊柜尺寸':'二楼尺寸';
   $('#measurements .section-description').textContent=section===3&&!data.floor2Dimensions?.length?'二楼集合中没有单独的尺寸标尺。':`以下为源工程中的${sectionLabel}标尺；点击一行在模型中高亮。顶视只显示 X、Y 方向且不小于 100 mm 的尺寸。`;
   $('#model-canvas').setAttribute('aria-label',section===1?'一楼硬装三维视图':section===2?'橱柜吊柜区与一楼硬装三维视图':'二楼模型三维视图');
-  document.querySelector('.site-footer>span').textContent='O.家庭装修 / 一楼专用版 · V.1.35';
+  document.querySelector('.site-footer>span').textContent='O.家庭装修 / 一楼专用版 · V.1.36';
   const url=new URL(location);if(section===1)url.searchParams.delete('section');else url.searchParams.set('section',section);history.replaceState(null,'',url);
   applyPresentation();renderModelLabels();renderRulerTable();frameCamera();updateThumbnail();
 }
@@ -743,7 +763,7 @@ async function boot(){
   try{
     const dataUrl=`./public/v2/section1.json${isHostedRelease?`?v=${releaseVersion}`:''}`;
     const response=await fetch(dataUrl,{cache:isHostedRelease?'force-cache':'no-store'});if(!response.ok)throw Error(`尺寸数据读取失败：HTTP ${response.status}`);data=validateSection(await response.json());section1Dimensions=data.dimensions;
-    $('#surface-select').replaceChildren(...data.surfaces.map(s=>{const o=document.createElement('option');o.value=s.id;o.textContent=`${s.name}（${s.tiles.length}）`;return o;}));
+    populateFirstFloorPlanSelector(data.surfaces);
     $('#layout-counts').replaceChildren(...data.tileObjects.map(o=>{const s=document.createElement('span');s.textContent=`${o.nominalMm.join(' × ')} · ${o.tileCount??o.faceCount} 块面`;return s;}));
     section1Surfaces=data.surfaces;bindEvents();selectSurface('floor');renderRulerTable();document.body.dataset.ready='section1';
     await setupModel();await loadAnnotations();const requestedSection=Number(new URLSearchParams(location.search).get('section'));setSection(1);

@@ -79,7 +79,7 @@
 .layout-workspace .drawing-host { padding: 14px; }
 .layout-toolbar { gap: 16px; padding: 18px; }
 .layout-toolbar > #surface-spec { max-width: 560px; }
-.layout-toolbar .surface-label { display: none !important; }
+
 .drawing-controls > button[aria-label] {
   width: 42px;
   min-width: 42px;
