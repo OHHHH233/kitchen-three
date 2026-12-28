@@ -14,3 +14,45 @@
   .site-header nav a { padding-inline: 8px; }
   .tiling-area-label { max-width: 190px; padding: 5px 7px; font-size: 10px; }
 }
+#global-dimension-control {display:none!important}
+#layers {margin:0 0 14px;border:1px solid #dadfe5;border-radius:16px;background:white;padding:4px 16px;font-size:15px}
+.layer-row {display:grid;grid-template-columns:2fr repeat(3,1fr) 72px;align-items:center;gap:6px;min-height:48px}
+.layer-row+.layer-row {border-top:1px solid #edf0f3}
+.layer-row strong {border-left:4px solid #8999a7;padding-left:10px}
+.layer-row:nth-child(2) strong {border-color:#3882b8}
+.layer-row:nth-child(3) strong {border-color:#c07f31}
+.layer-row label {display:flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;min-height:42px}
+.layer-row input {width:17px;height:17px;accent-color:#1768aa;margin:0}
+.layer-row label:has(:disabled) {opacity:.45}
+#layers button,#group-tabs button {background:#edf4fa;border:0;color:#135f99;font-weight:600;border-radius:9px;padding:9px 10px;cursor:pointer}
+#layers button:hover,#group-tabs button[aria-pressed=true]{background:#185f97;color:white}
+#group-tabs {display:flex;gap:8px;margin:12px 0}
+#layers[data-empty=true]::after {content:"请选择模型或尺寸";display:block;color:#87540c;padding:8px 0}
+#measurements td:nth-child(3){font-weight:700;font-variant-numeric:tabular-nums}
+@media(max-width:650px){
+ #layers{padding:2px 6px;font-size:12px}
+ .layer-row{grid-template-columns:1.85fr repeat(3,1fr) 40px;gap:1px;min-height:44px}
+ .layer-row strong{padding-left:4px;border-width:3px}
+ .layer-row label{gap:3px}
+ .layer-row input{width:15px;height:15px}
+ #layers button{padding:10px 2px;font-size:12px}
+ #group-tabs button{font-size:13px}
+}
+@media screen {
+ #measurements {display:block!important}
+ #measurements table{min-width:0;width:100%}
+ #measurements .table-scroll{max-height:440px;overflow:auto}
+ #measurements th{position:sticky;top:0;background:#f4f6f8}
+ .site-header nav a[href="#measurements"]{display:inline-flex!important}
+ .model-annotations .model-label:not(.selected){background:#fff;font-weight:600}
+ .model-annotations .model-label.fixed-dimension:not(.selected){background:#fff1f1;color:#b12732}
+ @media(max-width:650px){
+ #measurements :is(th,td):last-child{display:none}
+ #measurements :is(th,td){padding:10px 5px;font-size:12px;white-space:normal}
+ }
+}
+@media(max-width:650px){
+ .model-annotations .model-label{font-size:11px;padding:2px 3px;line-height:1.25;border-radius:4px}
+ .model-annotations .model-label::after{content:none}
+}
+.model-annotations .model-label{box-shadow:0 0 0 1px #516a821a}

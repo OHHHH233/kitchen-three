@@ -1,25 +1,25 @@
-import {syncDisplayControls,isWallObject} from './display-controls.js?v=1.36';
-import {loadCompressedGltf} from './model-loader.js?v=1.36';
-import {createSocketOutline} from './socket-outline.js?v=1.36';
-import {isSocketObject,socketEdgeStyle} from './socket-highlight.js?v=1.36';
+import {syncDisplayControls,isWallObject} from './display-controls.js?v=1.37';
+import {loadCompressedGltf} from './model-loader.js?v=1.37';
+import {createSocketOutline} from './socket-outline.js?v=1.37';
+import {isSocketObject,socketEdgeStyle} from './socket-highlight.js?v=1.37';
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
-import {bindTapToZoom,tapFocusFrame} from './tap-zoom.js?v=1.36';
-import {mm,areaM2,drawingBounds,scheduleCsv,dimensionVisible,validateSection} from './v2-math.js?v=1.36';
-import {tileSurfaceEdges,keepTileEdge,mergeTileFacesForDisplay} from './tile-edges.js?v=1.36';
-import {dedupeTopViewDimensions} from './scene-math.js?v=1.36';
-import {surfaceDepth,outlineMaterial,fitDepthRange} from './render-depth.js?v=1.36';
-import {tilePresentation,TILE_FOCUS_OBJECT} from './tile-presentation.js?v=1.36';
-import {tileUV,hatchTexture,gradientTexture,CEILING_COLORS} from './tile-gradient.js?v=1.36';
-import {cabinetMaterial,studioEnvironment} from './cabinet-materials.js?v=1.36';
-import {cuttingOutline,stockRemainderPath} from './cutting-geometry.js?v=1.36';
+import {bindTapToZoom,tapFocusFrame} from './tap-zoom.js?v=1.37';
+import {mm,areaM2,drawingBounds,scheduleCsv,dimensionVisible,validateSection} from './v2-math.js?v=1.37';
+import {tileSurfaceEdges,keepTileEdge,mergeTileFacesForDisplay} from './tile-edges.js?v=1.37';
+import {dedupeTopViewDimensions} from './scene-math.js?v=1.37';
+import {surfaceDepth,outlineMaterial,fitDepthRange} from './render-depth.js?v=1.37';
+import {tilePresentation,TILE_FOCUS_OBJECT} from './tile-presentation.js?v=1.37';
+import {tileUV,hatchTexture,gradientTexture,CEILING_COLORS} from './tile-gradient.js?v=1.37';
+import {cabinetMaterial,studioEnvironment} from './cabinet-materials.js?v=1.37';
+import {cuttingOutline,stockRemainderPath} from './cutting-geometry.js?v=1.37';
 
 const $=s=>document.querySelector(s), ns='http://www.w3.org/2000/svg';
-const releaseVersion='1.36';
+const releaseVersion='1.37';
 const isHostedRelease=document.documentElement.dataset.release==='github'||/(?:^|\.)github\.io$/i.test(location.hostname);
 document.documentElement.classList.toggle('github-release',isHostedRelease);
-const state={section:1,cabinetVisible:true,wallCabinetVisible:true,cabinetDimensions:true,wallCabinetDimensions:true,cabinetDoorsVisible:false,wallCabinetDoorsVisible:false,cabinetTransparency:70,floor2HardVisible:true,floor2SoftVisible:false,floor2Transparency:0,floor2TileType:'1200',view:'3d',perspectivePreset:null,direction:'front',edges:true,socketHighlights:{1:true,3:true},dimensions:true,tileFocus:true,tileOverlayVisible:false,tilingAreasVisible:false,ceilingVisible:false,contextTransparency:0,baseTransparency:0,tileTransparency:0,selectedRuler:null,selectedTile:null,surface:null};
+const state={section:1,hardVisible:true,hardDimensions:true,cabinetVisible:false,wallCabinetVisible:false,cabinetDimensions:false,wallCabinetDimensions:false,cabinetDoorsVisible:false,wallCabinetDoorsVisible:false,cabinetTransparency:70,floor2HardVisible:true,floor2SoftVisible:false,floor2Transparency:0,floor2TileType:'1200',view:'3d',perspectivePreset:null,direction:'front',edges:true,socketHighlights:{1:false,3:true},dimensions:true,tileFocus:true,tileOverlayVisible:false,tilingAreasVisible:false,ceilingVisible:false,contextTransparency:0,baseTransparency:0,tileTransparency:0,selectedRuler:null,selectedTile:null,surface:null};
 let data,section1Dimensions,section1Surfaces,renderer,controls,camera,model,modelBounds,cameraPresets={},offset,previewRenderer,previewCamera;
 const scene=new THREE.Scene(),root=new THREE.Group(),tileRoot=new THREE.Group(),tilingAreaRoot=new THREE.Group();
 scene.background=new THREE.Color(0xf5f7fa);scene.add(root,tileRoot,tilingAreaRoot);
@@ -180,8 +180,105 @@ function placeAnnotationAt(event){
   const position=object.worldToLocal(hit.point.clone()).toArray(),point={objectName,position},item=annotationEditingId?sharedAnnotations.find(entry=>entry.id===annotationEditingId):null;
   annotationPlacement=false;renderer.domElement.classList.remove('placing-annotation');$('#annotation-mode').setAttribute('aria-pressed','false');$('#annotation-mode').textContent='＋ 标注';openAnnotationEditor(item,point,event.clientX,event.clientY);$('#annotation-text').focus();
 }
-function sectionDimensions(section){return section===1?section1Dimensions:section===2?[...data.section2.dimensions.map(d=>({...d,zone:'cabinet'})),...data.section3.dimensions.map(d=>({...d,zone:'wall-cabinet'}))]:(data.floor2Dimensions||[]);}
-function visibleDimensions(){if(!state.dimensions)return [];return state.section===1?data.dimensions:state.section===2?data.dimensions.filter(d=>d.zone==='cabinet'?state.cabinetDimensions:state.wallCabinetDimensions):data.dimensions;}
+function sectionDimensions(section){return section===1?[...section1Dimensions,...sectionDimensions(2)]:section===2?[...data.section2.dimensions.map(d=>({...d,zone:'cabinet'})),...data.section3.dimensions.map(d=>({...d,zone:'wall-cabinet'}))]:(data.floor2Dimensions||[]);}
+const groups=[
+  {name:'板块一 · 硬装',model:'hardVisible',dim:'hardDimensions',ids:['hard-visible','hard-dimensions']},
+  {name:'板块二 · 地柜',model:'cabinetVisible',dim:'cabinetDimensions',door:'cabinetDoorsVisible',ids:['cabinet-visible','cabinet-dimensions','cabinet-doors']},
+  {name:'板块三 · 吊柜',model:'wallCabinetVisible',dim:'wallCabinetDimensions',door:'wallCabinetDoorsVisible',ids:['wall-cabinet-visible','wall-cabinet-dimensions','wall-cabinet-doors']}
+];
+let activeGroup=0;
+const groupOf=d=>d.zone==='cabinet'?1:d.zone==='wall-cabinet'?2:0;
+const groupRows=()=>data.dimensions.filter(d=>groupOf(d)===activeGroup);
+function visibleDimensions(){
+  return data.dimensions.filter(d=>state[groups[groupOf(d)].dim]);
+}
+function syncLayers(){
+  groups.forEach(g=>{
+    g.ids.forEach((id,i)=>$('#'+id).checked=state[[g.model,g.dim,g.door][i]]);
+    if(g.door)$('#'+g.ids[2]).disabled=!state[g.model];
+  });
+  state.dimensions=groups.some(g=>state[g.dim]);
+  $('#dimension-toggle').checked = state.dimensions;
+  $('#layers').dataset.empty=String(!groups.some(g=>state[g.model])&&!state.dimensions&&!state.socketHighlights[1]&&!state.tileOverlayVisible&&!state.ceilingVisible&&!state.tilingAreasVisible);
+}
+function showGroup(index,solo){
+  activeGroup=index;
+  groups.forEach((g,i)=>{
+    state[g.dim]=i===index;
+    if(solo||i===index)state[g.model]=i===index;
+  });
+  if(solo){
+    state.tileOverlayVisible=state.ceilingVisible=state.tilingAreasVisible=false;
+    $('#tiling-area-toggle').checked=false;
+  }
+  state.dimensions=true;
+}
+function syncSchedule(){
+  $('#measurement-title').textContent=groups[activeGroup].name+'尺寸';
+  $('#measurements .section-description').textContent='点击标尺回到模型并高亮。红色为固定预留尺寸，顶视仅显示不小于 100 mm 的 X、Y 方向尺寸。';
+  [...$('#group-tabs').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===activeGroup));
+}
+function bindLayers(){
+  const refresh=()=>{
+    state.selectedRuler=null;
+    applyPresentation();renderModelLabels();renderRulerTable();frameCamera();
+  };
+  groups.forEach((g,i)=>{
+    const row=document.createElement('div');
+    row.className='layer-row';
+    row.innerHTML='<strong>'+g.name+'</strong>';
+    ['模型','尺寸','柜门'].forEach((title,j)=>{
+      const label=document.createElement('label');
+      const key=[g.model,g.dim,g.door][j];
+      if(key){
+        const input=$('#'+g.ids[j])||document.createElement('input');
+        input.id=g.ids[j];input.type='checkbox';
+        input.setAttribute('aria-label',g.name+title);
+        label.append(input,title);
+        input.addEventListener('change',()=>{
+          state[key]=input.checked;
+          if(input.checked)activeGroup=i;
+          refresh();
+        });
+      }else label.textContent='—';
+      row.append(label);
+    });
+    const solo=document.createElement('button');
+    solo.textContent='单看';solo.setAttribute('aria-label','单看'+g.name);
+    solo.onclick=()=>{showGroup(i,true);refresh();};
+    row.append(solo);$('#layers').append(row);
+    const tab=document.createElement('button');
+    tab.textContent=g.name.slice(-2)+' '+[section1Dimensions,data.section2.dimensions,data.section3.dimensions][i].length;
+    tab.onclick=()=>{activeGroup=i;renderRulerTable();};
+    $('#group-tabs').append(tab);
+  });
+}
+
+
+// Keep the source ruler in place. Only move its text when another label
+// occupies the same screen space, then connect it to the measured midpoint.
+function positionDimension(p,entry,occupied,width,height){
+  const {button,inlineRotation}=entry;
+  const a=(inlineRotation||0)*Math.PI/180;
+  const w=Math.abs(Math.cos(a))*button.offsetWidth+Math.abs(Math.sin(a))*button.offsetHeight;
+  const h=Math.abs(Math.sin(a))*button.offsetWidth+Math.abs(Math.cos(a))*button.offsetHeight;
+  if(p.x<0||p.y<0||p.x>width||p.y>height)return false;
+  const startX=p.x,startY=p.y;
+  const x0=Math.max(w/2+3,Math.min(width-w/2-3,p.x));
+  const y0=Math.max(h/2+3,Math.min(height-h/2-3,p.y));
+  for(let step=0;step<height/6;step++){
+    for(const sign of step?[1,-1]:[1]){
+      const y=y0+step*sign*6;
+      if(y<h/2+2||y>height-h/2-2)continue;
+      if(occupied.some(r=>Math.abs(y-r.y)<(h+r.h)/2+3&&Math.abs(x0-r.x)<(w+r.w)/2+3))continue;
+      occupied.push({x:x0,y,w,h});
+      p.x=x0;p.y=y;
+      return Math.hypot(p.x-startX,p.y-startY)>2;
+    }
+  }
+  return false;
+}
+
 function formatLoadTime(seconds){const total=Math.max(1,Math.ceil(seconds));return total<60?`${total} 秒`:`${Math.floor(total/60)} 分 ${total%60} 秒`;}
 function isRenderableMesh(mesh){
   const position=mesh.geometry?.getAttribute?.('position');
@@ -246,9 +343,11 @@ async function setupModel(){
   model.traverse(o=>{
     if(o.isLight){o.userData.floor2Light=data.floor2LightObjects?.includes(o.name)||false;o.visible=false;return;}
     if(!o.isMesh)return;const name=sourceName(o),secondFloor=data.floor2Objects?.includes(name);o.userData.section=secondFloor?3:data.section2Objects.includes(name)||data.section3Objects.includes(name)?2:1;o.userData.floor2Soft=data.floor2SoftObjects?.includes(name)||false;o.userData.cabinetZone=o.userData.section===2?(data.section2Objects.includes(name)?'cabinet':'wall-cabinet'):null;o.userData.cabinetDoor=(data.section2Objects.includes(name)&&name.includes('橱柜柜门'))||(data.section3Objects.includes(name)&&name.includes('吊柜柜门'));const stair=name.includes('楼梯'),rank=Math.max(0,data.objects.indexOf(name));
-    o.material=(Array.isArray(o.material)?o.material:[o.material]).map(original=>o.userData.section===2?cabinetMaterial(original,rank,data.objects.length):new THREE.MeshStandardMaterial({
-      color:stair?0xc4cfdb:0xe5e9ed,roughness:.85,side:THREE.DoubleSide,
-      ...surfaceDepth('hard',rank,data.objects.length),forceSinglePass:true}));
+    o.material=(Array.isArray(o.material)?o.material:[o.material]).map(original=>{
+      const material=cabinetMaterial(original,rank,data.objects.length);
+      if(!original.name)material.color.setRGB(.8,.8,.8);
+      return material;
+    });
     o.userData.socket=isSocketObject(name)||isSocketObject(o.name);o.renderOrder=rank;
     if(o.material.length===1)o.material=o.material[0];
     meshEntries.push({mesh:o,name,materials:Array.isArray(o.material)?o.material:[o.material]});
@@ -310,17 +409,20 @@ function applyPresentation(){
     const sourceTileGroup=Object.entries(data.floor2TileGroups||{}).find(([,names])=>names.includes(entry.name))?.[0];
     const secondFloorTileObject=Boolean(sourceTileGroup);
     const tileTypeVisible=!secondFloorTileObject||sourceTileGroup===state.floor2TileType;
-    const visible=secondFloor?entry.mesh.userData.section===3&&tileTypeVisible&&(entry.mesh.userData.floor2Soft?state.floor2SoftVisible:state.floor2HardVisible):state.section===2?entry.mesh.userData.section<=2&&zoneVisible:entry.mesh.userData.section===1;
+    const visible=secondFloor?entry.mesh.userData.section===3&&tileTypeVisible&&(entry.mesh.userData.floor2Soft?state.floor2SoftVisible:state.floor2HardVisible):entry.mesh.userData.socket || (zone ? zoneVisible : state.hardVisible);
     // The tile overlay is the authoritative colored surface in 3D/top views.
     // Hiding its coplanar source mesh prevents depth fighting and keeps all four
     // floor/wall specification groups equally visible when their group is active.
     entry.mesh.visible=visible&&(!entry.mesh.userData.socket||Boolean(state.socketHighlights[state.section]))&&!entry.mesh.userData.invalidGeometry&&(!entry.mesh.userData.cabinetDoor||doorsVisible)&&!(secondFloorTileObject&&tileOverlayView);
-    const foreground=Boolean(zone)&&context;
-    const cabinetOpacity=1-state.cabinetTransparency/100;
-    const background=state.section===2&&entry.mesh.userData.section===1;
-    const style=foreground?{color:0xc5d6e9,opacity:cabinetOpacity,transparent:cabinetOpacity<1,depthWrite:cabinetOpacity===1}:background||isWallObject(entry.name)?tilePresentation({view:'3d',focus:true,contextTransparency:transparency,kind:'hard'}):tilePresentation({view:state.view,focus:false,contextTransparency:0,kind:'hard',door:entry.name.includes('门')});
-    const socketObject=entry.mesh.userData.socket;
-    if(entry.name!=='一楼厨房门'){const materials=entry.materials;for(const m of materials){m.color.setHex(socketObject?0x101010:!focus&&entry.name.includes('楼梯')?0xc4cfdb:style.color);m.opacity=style.opacity;m.transparent=style.transparent;m.depthWrite=style.depthWrite;m.needsUpdate=true;}}
+    if(entry.name!=='一楼厨房门' && isWallObject(entry.name)){
+      const style=tilePresentation({view:'3d',focus:true,contextTransparency:transparency,kind:'hard'});
+      for(const m of entry.materials){
+        m.opacity=style.opacity;
+        m.transparent=style.transparent;
+        m.depthWrite=style.depthWrite;
+        m.needsUpdate=true;
+      }
+    }
   }
   ensureVisibleEdges();
   model?.traverse(o=>{if(o.isLight&&o.userData.floor2Light)o.visible=secondFloor&&state.floor2HardVisible;});
@@ -350,7 +452,7 @@ function applyPresentation(){
   $('#ceiling-toggle').checked=state.ceilingVisible;$('#model-canvas').dataset.ceilingVisible=String(state.view==='3d'&&state.ceilingVisible);
   $('#context-transparency').disabled=false;
   $('#context-transparency').value=transparency;$('#context-transparency-value').value=transparency+'%';$('#context-transparency').setAttribute('aria-valuetext',transparency+'% 透明');
-  $('#dimension-toggle').checked=state.dimensions;$('#tile-overlay-toggle').checked=state.tileOverlayVisible;
+  syncLayers();$('#tile-overlay-toggle').checked=state.tileOverlayVisible;
   for(const [id,visible] of [['cabinet-visible',state.cabinetVisible],['cabinet-dimensions',state.cabinetDimensions],['cabinet-doors',state.cabinetDoorsVisible],['wall-cabinet-visible',state.wallCabinetVisible],['wall-cabinet-dimensions',state.wallCabinetDimensions],['wall-cabinet-doors',state.wallCabinetDoorsVisible]])$('#'+id).checked=visible;
   $('#cabinet-transparency').value=state.cabinetTransparency;$('#cabinet-transparency-value').value=state.cabinetTransparency+'%';$('#cabinet-transparency').setAttribute('aria-valuetext',state.cabinetTransparency+'% 透明');
   document.querySelectorAll('#display-dock input[type=range]').forEach(input=>input.style.setProperty('--range-progress',input.value+'%'));
@@ -363,7 +465,7 @@ function applyPresentation(){
   document.querySelectorAll('[data-view]').forEach(button=>{const active=button.dataset.view===state.view&&!(button.dataset.view==='3d'&&state.perspectivePreset);button.classList.toggle('active',active);button.setAttribute('aria-pressed',active);});
   const presetActive=state.view==='3d'&&Boolean(state.perspectivePreset);$('#camera-preset-toggle').classList.toggle('active',presetActive&&state.perspectivePreset==='Camera_01');$('#camera-preset-toggle').setAttribute('aria-pressed',presetActive&&state.perspectivePreset==='Camera_01');$('#camera-preset-2-toggle').classList.toggle('active',presetActive&&state.perspectivePreset==='Camera_02');$('#camera-preset-2-toggle').setAttribute('aria-pressed',presetActive&&state.perspectivePreset==='Camera_02');
   const directionName='';
-  $('#mode-label').textContent=state.view==='3d'?(state.perspectivePreset==='Camera_02'?'吊柜透视图':state.perspectivePreset==='Camera_01'?'橱柜透视图':secondFloor?'透视 · 二楼':context?'透视 · 橱柜吊柜区':focus?'透视 · 铺贴突出显示':'透视 · 3D'):state.view==='top'?'正交 · 顶视':`正交 · ${directionName}`;
+  $('#mode-label').textContent=state.view==='3d'?(state.perspectivePreset==='Camera_02'?'吊柜透视图':state.perspectivePreset==='Camera_01'?'橱柜透视图':secondFloor?'透视 · 二楼':context?'透视 · 橱柜吊柜区':'透视 · 3D'):state.view==='top'?'正交 · 顶视':`正交 · ${directionName}`;
   const visibleBase=new Set(meshEntries.filter(e=>e.mesh.visible&&e.mesh.userData.section===1).map(e=>e.name));const visibleCabinets=new Set(meshEntries.filter(e=>e.mesh.visible&&e.mesh.userData.section>1).map(e=>e.name));
   $('#model-canvas').dataset.view=state.view;$('#model-canvas').dataset.section=String(state.section);$('#model-canvas').dataset.visibleBase=String(visibleBase.size);$('#model-canvas').dataset.visibleCabinets=String(visibleCabinets.size);$('#model-canvas').dataset.loaded='section'+state.section;
   $('#model-hint').textContent=state.view==='3d'?'拖拽旋转 · 滚轮缩放 · 右键平移 · 手机轻点放大':'滚轮缩放 · 右键平移 · 手机轻点放大';
@@ -406,9 +508,9 @@ function frameCamera(){
     }
     for(const mesh of tileRoot.children)if(mesh.visible){const p=mesh.geometry.attributes.position;for(let i=0;i<p.count;i++){const v=new THREE.Vector3().fromBufferAttribute(p,i);fitPoints.push(v);box.expandByPoint(v);}}
   }
-  if(state.section>1&&state.view!=='3d'){box.makeEmpty();for(const entry of meshEntries)if(entry.mesh.userData.section>1&&entry.mesh.visible)box.union(new THREE.Box3().setFromObject(entry.mesh));}
+  if(state.view!=='3d'){box.makeEmpty();for(const entry of meshEntries)if(entry.mesh.visible)box.union(new THREE.Box3().setFromObject(entry.mesh));}
   if((state.section>1||state.dimensions))for(const d of visibleDimensions().filter(d=>dimensionVisible(d,state.view,state.direction)))for(const p of d.endpoints){const v=toThree(p);box.expandByPoint(v);fitPoints.push(v);}
-  const target=box.getCenter(new THREE.Vector3()),size=box.getSize(new THREE.Vector3()),dir=viewDirection();camera=state.view==='3d'?perspective:ortho;controls.object=camera;camera.zoom=1;
+  if(box.isEmpty())box.copy(modelBounds);const target=box.getCenter(new THREE.Vector3()),size=box.getSize(new THREE.Vector3()),dir=viewDirection();camera=state.view==='3d'?perspective:ortho;controls.object=camera;camera.zoom=1;
   camera.up.set(0,1,0);if(state.view==='top')camera.up.set(0,0,-1);
   if(camera.isPerspectiveCamera){camera.aspect=aspect;const right=new THREE.Vector3().crossVectors(camera.up,dir).normalize(),up=new THREE.Vector3().crossVectors(dir,right),tan=Math.tan(THREE.MathUtils.degToRad(camera.fov/2));let distance=1;
     for(const point of fitPoints){const v=point.clone().sub(target);distance=Math.max(distance,v.dot(dir)+Math.max(Math.abs(v.dot(up))/tan,Math.abs(v.dot(right))/(tan*aspect))*1.19);}
@@ -438,11 +540,11 @@ function setPerspectivePreset(name){
 
 function renderModelLabels(){
   const host=$('#model-annotations');host.replaceChildren();labels=[];lineSvg=element('svg',{'aria-hidden':'true'});host.append(lineSvg);if(!state.dimensions)return;
-  const sourceDimensions=state.section===1?data.dimensions:visibleDimensions();
+  const sourceDimensions=visibleDimensions();
   const cameraDimensions=sourceDimensions;
   const dimensions=state.view==='top'?dedupeTopViewDimensions(cameraDimensions):cameraDimensions.filter(d=>dimensionVisible(d,state.view,state.direction));
   for(const d of dimensions){
-    const fixed=Boolean(d.fixed)||d.id.includes('固定尺寸');const label=document.createElement('span');label.className='model-label'+(d.value<.1?' short-dimension':'')+(fixed?' fixed-dimension':'')+(state.selectedRuler===d.id?' selected':'');label.textContent=mm(d.value*1000)+' mm';label.setAttribute('aria-label',d.id+' '+label.textContent);label.title=d.id;host.append(label);
+    const fixed=Boolean(d.fixed)||d.id.includes('固定尺寸');const label=document.createElement('span');label.className='model-label'+(d.value<.1?' short-dimension':'')+(fixed?' fixed-dimension':'')+(state.selectedRuler===d.id?' selected':'');label.dataset.group=groupOf(d);label.textContent=mm(d.value*1000)+' mm';label.setAttribute('aria-label',d.id+' '+label.textContent);label.title=d.id;host.append(label);
     labels.push({d,button:label,a:toThree(d.endpoints[0]),b:toThree(d.endpoints[1])});
   }if(camera&&modelBounds)placeModelLabels();layoutDirty=true;
 }
@@ -514,14 +616,16 @@ function layoutModelLabels(){
   layoutDirty=false;if(!camera||!lineSvg)return;camera.updateMatrixWorld();const host=$('#model-canvas'),width=host.clientWidth,height=host.clientHeight;if(!width||!height)return;lineSvg.setAttribute('viewBox',`0 0 ${width} ${height}`);lineSvg.replaceChildren();
   const project=p=>{const v=p.clone().project(camera);return{x:(v.x+1)*width/2,y:(1-v.y)*height/2,z:v.z};};
   const marker=element('marker',{id:'v2-arrow',markerWidth:5,markerHeight:5,refX:4.5,refY:2.5,orient:'auto-start-reverse',markerUnits:'userSpaceOnUse'});marker.append(element('path',{d:'M0 .3L4.6 2.5L0 4.7Z',fill:'#536171'}));const shortMarker=element('marker',{id:'v2-arrow-short',markerWidth:5,markerHeight:5,refX:4.5,refY:2.5,orient:'auto-start-reverse',markerUnits:'userSpaceOnUse'});shortMarker.append(element('path',{d:'M0 .3L4.6 2.5L0 4.7Z',fill:'#b6ef79'}));const zMarker=element('marker',{id:'v2-arrow-z',markerWidth:5,markerHeight:5,refX:4.5,refY:2.5,orient:'auto-start-reverse',markerUnits:'userSpaceOnUse'});zMarker.append(element('path',{d:'M0 .3L4.6 2.5L0 4.7Z',fill:'#55b9e8'}));const fixedMarker=element('marker',{id:'v2-arrow-fixed',markerWidth:5,markerHeight:5,refX:4.5,refY:2.5,orient:'auto-start-reverse',markerUnits:'userSpaceOnUse'});fixedMarker.append(element('path',{d:'M0 .3L4.6 2.5L0 4.7Z',fill:'#b66a70'}));const defs=element('defs');defs.append(marker,shortMarker,zMarker,fixedMarker);lineSvg.append(defs);
-  for(const entry of labels){const {a,b,d,button}=entry,pa=project(a),pb=project(b),mid=a.clone().add(b).multiplyScalar(.5);const span=Math.hypot(pa.x-pb.x,pa.y-pb.y);button.hidden=Boolean(entry.mergedInto)||pa.z< -1||pa.z>1||pb.z< -1||pb.z>1||span<4;if(button.hidden)continue;
+  const occupied=[];for(const entry of labels){const {a,b,d,button}=entry,pa=project(a),pb=project(b),mid=a.clone().add(b).multiplyScalar(.5);const span=Math.hypot(pa.x-pb.x,pa.y-pb.y);button.hidden=Boolean(entry.mergedInto)||pa.z< -1||pa.z>1||pb.z< -1||pb.z>1||span<4;if(button.hidden)continue;
     button.dataset.calloutSide=String(entry.calloutSide||0);button.dataset.dimensionValue=String(d.value);
     if(entry.calloutSide)button.dataset.calloutDistanceMm='50';else delete button.dataset.calloutDistanceMm;
     const fixed=Boolean(d.fixed)||d.id.includes('固定尺寸');const arrow=fixed?'url(#v2-arrow-fixed)':d.axis==='Z'?'url(#v2-arrow-z)':d.value<.1?'url(#v2-arrow-short)':'url(#v2-arrow)';const line=element('line',{x1:pa.x,y1:pa.y,x2:pb.x,y2:pb.y,'data-dimension-id':d.id,class:'dimension-line'+(d.axis==='Z'?' axis-z':'')+(fixed?' fixed-dimension':'')+(d.value<.1?' short-callout':' inline')+(state.selectedRuler===d.id?' selected':''),'marker-start':arrow,'marker-end':arrow});lineSvg.append(line);
     const p=project(entry.anchor||mid),scale=1;
+    const moved=positionDimension(p,entry,occupied,width,height);
+    if(moved)lineSvg.append(element('line',{x1:(pa.x+pb.x)/2,y1:(pa.y+pb.y)/2,x2:p.x,y2:p.y,stroke:fixed?'#b12732':'#526b80','stroke-dasharray':'3 2'}));
     const angle=entry.inlineRotation?` rotate(${entry.inlineRotation}deg)`:'';
     button.style.transform=`translate(${p.x}px,${p.y}px) translate(-50%,-50%)${angle} scale(${scale})`;button.dataset.anchor=(entry.anchor||mid).toArray().join(',');
-    if(d.value<.1&&entry.calloutSide){
+    if(!moved&&d.value<.1&&entry.calloutSide){
       const normal=entry.leaderNormal||{x:0,y:1};
       const edgeDistance=Math.min((button.offsetWidth*scale/2+3)/Math.max(.001,Math.abs(normal.x)),(button.offsetHeight*scale/2+3)/Math.max(.001,Math.abs(normal.y)));
       lineSvg.append(element('line',{x1:(pa.x+pb.x)/2,y1:(pa.y+pb.y)/2,
@@ -695,9 +799,9 @@ function renderTileTable(){
     const values=[t.id,`${mm(t.widthMm)} × ${mm(t.heightMm)}`,t.rectangle?'矩形':'异形包络',areaM2(t.areaM2),t.edgeLengthsMm.map(mm).join(' / '),t.oversize?'待核对':'—'];for(const value of values){const td=document.createElement('td');td.textContent=value;if(value==='待核对')td.className='review-text';tr.append(td);}tr.addEventListener('click',()=>selectTile(t.id));tr.addEventListener('keydown',e=>{if(e.key==='Enter')selectTile(t.id);});return tr;}));
 }
 function renderRulerTable(){
-  $('#ruler-schedule').replaceChildren(...data.dimensions.map(d=>{const tr=document.createElement('tr');tr.dataset.ruler=d.id;tr.tabIndex=0;tr.classList.toggle('selected',state.selectedRuler===d.id);tr.classList.toggle('fixed-dimension',Boolean(d.fixed)||d.id.includes('固定尺寸'));const mid=d.endpoints[0].map((v,i)=>(v+d.endpoints[1][i])*500);for(const v of[d.id,d.axis+' 轴',mm(d.value*1000),mid.map(mm).join(' / ')]){const td=document.createElement('td');td.textContent=v;tr.append(td);}tr.addEventListener('click',()=>selectRuler(d.id,true));tr.addEventListener('keydown',e=>{if(e.key==='Enter')selectRuler(d.id,true);});return tr;}));
+  syncSchedule();$('#ruler-schedule').replaceChildren(...groupRows().map(d=>{const tr=document.createElement('tr');tr.dataset.ruler=d.id;tr.tabIndex=0;tr.classList.toggle('selected',state.selectedRuler===d.id);tr.classList.toggle('fixed-dimension',Boolean(d.fixed)||d.id.includes('固定尺寸'));const mid=d.endpoints[0].map((v,i)=>(v+d.endpoints[1][i])*500);for(const v of[d.id,d.axis+' 轴',mm(d.value*1000),mid.map(mm).join(' / ')]){const td=document.createElement('td');td.textContent=v;tr.append(td);}tr.addEventListener('click',()=>selectRuler(d.id,true));tr.addEventListener('keydown',e=>{if(e.key==='Enter')selectRuler(d.id,true);});return tr;}));
 }
-function selectRuler(id,scroll){state.selectedRuler=state.selectedRuler===id?null:id;const d=data.dimensions.find(d=>d.id===id);if(state.selectedRuler){if(d.zone==='cabinet'){state.cabinetVisible=true;state.cabinetDimensions=true;}else if(d.zone==='wall-cabinet'){state.wallCabinetVisible=true;state.wallCabinetDimensions=true;}if(!dimensionVisible(d,state.view,state.direction))state.view='3d';}$('#dimension-toggle').checked=true;state.dimensions=true;applyPresentation();renderModelLabels();renderRulerTable();frameCamera();if(scroll)$('#space').scrollIntoView({behavior:reduced.matches?'instant':'smooth',block:'start'});}
+function selectRuler(id,scroll){state.selectedRuler=state.selectedRuler===id?null:id;const d=data.dimensions.find(d=>d.id===id);if(state.selectedRuler){showGroup(groupOf(d),false);if(d.zone==='cabinet'){state.cabinetVisible=true;state.cabinetDimensions=true;}else if(d.zone==='wall-cabinet'){state.wallCabinetVisible=true;state.wallCabinetDimensions=true;}state.view='3d';}$('#dimension-toggle').checked=true;state.dimensions=true;applyPresentation();renderModelLabels();renderRulerTable();frameCamera();if(scroll)$('#model-frame').scrollIntoView({behavior:reduced.matches?'instant':'smooth',block:'start'});}
 function setSection(section){
   if(!model)return;
   if(![1,2,3].includes(section))return;
@@ -715,7 +819,7 @@ function setSection(section){
   $('#surface-select').hidden=section===3;
   $('.tile-type-switch').hidden=section!==3;
   document.querySelectorAll('button[data-section]').forEach(button=>{const active=Number(button.dataset.section)===section;button.classList.toggle('active',active);if(active)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');});
-  document.title=`O.家庭装修 V.1.36 · ${section===1?'一楼硬装':section===2?'厨房橱柜、吊柜':'二楼硬装'}`;
+  document.title=`O.家庭装修 V.1.37 · ${section===1?'一楼硬装':section===2?'厨房橱柜、吊柜':'二楼硬装'}`;
   $('#layout').hidden=section===2;document.querySelector('nav a[href="#layout"]').hidden=section===2;$('#original-cutting').hidden=section===2;
   if(section===3)selectFloor2TileType('1200');else if(section===1)selectSurface('floor');
   $('#layout-title').textContent=section===3?`二楼瓷砖铺贴平面图 · ${floor2TileLabel(state.floor2TileType)}`:'铺贴排版平面图';$('#layout .section-heading .eyebrow').textContent=section===3?'03 / 独立排版图':'02 / 独立排版图';
@@ -725,16 +829,16 @@ function setSection(section){
   $('#measurement-title').textContent=section===1?'硬装尺寸':section===2?'橱柜吊柜尺寸':'二楼尺寸';
   $('#measurements .section-description').textContent=section===3&&!data.floor2Dimensions?.length?'二楼集合中没有单独的尺寸标尺。':`以下为源工程中的${sectionLabel}标尺；点击一行在模型中高亮。顶视只显示 X、Y 方向且不小于 100 mm 的尺寸。`;
   $('#model-canvas').setAttribute('aria-label',section===1?'一楼硬装三维视图':section===2?'橱柜吊柜区与一楼硬装三维视图':'二楼模型三维视图');
-  document.querySelector('.site-footer>span').textContent='O.家庭装修 / 一楼专用版 · V.1.36';
+  document.querySelector('.site-footer>span').textContent='O.家庭装修 / 一楼专用版 · V.1.37';
   const url=new URL(location);if(section===1)url.searchParams.delete('section');else url.searchParams.set('section',section);history.replaceState(null,'',url);
   applyPresentation();renderModelLabels();renderRulerTable();frameCamera();updateThumbnail();
 }
 
 function bindEvents(){
   document.querySelectorAll('button[data-section]').forEach(button=>button.addEventListener('click',()=>setSection(Number(button.dataset.section))));
-  for(const [id,key] of [['cabinet-visible','cabinetVisible'],['cabinet-dimensions','cabinetDimensions'],['cabinet-doors','cabinetDoorsVisible'],['wall-cabinet-visible','wallCabinetVisible'],['wall-cabinet-dimensions','wallCabinetDimensions'],['wall-cabinet-doors','wallCabinetDoorsVisible']])$('#'+id).addEventListener('change',e=>{state[key]=e.target.checked;applyPresentation();if(id.endsWith('dimensions'))renderModelLabels();if(id.endsWith('visible'))frameCamera();});
+  bindLayers();
   $('#cabinet-transparency').addEventListener('input',e=>{state.cabinetTransparency=Number(e.target.value);applyPresentation();});
-  $('#socket-highlight-toggle').addEventListener('change',e=>{state.socketHighlights[state.section]=e.target.checked;applyPresentation();});
+  $('#socket-highlight-toggle').addEventListener('change',e=>{state.socketHighlights[state.section]=e.target.checked;applyPresentation();frameCamera();});
   $('#ceiling-toggle').addEventListener('change',event=>{state.ceilingVisible=event.target.checked;applyPresentation();});
   $('#context-transparency').addEventListener('input',e=>{if(state.section===3)state.floor2Transparency=Number(e.target.value);else if(state.section===2)state.baseTransparency=Number(e.target.value);else state.contextTransparency=Number(e.target.value);applyPresentation();});
   document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.view)));$('#camera-preset-toggle').addEventListener('click',setPerspectiveView);$('#camera-preset-2-toggle').addEventListener('click',setPerspectiveView2);
@@ -744,7 +848,7 @@ $('#edges-toggle').addEventListener('change',event=>{state.edges=event.target.ch
   $('#drawing-in').addEventListener('click',()=>zoomDrawing(.8));$('#drawing-out').addEventListener('click',()=>zoomDrawing(1.26));$('#drawing-reset').addEventListener('click',()=>{drawView={...initialDrawView};setDrawingView();});
   const svg=$('#tile-drawing');svg.addEventListener('wheel',e=>{e.preventDefault();const r=svg.getBoundingClientRect();zoomDrawing(e.deltaY>0?1.12:1/1.12,{x:(e.clientX-r.left)/r.width,y:(e.clientY-r.top)/r.height});},{passive:false});
   svg.addEventListener('pointerdown',e=>{if(e.button!==0)return;dragStart={id:e.pointerId,x:e.clientX,y:e.clientY,view:{...drawView},moved:false};});svg.addEventListener('pointermove',e=>{if(!dragStart||dragStart.id!==e.pointerId)return;const dx=e.clientX-dragStart.x,dy=e.clientY-dragStart.y;if(Math.hypot(dx,dy)>5){dragStart.moved=true;svg.setPointerCapture(e.pointerId);}if(!dragStart.moved)return;const r=svg.getBoundingClientRect();drawView={...dragStart.view,x:dragStart.view.x-dx/r.width*dragStart.view.w,y:dragStart.view.y-dy/r.height*dragStart.view.h};setDrawingView();});svg.addEventListener('pointerup',()=>dragStart=null);svg.addEventListener('pointercancel',()=>dragStart=null);
-  $('#download-csv').addEventListener('click',()=>saveFile(scheduleCsv(state.section>1?{...data,surfaces:[]}:data),'text/csv;charset=utf-8',`${data.section}_全部尺寸_2.0.csv`));
+  $('#download-csv').addEventListener('click',()=>saveFile(scheduleCsv({...data,dimensions:groupRows(),section:groups[activeGroup].name.slice(0,3),surfaces:[]}),'text/csv;charset=utf-8',`${groups[activeGroup].name}_安装尺寸.csv`));
   $('#annotation-mode').addEventListener('click',event=>{annotationPlacement=!annotationPlacement;event.currentTarget.setAttribute('aria-pressed',String(annotationPlacement));event.currentTarget.textContent=annotationPlacement?'取消标注':'＋ 标注';if(annotationPlacement){annotationEditingId=null;annotationDraft=null;$('#annotation-editor').hidden=true;startAnnotationPlacement();}else{renderer.domElement.classList.remove('placing-annotation');annotationMessage('选点已取消。');}});
   $('#annotation-default-size').addEventListener('input',event=>{$('#annotation-default-size-value').value=event.target.value;});
   $('#annotation-size').addEventListener('input',event=>{$('#annotation-size-value').value=event.target.value;});
