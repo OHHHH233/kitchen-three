@@ -2,9 +2,9 @@
   "version": "2.0",
   "section": "板块一",
   "source": "K:\\家装修\\厨房+二楼装修_v2.blend",
-  "sourceModifiedAt": "2026-12-28T20:07:09.209343+08:00",
-  "sourceSha256": "893131c58584268566d43bb0ac46eaa6af8cc29f4d3a678df547b5511747556d",
-  "exportedAt": "2026-12-28T20:11:53.248787+08:00",
+  "sourceModifiedAt": "2026-12-28T20:31:25.548568+08:00",
+  "sourceSha256": "3133279fec8e74253227d5e41fbe5a9ae45826d0e60934215bc01c0b9e49868a",
+  "exportedAt": "2026-12-28T20:43:08.368482+08:00",
   "unit": "m",
   "displayUnit": "mm",
   "unitScale": 1.0,
@@ -3016,9 +3016,9 @@
     }
   },
   "modelFile": "section1.glb",
-  "modelFileSizeBytes": 295944,
+  "modelFileSizeBytes": 295940,
   "modelCompressedFile": "section1.glb.gz",
-  "modelDownloadSizeBytes": 53366,
+  "modelDownloadSizeBytes": 53464,
   "dimensions": [
     {
       "id": "硬装尺寸.001",
