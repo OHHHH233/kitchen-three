@@ -2,9 +2,9 @@
   "version": "2.0",
   "section": "板块一",
   "source": "K:\\家装修\\厨房+二楼装修_v2.blend",
-  "sourceModifiedAt": "2026-12-28T20:31:25.548568+08:00",
-  "sourceSha256": "3133279fec8e74253227d5e41fbe5a9ae45826d0e60934215bc01c0b9e49868a",
-  "exportedAt": "2026-12-28T20:43:08.368482+08:00",
+  "sourceModifiedAt": "2026-12-28T21:02:30.558932+08:00",
+  "sourceSha256": "82c5f830399718fd2232359125f8ac0b8f9980e02f34c22d869d7b08c5b1128b",
+  "exportedAt": "2026-12-28T21:05:53.841315+08:00",
   "unit": "m",
   "displayUnit": "mm",
   "unitScale": 1.0,
@@ -90,7 +90,9 @@
     "吊柜柜门.005",
     "吊柜柜门.006",
     "吊柜柜门.007",
-    "吊柜柜门.008"
+    "吊柜柜门.008",
+    "一楼饭厅冰箱",
+    "饭厅餐柜"
   ],
   "baseObjects": [
     "10cm墙.001",
@@ -179,6 +181,10 @@
     "吊柜柜门.006",
     "吊柜柜门.007",
     "吊柜柜门.008"
+  ],
+  "section4Objects": [
+    "一楼饭厅冰箱",
+    "饭厅餐柜"
   ],
   "section2": {
     "name": "板块二",
@@ -2258,7 +2264,7 @@
         {
           "placements": [
             {
-              "id": "wall-023",
+              "id": "wall-022",
               "x": 0,
               "y": 0,
               "w": 1200.0,
@@ -2274,7 +2280,7 @@
         {
           "placements": [
             {
-              "id": "wall-020",
+              "id": "wall-019",
               "x": 0,
               "y": 0,
               "w": 1200.0,
@@ -2290,7 +2296,7 @@
         {
           "placements": [
             {
-              "id": "wall-017",
+              "id": "wall-016",
               "x": 0,
               "y": 0,
               "w": 1200.0,
@@ -2306,7 +2312,7 @@
         {
           "placements": [
             {
-              "id": "wall-024",
+              "id": "wall-026",
               "x": 0,
               "y": 0,
               "w": 650.98,
@@ -2314,7 +2320,7 @@
               "rotated": true
             },
             {
-              "id": "wall-038",
+              "id": "wall-037",
               "x": 650.98,
               "y": 0,
               "w": 200.0,
@@ -2330,7 +2336,7 @@
         {
           "placements": [
             {
-              "id": "wall-021",
+              "id": "wall-023",
               "x": 0,
               "y": 0,
               "w": 650.98,
@@ -2346,7 +2352,7 @@
         {
           "placements": [
             {
-              "id": "wall-018",
+              "id": "wall-020",
               "x": 0,
               "y": 0,
               "w": 650.98,
@@ -2362,7 +2368,7 @@
         {
           "placements": [
             {
-              "id": "wall-025",
+              "id": "wall-024",
               "x": 0,
               "y": 0,
               "w": 600.0,
@@ -2370,7 +2376,7 @@
               "rotated": false
             },
             {
-              "id": "wall-022",
+              "id": "wall-021",
               "x": 600.0,
               "y": 0,
               "w": 600.0,
@@ -2386,7 +2392,7 @@
         {
           "placements": [
             {
-              "id": "wall-019",
+              "id": "wall-018",
               "x": 0,
               "y": 0,
               "w": 600.0,
@@ -2402,7 +2408,7 @@
         {
           "placements": [
             {
-              "id": "wall-036",
+              "id": "wall-035",
               "x": 0,
               "y": 0,
               "w": 1200.0,
@@ -2410,7 +2416,7 @@
               "rotated": true
             },
             {
-              "id": "wall-037",
+              "id": "wall-043",
               "x": 0,
               "y": 200.0,
               "w": 650.98,
@@ -2443,55 +2449,7 @@
         {
           "placements": [
             {
-              "id": "wall-026",
-              "x": 0,
-              "y": 0,
-              "w": 1200.0,
-              "h": 600.0,
-              "rotated": true
-            }
-          ],
-          "w": 1200,
-          "h": 600,
-          "usedAreaM2": 0.72,
-          "wasteAreaM2": 0.0
-        },
-        {
-          "placements": [
-            {
-              "id": "wall-027",
-              "x": 0,
-              "y": 0,
-              "w": 650.98,
-              "h": 600.0,
-              "rotated": true
-            },
-            {
-              "id": "wall-031",
-              "x": 650.98,
-              "y": 0,
-              "w": 320.98,
-              "h": 600.0,
-              "rotated": true
-            },
-            {
-              "id": "wall-032",
-              "x": 971.96,
-              "y": 0,
-              "w": 200.0,
-              "h": 600.0,
-              "rotated": true
-            }
-          ],
-          "w": 1200,
-          "h": 600,
-          "usedAreaM2": 0.70318,
-          "wasteAreaM2": 0.01682
-        },
-        {
-          "placements": [
-            {
-              "id": "wall-040",
+              "id": "wall-025",
               "x": 0,
               "y": 0,
               "w": 1200.0,
@@ -2510,12 +2468,60 @@
               "id": "wall-028",
               "x": 0,
               "y": 0,
+              "w": 650.98,
+              "h": 600.0,
+              "rotated": true
+            },
+            {
+              "id": "wall-030",
+              "x": 650.98,
+              "y": 0,
+              "w": 320.98,
+              "h": 600.0,
+              "rotated": true
+            },
+            {
+              "id": "wall-031",
+              "x": 971.96,
+              "y": 0,
+              "w": 200.0,
+              "h": 600.0,
+              "rotated": true
+            }
+          ],
+          "w": 1200,
+          "h": 600,
+          "usedAreaM2": 0.70318,
+          "wasteAreaM2": 0.01682
+        },
+        {
+          "placements": [
+            {
+              "id": "wall-039",
+              "x": 0,
+              "y": 0,
+              "w": 1200.0,
+              "h": 600.0,
+              "rotated": true
+            }
+          ],
+          "w": 1200,
+          "h": 600,
+          "usedAreaM2": 0.72,
+          "wasteAreaM2": 0.0
+        },
+        {
+          "placements": [
+            {
+              "id": "wall-027",
+              "x": 0,
+              "y": 0,
               "w": 600.0,
               "h": 599.02,
               "rotated": false
             },
             {
-              "id": "wall-030",
+              "id": "wall-029",
               "x": 600.0,
               "y": 0,
               "w": 600.0,
@@ -2531,7 +2537,7 @@
         {
           "placements": [
             {
-              "id": "wall-033",
+              "id": "wall-032",
               "x": 0,
               "y": 0,
               "w": 600.0,
@@ -2547,7 +2553,7 @@
               "rotated": false
             },
             {
-              "id": "wall-035",
+              "id": "wall-034",
               "x": 800.0,
               "y": 0,
               "w": 200.0,
@@ -2555,7 +2561,7 @@
               "rotated": false
             },
             {
-              "id": "wall-034",
+              "id": "wall-033",
               "x": 1000.0,
               "y": 0,
               "w": 200.0,
@@ -2571,7 +2577,7 @@
         {
           "placements": [
             {
-              "id": "wall-029",
+              "id": "wall-036",
               "x": 0,
               "y": 0,
               "w": 650.98,
@@ -2594,17 +2600,17 @@
         600
       ],
       "stockAreaM2": 0.72,
-      "netAreaM2": 4.65501,
+      "netAreaM2": 5.25001,
       "fullTiles": 3,
-      "theoreticalMinimumTiles": 7,
-      "rawEstimatedStockTiles": 9,
-      "estimatedStockTiles": 9,
-      "cutPieces": 9,
+      "theoreticalMinimumTiles": 8,
+      "rawEstimatedStockTiles": 10,
+      "estimatedStockTiles": 10,
+      "cutPieces": 13,
       "stocks": [
         {
           "placements": [
             {
-              "id": "wall-045",
+              "id": "wall-044",
               "x": 0,
               "y": 0,
               "w": 1200.0,
@@ -2620,7 +2626,7 @@
         {
           "placements": [
             {
-              "id": "wall-042",
+              "id": "wall-047",
               "x": 0,
               "y": 0,
               "w": 1200.0,
@@ -2652,7 +2658,7 @@
         {
           "placements": [
             {
-              "id": "wall-043",
+              "id": "wall-045",
               "x": 0,
               "y": 0,
               "w": 650.98,
@@ -2666,12 +2672,52 @@
               "w": 100.0,
               "h": 599.02,
               "rotated": false
+            },
+            {
+              "id": "wall-055",
+              "x": 750.98,
+              "y": 0,
+              "w": 100.0,
+              "h": 599.02,
+              "rotated": false
             }
           ],
           "w": 1200,
           "h": 600,
-          "usedAreaM2": 0.45049,
-          "wasteAreaM2": 0.26951
+          "usedAreaM2": 0.51039,
+          "wasteAreaM2": 0.20961
+        },
+        {
+          "placements": [
+            {
+              "id": "wall-048",
+              "x": 0,
+              "y": 0,
+              "w": 650.98,
+              "h": 600.0,
+              "rotated": true
+            }
+          ],
+          "w": 1200,
+          "h": 600,
+          "usedAreaM2": 0.39059,
+          "wasteAreaM2": 0.32941
+        },
+        {
+          "placements": [
+            {
+              "id": "wall-056",
+              "x": 0,
+              "y": 0,
+              "w": 650.98,
+              "h": 600.0,
+              "rotated": true
+            }
+          ],
+          "w": 1200,
+          "h": 600,
+          "usedAreaM2": 0.39059,
+          "wasteAreaM2": 0.32941
         },
         {
           "placements": [
@@ -2679,44 +2725,12 @@
               "id": "wall-046",
               "x": 0,
               "y": 0,
-              "w": 650.98,
-              "h": 600.0,
-              "rotated": true
-            }
-          ],
-          "w": 1200,
-          "h": 600,
-          "usedAreaM2": 0.39059,
-          "wasteAreaM2": 0.32941
-        },
-        {
-          "placements": [
-            {
-              "id": "wall-052",
-              "x": 0,
-              "y": 0,
-              "w": 650.98,
-              "h": 600.0,
-              "rotated": true
-            }
-          ],
-          "w": 1200,
-          "h": 600,
-          "usedAreaM2": 0.39059,
-          "wasteAreaM2": 0.32941
-        },
-        {
-          "placements": [
-            {
-              "id": "wall-047",
-              "x": 0,
-              "y": 0,
               "w": 600.0,
               "h": 599.02,
               "rotated": false
             },
             {
-              "id": "wall-044",
+              "id": "wall-049",
               "x": 600.0,
               "y": 0,
               "w": 600.0,
@@ -2732,7 +2746,7 @@
         {
           "placements": [
             {
-              "id": "wall-051",
+              "id": "wall-041",
               "x": 0,
               "y": 0,
               "w": 600.0,
@@ -2748,15 +2762,47 @@
         {
           "placements": [
             {
-              "id": "wall-048",
+              "id": "wall-058",
               "x": 0,
               "y": 0,
+              "w": 1000.0,
+              "h": 350.0,
+              "rotated": false
+            },
+            {
+              "id": "wall-052",
+              "x": 0,
+              "y": 350.0,
               "w": 1200.0,
               "h": 100.0,
               "rotated": true
             },
             {
-              "id": "wall-049",
+              "id": "wall-042",
+              "x": 0,
+              "y": 450.0,
+              "w": 1200.0,
+              "h": 100.0,
+              "rotated": true
+            }
+          ],
+          "w": 1200,
+          "h": 600,
+          "usedAreaM2": 0.59,
+          "wasteAreaM2": 0.13
+        },
+        {
+          "placements": [
+            {
+              "id": "wall-051",
+              "x": 0,
+              "y": 0,
+              "w": 650.98,
+              "h": 100.0,
+              "rotated": true
+            },
+            {
+              "id": "wall-054",
               "x": 0,
               "y": 100.0,
               "w": 650.98,
@@ -2766,8 +2812,8 @@
           ],
           "w": 1200,
           "h": 600,
-          "usedAreaM2": 0.1851,
-          "wasteAreaM2": 0.5349
+          "usedAreaM2": 0.1302,
+          "wasteAreaM2": 0.5898
         }
       ],
       "unplaced": [],
@@ -2789,7 +2835,7 @@
         {
           "placements": [
             {
-              "id": "wall-014",
+              "id": "wall-013",
               "x": 0,
               "y": 0,
               "w": 1200.0,
@@ -2805,7 +2851,7 @@
         {
           "placements": [
             {
-              "id": "wall-008",
+              "id": "wall-007",
               "x": 0,
               "y": 0,
               "w": 1200.0,
@@ -2837,7 +2883,7 @@
         {
           "placements": [
             {
-              "id": "wall-005",
+              "id": "wall-004",
               "x": 0,
               "y": 0,
               "w": 1200.0,
@@ -2849,6 +2895,38 @@
           "h": 600,
           "usedAreaM2": 0.72,
           "wasteAreaM2": 0.0
+        },
+        {
+          "placements": [
+            {
+              "id": "wall-010",
+              "x": 0,
+              "y": 0,
+              "w": 1200.0,
+              "h": 600.0,
+              "rotated": true
+            }
+          ],
+          "w": 1200,
+          "h": 600,
+          "usedAreaM2": 0.72,
+          "wasteAreaM2": 0.0
+        },
+        {
+          "placements": [
+            {
+              "id": "wall-017",
+              "x": 0,
+              "y": 0,
+              "w": 650.98,
+              "h": 600.0,
+              "rotated": true
+            }
+          ],
+          "w": 1200,
+          "h": 600,
+          "usedAreaM2": 0.39059,
+          "wasteAreaM2": 0.32941
         },
         {
           "placements": [
@@ -2856,15 +2934,63 @@
               "id": "wall-011",
               "x": 0,
               "y": 0,
-              "w": 1200.0,
+              "w": 650.98,
               "h": 600.0,
               "rotated": true
             }
           ],
           "w": 1200,
           "h": 600,
-          "usedAreaM2": 0.72,
-          "wasteAreaM2": 0.0
+          "usedAreaM2": 0.39059,
+          "wasteAreaM2": 0.32941
+        },
+        {
+          "placements": [
+            {
+              "id": "wall-005",
+              "x": 0,
+              "y": 0,
+              "w": 650.98,
+              "h": 600.0,
+              "rotated": true
+            }
+          ],
+          "w": 1200,
+          "h": 600,
+          "usedAreaM2": 0.39059,
+          "wasteAreaM2": 0.32941
+        },
+        {
+          "placements": [
+            {
+              "id": "wall-008",
+              "x": 0,
+              "y": 0,
+              "w": 650.98,
+              "h": 600.0,
+              "rotated": true
+            }
+          ],
+          "w": 1200,
+          "h": 600,
+          "usedAreaM2": 0.39059,
+          "wasteAreaM2": 0.32941
+        },
+        {
+          "placements": [
+            {
+              "id": "wall-014",
+              "x": 0,
+              "y": 0,
+              "w": 650.98,
+              "h": 600.0,
+              "rotated": true
+            }
+          ],
+          "w": 1200,
+          "h": 600,
+          "usedAreaM2": 0.39059,
+          "wasteAreaM2": 0.32941
         },
         {
           "placements": [
@@ -2872,31 +2998,23 @@
               "id": "wall-015",
               "x": 0,
               "y": 0,
-              "w": 650.98,
-              "h": 600.0,
-              "rotated": true
-            }
-          ],
-          "w": 1200,
-          "h": 600,
-          "usedAreaM2": 0.39059,
-          "wasteAreaM2": 0.32941
-        },
-        {
-          "placements": [
+              "w": 600.0,
+              "h": 599.02,
+              "rotated": false
+            },
             {
               "id": "wall-009",
-              "x": 0,
+              "x": 600.0,
               "y": 0,
-              "w": 650.98,
-              "h": 600.0,
-              "rotated": true
+              "w": 600.0,
+              "h": 599.02,
+              "rotated": false
             }
           ],
           "w": 1200,
           "h": 600,
-          "usedAreaM2": 0.39059,
-          "wasteAreaM2": 0.32941
+          "usedAreaM2": 0.71882,
+          "wasteAreaM2": 0.00118
         },
         {
           "placements": [
@@ -2904,100 +3022,28 @@
               "id": "wall-003",
               "x": 0,
               "y": 0,
-              "w": 650.98,
-              "h": 600.0,
-              "rotated": true
-            }
-          ],
-          "w": 1200,
-          "h": 600,
-          "usedAreaM2": 0.39059,
-          "wasteAreaM2": 0.32941
-        },
-        {
-          "placements": [
+              "w": 600.0,
+              "h": 599.02,
+              "rotated": false
+            },
             {
               "id": "wall-006",
-              "x": 0,
+              "x": 600.0,
               "y": 0,
-              "w": 650.98,
-              "h": 600.0,
-              "rotated": true
+              "w": 600.0,
+              "h": 599.02,
+              "rotated": false
             }
           ],
           "w": 1200,
           "h": 600,
-          "usedAreaM2": 0.39059,
-          "wasteAreaM2": 0.32941
+          "usedAreaM2": 0.71882,
+          "wasteAreaM2": 0.00118
         },
         {
           "placements": [
             {
               "id": "wall-012",
-              "x": 0,
-              "y": 0,
-              "w": 650.98,
-              "h": 600.0,
-              "rotated": true
-            }
-          ],
-          "w": 1200,
-          "h": 600,
-          "usedAreaM2": 0.39059,
-          "wasteAreaM2": 0.32941
-        },
-        {
-          "placements": [
-            {
-              "id": "wall-016",
-              "x": 0,
-              "y": 0,
-              "w": 600.0,
-              "h": 599.02,
-              "rotated": false
-            },
-            {
-              "id": "wall-010",
-              "x": 600.0,
-              "y": 0,
-              "w": 600.0,
-              "h": 599.02,
-              "rotated": false
-            }
-          ],
-          "w": 1200,
-          "h": 600,
-          "usedAreaM2": 0.71882,
-          "wasteAreaM2": 0.00118
-        },
-        {
-          "placements": [
-            {
-              "id": "wall-004",
-              "x": 0,
-              "y": 0,
-              "w": 600.0,
-              "h": 599.02,
-              "rotated": false
-            },
-            {
-              "id": "wall-007",
-              "x": 600.0,
-              "y": 0,
-              "w": 600.0,
-              "h": 599.02,
-              "rotated": false
-            }
-          ],
-          "w": 1200,
-          "h": 600,
-          "usedAreaM2": 0.71882,
-          "wasteAreaM2": 0.00118
-        },
-        {
-          "placements": [
-            {
-              "id": "wall-013",
               "x": 0,
               "y": 0,
               "w": 600.0,
@@ -3016,9 +3062,9 @@
     }
   },
   "modelFile": "section1.glb",
-  "modelFileSizeBytes": 295940,
+  "modelFileSizeBytes": 302716,
   "modelCompressedFile": "section1.glb.gz",
-  "modelDownloadSizeBytes": 53464,
+  "modelDownloadSizeBytes": 54714,
   "dimensions": [
     {
       "id": "硬装尺寸.001",
@@ -3315,8 +3361,8 @@
         1200,
         600
       ],
-      "faceCount": 53,
-      "tileCount": 51
+      "faceCount": 58,
+      "tileCount": 55
     }
   ],
   "surfaces": [
@@ -14764,8 +14810,8 @@
       "sourceObject": "一楼墙面区域排版1200x600",
       "tiles": [
         {
-          "id": "wall-017",
-          "faceIndex": 16,
+          "id": "wall-016",
+          "faceIndex": 15,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -14821,10 +14867,10 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-017"
+            "wall-016"
           ],
           "sourceFaceIndices": [
-            16
+            15
           ],
           "surfaceId": "wall-10",
           "cuttingClass": "full"
@@ -14832,72 +14878,6 @@
         {
           "id": "wall-018",
           "faceIndex": 17,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              -2.3648107,
-              -8.0893745,
-              1.0990174
-            ],
-            [
-              -2.3648114,
-              -7.4893761,
-              1.0990174
-            ],
-            [
-              -2.3648114,
-              -7.4893765,
-              1.75
-            ],
-            [
-              -2.3648107,
-              -8.0893745,
-              1.75
-            ]
-          ],
-          "polygon": [
-            [
-              -8.0893745,
-              1.0990174
-            ],
-            [
-              -7.4893761,
-              1.0990174
-            ],
-            [
-              -7.4893765,
-              1.75
-            ],
-            [
-              -8.0893745,
-              1.75
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 650.98,
-          "edgeLengthsMm": [
-            600.0,
-            650.98,
-            600.0,
-            650.98
-          ],
-          "areaM2": 0.3905884,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "wall-018"
-          ],
-          "sourceFaceIndices": [
-            17
-          ],
-          "surfaceId": "wall-10",
-          "cuttingClass": "cut"
-        },
-        {
-          "id": "wall-019",
-          "faceIndex": 18,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -14953,17 +14933,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-019"
+            "wall-018"
           ],
           "sourceFaceIndices": [
-            18
+            17
           ],
           "surfaceId": "wall-10",
           "cuttingClass": "cut"
         },
         {
-          "id": "wall-020",
-          "faceIndex": 19,
+          "id": "wall-019",
+          "faceIndex": 18,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -15019,20 +14999,25 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-020"
+            "wall-019"
           ],
           "sourceFaceIndices": [
-            19
+            18
           ],
           "surfaceId": "wall-10",
           "cuttingClass": "full"
         },
         {
-          "id": "wall-021",
-          "faceIndex": 20,
+          "id": "wall-020",
+          "faceIndex": 19,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
+            [
+              -2.3648107,
+              -8.0893745,
+              1.0990174
+            ],
             [
               -2.3648114,
               -7.4893761,
@@ -15040,35 +15025,30 @@
             ],
             [
               -2.3648114,
-              -6.8893766,
-              1.0990174
-            ],
-            [
-              -2.3648114,
-              -6.8893762,
+              -7.4893765,
               1.75
             ],
             [
-              -2.3648114,
-              -7.4893765,
+              -2.3648107,
+              -8.0893745,
               1.75
             ]
           ],
           "polygon": [
             [
+              -8.0893745,
+              1.0990174
+            ],
+            [
               -7.4893761,
               1.0990174
             ],
             [
-              -6.8893766,
-              1.0990174
-            ],
-            [
-              -6.8893762,
+              -7.4893765,
               1.75
             ],
             [
-              -7.4893765,
+              -8.0893745,
               1.75
             ]
           ],
@@ -15080,7 +15060,73 @@
             600.0,
             650.98
           ],
-          "areaM2": 0.3905895,
+          "areaM2": 0.3905884,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "wall-020"
+          ],
+          "sourceFaceIndices": [
+            19
+          ],
+          "surfaceId": "wall-10",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "wall-021",
+          "faceIndex": 20,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -2.3648114,
+              -7.4893765,
+              -0.7000004
+            ],
+            [
+              -2.3648114,
+              -6.8893762,
+              -0.7000004
+            ],
+            [
+              -2.3648114,
+              -6.8893766,
+              -0.1009828
+            ],
+            [
+              -2.3648114,
+              -7.4893761,
+              -0.1009828
+            ]
+          ],
+          "polygon": [
+            [
+              -7.4893765,
+              -0.7000004
+            ],
+            [
+              -6.8893762,
+              -0.7000004
+            ],
+            [
+              -6.8893766,
+              -0.1009828
+            ],
+            [
+              -7.4893761,
+              -0.1009828
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 599.02,
+          "edgeLengthsMm": [
+            600.0,
+            599.02,
+            600.0,
+            599.02
+          ],
+          "areaM2": 0.3594105,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
@@ -15101,72 +15147,6 @@
           "points": [
             [
               -2.3648114,
-              -7.4893765,
-              -0.7000004
-            ],
-            [
-              -2.3648114,
-              -6.8893762,
-              -0.7000004
-            ],
-            [
-              -2.3648114,
-              -6.8893766,
-              -0.1009828
-            ],
-            [
-              -2.3648114,
-              -7.4893761,
-              -0.1009828
-            ]
-          ],
-          "polygon": [
-            [
-              -7.4893765,
-              -0.7000004
-            ],
-            [
-              -6.8893762,
-              -0.7000004
-            ],
-            [
-              -6.8893766,
-              -0.1009828
-            ],
-            [
-              -7.4893761,
-              -0.1009828
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 599.02,
-          "edgeLengthsMm": [
-            600.0,
-            599.02,
-            600.0,
-            599.02
-          ],
-          "areaM2": 0.3594105,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "wall-022"
-          ],
-          "sourceFaceIndices": [
-            21
-          ],
-          "surfaceId": "wall-10",
-          "cuttingClass": "cut"
-        },
-        {
-          "id": "wall-023",
-          "faceIndex": 22,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              -2.3648114,
               -6.8893766,
               -0.1009828
             ],
@@ -15217,56 +15197,56 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-023"
+            "wall-022"
           ],
           "sourceFaceIndices": [
-            22
+            21
           ],
           "surfaceId": "wall-10",
           "cuttingClass": "full"
         },
         {
-          "id": "wall-024",
-          "faceIndex": 23,
+          "id": "wall-023",
+          "faceIndex": 22,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
             [
               -2.3648114,
+              -7.4893761,
+              1.0990174
+            ],
+            [
+              -2.3648114,
               -6.8893766,
               1.0990174
             ],
             [
               -2.3648114,
-              -6.2893763,
-              1.0990174
-            ],
-            [
-              -2.3648114,
-              -6.2893763,
+              -6.8893762,
               1.75
             ],
             [
               -2.3648114,
-              -6.8893762,
+              -7.4893765,
               1.75
             ]
           ],
           "polygon": [
             [
+              -7.4893761,
+              1.0990174
+            ],
+            [
               -6.8893766,
               1.0990174
             ],
             [
-              -6.2893763,
-              1.0990174
-            ],
-            [
-              -6.2893763,
+              -6.8893762,
               1.75
             ],
             [
-              -6.8893762,
+              -7.4893765,
               1.75
             ]
           ],
@@ -15278,22 +15258,22 @@
             600.0,
             650.98
           ],
-          "areaM2": 0.3905897,
+          "areaM2": 0.3905895,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-024"
+            "wall-023"
           ],
           "sourceFaceIndices": [
-            23
+            22
           ],
           "surfaceId": "wall-10",
           "cuttingClass": "cut"
         },
         {
-          "id": "wall-025",
-          "faceIndex": 24,
+          "id": "wall-024",
+          "faceIndex": 23,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -15349,17 +15329,83 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-025"
+            "wall-024"
           ],
           "sourceFaceIndices": [
-            24
+            23
           ],
           "surfaceId": "wall-10",
           "cuttingClass": "cut"
         },
         {
-          "id": "wall-036",
-          "faceIndex": 35,
+          "id": "wall-026",
+          "faceIndex": 25,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -2.3648114,
+              -6.8893766,
+              1.0990174
+            ],
+            [
+              -2.3648114,
+              -6.2893763,
+              1.0990174
+            ],
+            [
+              -2.3648114,
+              -6.2893763,
+              1.75
+            ],
+            [
+              -2.3648114,
+              -6.8893762,
+              1.75
+            ]
+          ],
+          "polygon": [
+            [
+              -6.8893766,
+              1.0990174
+            ],
+            [
+              -6.2893763,
+              1.0990174
+            ],
+            [
+              -6.2893763,
+              1.75
+            ],
+            [
+              -6.8893762,
+              1.75
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 650.98,
+          "edgeLengthsMm": [
+            600.0,
+            650.98,
+            600.0,
+            650.98
+          ],
+          "areaM2": 0.3905897,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "wall-026"
+          ],
+          "sourceFaceIndices": [
+            25
+          ],
+          "surfaceId": "wall-10",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "wall-035",
+          "faceIndex": 34,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -15415,10 +15461,10 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-036"
+            "wall-035"
           ],
           "sourceFaceIndices": [
-            35
+            34
           ],
           "surfaceId": "wall-10",
           "cuttingClass": "cut"
@@ -15426,72 +15472,6 @@
         {
           "id": "wall-037",
           "faceIndex": 36,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              -2.3648114,
-              -6.2893763,
-              1.0990174
-            ],
-            [
-              -2.3648114,
-              -6.0893726,
-              1.0990171
-            ],
-            [
-              -2.3648114,
-              -6.0893726,
-              1.75
-            ],
-            [
-              -2.3648114,
-              -6.2893763,
-              1.75
-            ]
-          ],
-          "polygon": [
-            [
-              -6.2893763,
-              1.0990174
-            ],
-            [
-              -6.0893726,
-              1.0990171
-            ],
-            [
-              -6.0893726,
-              1.75
-            ],
-            [
-              -6.2893763,
-              1.75
-            ]
-          ],
-          "widthMm": 200.0,
-          "heightMm": 650.98,
-          "edgeLengthsMm": [
-            200.0,
-            650.98,
-            200.0,
-            650.98
-          ],
-          "areaM2": 0.1301989,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "wall-037"
-          ],
-          "sourceFaceIndices": [
-            36
-          ],
-          "surfaceId": "wall-10",
-          "cuttingClass": "cut"
-        },
-        {
-          "id": "wall-038",
-          "faceIndex": 37,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -15547,10 +15527,76 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-038"
+            "wall-037"
           ],
           "sourceFaceIndices": [
-            37
+            36
+          ],
+          "surfaceId": "wall-10",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "wall-043",
+          "faceIndex": 42,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -2.3648114,
+              -6.2893763,
+              1.0990174
+            ],
+            [
+              -2.3648114,
+              -6.0893726,
+              1.0990171
+            ],
+            [
+              -2.3648114,
+              -6.0893726,
+              1.75
+            ],
+            [
+              -2.3648114,
+              -6.2893763,
+              1.75
+            ]
+          ],
+          "polygon": [
+            [
+              -6.2893763,
+              1.0990174
+            ],
+            [
+              -6.0893726,
+              1.0990171
+            ],
+            [
+              -6.0893726,
+              1.75
+            ],
+            [
+              -6.2893763,
+              1.75
+            ]
+          ],
+          "widthMm": 200.0,
+          "heightMm": 650.98,
+          "edgeLengthsMm": [
+            200.0,
+            650.98,
+            200.0,
+            650.98
+          ],
+          "areaM2": 0.1301989,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "wall-043"
+          ],
+          "sourceFaceIndices": [
+            42
           ],
           "surfaceId": "wall-10",
           "cuttingClass": "cut"
@@ -15558,8 +15604,8 @@
       ],
       "sourceFaces": [
         {
-          "id": "wall-017",
-          "faceIndex": 16,
+          "id": "wall-016",
+          "faceIndex": 15,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -15624,64 +15670,6 @@
             [
               -2.3648107,
               -8.0893745,
-              1.0990174
-            ],
-            [
-              -2.3648114,
-              -7.4893761,
-              1.0990174
-            ],
-            [
-              -2.3648114,
-              -7.4893765,
-              1.75
-            ],
-            [
-              -2.3648107,
-              -8.0893745,
-              1.75
-            ]
-          ],
-          "polygon": [
-            [
-              -8.0893745,
-              1.0990174
-            ],
-            [
-              -7.4893761,
-              1.0990174
-            ],
-            [
-              -7.4893765,
-              1.75
-            ],
-            [
-              -8.0893745,
-              1.75
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 650.98,
-          "edgeLengthsMm": [
-            600.0,
-            650.98,
-            600.0,
-            650.98
-          ],
-          "areaM2": 0.3905884,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null
-        },
-        {
-          "id": "wall-019",
-          "faceIndex": 18,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              -2.3648107,
-              -8.0893745,
               -0.7000004
             ],
             [
@@ -15732,8 +15720,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-020",
-          "faceIndex": 19,
+          "id": "wall-019",
+          "faceIndex": 18,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -15790,11 +15778,16 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-021",
-          "faceIndex": 20,
+          "id": "wall-020",
+          "faceIndex": 19,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
+            [
+              -2.3648107,
+              -8.0893745,
+              1.0990174
+            ],
             [
               -2.3648114,
               -7.4893761,
@@ -15802,35 +15795,30 @@
             ],
             [
               -2.3648114,
-              -6.8893766,
-              1.0990174
-            ],
-            [
-              -2.3648114,
-              -6.8893762,
+              -7.4893765,
               1.75
             ],
             [
-              -2.3648114,
-              -7.4893765,
+              -2.3648107,
+              -8.0893745,
               1.75
             ]
           ],
           "polygon": [
             [
+              -8.0893745,
+              1.0990174
+            ],
+            [
               -7.4893761,
               1.0990174
             ],
             [
-              -6.8893766,
-              1.0990174
-            ],
-            [
-              -6.8893762,
+              -7.4893765,
               1.75
             ],
             [
-              -7.4893765,
+              -8.0893745,
               1.75
             ]
           ],
@@ -15842,14 +15830,14 @@
             600.0,
             650.98
           ],
-          "areaM2": 0.3905895,
+          "areaM2": 0.3905884,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-022",
-          "faceIndex": 21,
+          "id": "wall-021",
+          "faceIndex": 20,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -15906,8 +15894,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-023",
-          "faceIndex": 22,
+          "id": "wall-022",
+          "faceIndex": 21,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -15964,47 +15952,47 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-024",
-          "faceIndex": 23,
+          "id": "wall-023",
+          "faceIndex": 22,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
             [
               -2.3648114,
+              -7.4893761,
+              1.0990174
+            ],
+            [
+              -2.3648114,
               -6.8893766,
               1.0990174
             ],
             [
               -2.3648114,
-              -6.2893763,
-              1.0990174
-            ],
-            [
-              -2.3648114,
-              -6.2893763,
+              -6.8893762,
               1.75
             ],
             [
               -2.3648114,
-              -6.8893762,
+              -7.4893765,
               1.75
             ]
           ],
           "polygon": [
             [
+              -7.4893761,
+              1.0990174
+            ],
+            [
               -6.8893766,
               1.0990174
             ],
             [
-              -6.2893763,
-              1.0990174
-            ],
-            [
-              -6.2893763,
+              -6.8893762,
               1.75
             ],
             [
-              -6.8893762,
+              -7.4893765,
               1.75
             ]
           ],
@@ -16016,14 +16004,14 @@
             600.0,
             650.98
           ],
-          "areaM2": 0.3905897,
+          "areaM2": 0.3905895,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-025",
-          "faceIndex": 24,
+          "id": "wall-024",
+          "faceIndex": 23,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -16080,8 +16068,66 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-036",
-          "faceIndex": 35,
+          "id": "wall-026",
+          "faceIndex": 25,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -2.3648114,
+              -6.8893766,
+              1.0990174
+            ],
+            [
+              -2.3648114,
+              -6.2893763,
+              1.0990174
+            ],
+            [
+              -2.3648114,
+              -6.2893763,
+              1.75
+            ],
+            [
+              -2.3648114,
+              -6.8893762,
+              1.75
+            ]
+          ],
+          "polygon": [
+            [
+              -6.8893766,
+              1.0990174
+            ],
+            [
+              -6.2893763,
+              1.0990174
+            ],
+            [
+              -6.2893763,
+              1.75
+            ],
+            [
+              -6.8893762,
+              1.75
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 650.98,
+          "edgeLengthsMm": [
+            600.0,
+            650.98,
+            600.0,
+            650.98
+          ],
+          "areaM2": 0.3905897,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "wall-035",
+          "faceIndex": 34,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -16146,64 +16192,6 @@
             [
               -2.3648114,
               -6.2893763,
-              1.0990174
-            ],
-            [
-              -2.3648114,
-              -6.0893726,
-              1.0990171
-            ],
-            [
-              -2.3648114,
-              -6.0893726,
-              1.75
-            ],
-            [
-              -2.3648114,
-              -6.2893763,
-              1.75
-            ]
-          ],
-          "polygon": [
-            [
-              -6.2893763,
-              1.0990174
-            ],
-            [
-              -6.0893726,
-              1.0990171
-            ],
-            [
-              -6.0893726,
-              1.75
-            ],
-            [
-              -6.2893763,
-              1.75
-            ]
-          ],
-          "widthMm": 200.0,
-          "heightMm": 650.98,
-          "edgeLengthsMm": [
-            200.0,
-            650.98,
-            200.0,
-            650.98
-          ],
-          "areaM2": 0.1301989,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null
-        },
-        {
-          "id": "wall-038",
-          "faceIndex": 37,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              -2.3648114,
-              -6.2893763,
               -0.7000004
             ],
             [
@@ -16249,6 +16237,64 @@
             599.02
           ],
           "areaM2": 0.1198057,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "wall-043",
+          "faceIndex": 42,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -2.3648114,
+              -6.2893763,
+              1.0990174
+            ],
+            [
+              -2.3648114,
+              -6.0893726,
+              1.0990171
+            ],
+            [
+              -2.3648114,
+              -6.0893726,
+              1.75
+            ],
+            [
+              -2.3648114,
+              -6.2893763,
+              1.75
+            ]
+          ],
+          "polygon": [
+            [
+              -6.2893763,
+              1.0990174
+            ],
+            [
+              -6.0893726,
+              1.0990171
+            ],
+            [
+              -6.0893726,
+              1.75
+            ],
+            [
+              -6.2893763,
+              1.75
+            ]
+          ],
+          "widthMm": 200.0,
+          "heightMm": 650.98,
+          "edgeLengthsMm": [
+            200.0,
+            650.98,
+            200.0,
+            650.98
+          ],
+          "areaM2": 0.1301989,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null
@@ -16346,8 +16392,8 @@
           "cuttingClass": "cut"
         },
         {
-          "id": "wall-026",
-          "faceIndex": 25,
+          "id": "wall-025",
+          "faceIndex": 24,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -16403,10 +16449,10 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-026"
+            "wall-025"
           ],
           "sourceFaceIndices": [
-            25
+            24
           ],
           "surfaceId": "wall-11",
           "cuttingClass": "full"
@@ -16414,72 +16460,6 @@
         {
           "id": "wall-027",
           "faceIndex": 26,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.6351902,
-              -8.0893726,
-              1.0990174
-            ],
-            [
-              0.6351902,
-              -8.0893726,
-              1.75
-            ],
-            [
-              0.6351902,
-              -7.4893727,
-              1.75
-            ],
-            [
-              0.6351902,
-              -7.4893727,
-              1.0990174
-            ]
-          ],
-          "polygon": [
-            [
-              -8.0893726,
-              1.0990174
-            ],
-            [
-              -8.0893726,
-              1.75
-            ],
-            [
-              -7.4893727,
-              1.75
-            ],
-            [
-              -7.4893727,
-              1.0990174
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 650.98,
-          "edgeLengthsMm": [
-            650.98,
-            600.0,
-            650.98,
-            600.0
-          ],
-          "areaM2": 0.3905895,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "wall-027"
-          ],
-          "sourceFaceIndices": [
-            26
-          ],
-          "surfaceId": "wall-11",
-          "cuttingClass": "cut"
-        },
-        {
-          "id": "wall-028",
-          "faceIndex": 27,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -16535,6 +16515,72 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
+            "wall-027"
+          ],
+          "sourceFaceIndices": [
+            26
+          ],
+          "surfaceId": "wall-11",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "wall-028",
+          "faceIndex": 27,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              0.6351902,
+              -8.0893726,
+              1.0990174
+            ],
+            [
+              0.6351902,
+              -8.0893726,
+              1.75
+            ],
+            [
+              0.6351902,
+              -7.4893727,
+              1.75
+            ],
+            [
+              0.6351902,
+              -7.4893727,
+              1.0990174
+            ]
+          ],
+          "polygon": [
+            [
+              -8.0893726,
+              1.0990174
+            ],
+            [
+              -8.0893726,
+              1.75
+            ],
+            [
+              -7.4893727,
+              1.75
+            ],
+            [
+              -7.4893727,
+              1.0990174
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 650.98,
+          "edgeLengthsMm": [
+            650.98,
+            600.0,
+            650.98,
+            600.0
+          ],
+          "areaM2": 0.3905895,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
             "wall-028"
           ],
           "sourceFaceIndices": [
@@ -16546,6 +16592,402 @@
         {
           "id": "wall-029",
           "faceIndex": 28,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              0.6351902,
+              -7.4893727,
+              -0.7000004
+            ],
+            [
+              0.6351902,
+              -7.4893727,
+              -0.1009828
+            ],
+            [
+              0.6351902,
+              -6.8893728,
+              -0.1009828
+            ],
+            [
+              0.6351902,
+              -6.8893728,
+              -0.7000004
+            ]
+          ],
+          "polygon": [
+            [
+              -7.4893727,
+              -0.7000004
+            ],
+            [
+              -7.4893727,
+              -0.1009828
+            ],
+            [
+              -6.8893728,
+              -0.1009828
+            ],
+            [
+              -6.8893728,
+              -0.7000004
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 599.02,
+          "edgeLengthsMm": [
+            599.02,
+            600.0,
+            599.02,
+            600.0
+          ],
+          "areaM2": 0.3594105,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "wall-029"
+          ],
+          "sourceFaceIndices": [
+            28
+          ],
+          "surfaceId": "wall-11",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "wall-030",
+          "faceIndex": 29,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              0.6351902,
+              -6.8893728,
+              -0.1009828
+            ],
+            [
+              0.6351902,
+              -6.8893728,
+              0.2199998
+            ],
+            [
+              0.6351902,
+              -6.2893729,
+              0.2199998
+            ],
+            [
+              0.6351902,
+              -6.2893729,
+              -0.1009828
+            ]
+          ],
+          "polygon": [
+            [
+              -6.8893728,
+              -0.1009828
+            ],
+            [
+              -6.8893728,
+              0.2199998
+            ],
+            [
+              -6.2893729,
+              0.2199998
+            ],
+            [
+              -6.2893729,
+              -0.1009828
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 320.98,
+          "edgeLengthsMm": [
+            320.98,
+            600.0,
+            320.98,
+            600.0
+          ],
+          "areaM2": 0.1925895,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "wall-030"
+          ],
+          "sourceFaceIndices": [
+            29
+          ],
+          "surfaceId": "wall-11",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "wall-031",
+          "faceIndex": 30,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              0.6351902,
+              -6.8893728,
+              1.55
+            ],
+            [
+              0.6351902,
+              -6.8893728,
+              1.75
+            ],
+            [
+              0.6351902,
+              -6.2893729,
+              1.75
+            ],
+            [
+              0.6351902,
+              -6.2893729,
+              1.55
+            ]
+          ],
+          "polygon": [
+            [
+              -6.8893728,
+              1.55
+            ],
+            [
+              -6.8893728,
+              1.75
+            ],
+            [
+              -6.2893729,
+              1.75
+            ],
+            [
+              -6.2893729,
+              1.55
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 200.0,
+          "edgeLengthsMm": [
+            200.0,
+            600.0,
+            200.0,
+            600.0
+          ],
+          "areaM2": 0.12,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "wall-031"
+          ],
+          "sourceFaceIndices": [
+            30
+          ],
+          "surfaceId": "wall-11",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "wall-032",
+          "faceIndex": 31,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              0.6351902,
+              -6.8893728,
+              -0.7000004
+            ],
+            [
+              0.6351902,
+              -6.8893728,
+              -0.1009828
+            ],
+            [
+              0.6351902,
+              -6.2893729,
+              -0.1009828
+            ],
+            [
+              0.6351902,
+              -6.2893729,
+              -0.7000004
+            ]
+          ],
+          "polygon": [
+            [
+              -6.8893728,
+              -0.7000004
+            ],
+            [
+              -6.8893728,
+              -0.1009828
+            ],
+            [
+              -6.2893729,
+              -0.1009828
+            ],
+            [
+              -6.2893729,
+              -0.7000004
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 599.02,
+          "edgeLengthsMm": [
+            599.02,
+            600.0,
+            599.02,
+            600.0
+          ],
+          "areaM2": 0.3594105,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "wall-032"
+          ],
+          "sourceFaceIndices": [
+            31
+          ],
+          "surfaceId": "wall-11",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "wall-033",
+          "faceIndex": 32,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              0.6351902,
+              -6.2893729,
+              1.55
+            ],
+            [
+              0.6351902,
+              -6.2893729,
+              1.75
+            ],
+            [
+              0.6351902,
+              -6.0893726,
+              1.75
+            ],
+            [
+              0.6351902,
+              -6.0893726,
+              1.55
+            ]
+          ],
+          "polygon": [
+            [
+              -6.2893729,
+              1.55
+            ],
+            [
+              -6.2893729,
+              1.75
+            ],
+            [
+              -6.0893726,
+              1.75
+            ],
+            [
+              -6.0893726,
+              1.55
+            ]
+          ],
+          "widthMm": 200.0,
+          "heightMm": 200.0,
+          "edgeLengthsMm": [
+            200.0,
+            200.0,
+            200.0,
+            200.0
+          ],
+          "areaM2": 0.0400001,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "wall-033"
+          ],
+          "sourceFaceIndices": [
+            32
+          ],
+          "surfaceId": "wall-11",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "wall-034",
+          "faceIndex": 33,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              0.6351902,
+              -6.0893726,
+              -0.1009829
+            ],
+            [
+              0.6351902,
+              -6.2893729,
+              -0.1009828
+            ],
+            [
+              0.6351902,
+              -6.2893729,
+              0.2199998
+            ],
+            [
+              0.6351902,
+              -6.0893726,
+              0.2199997
+            ]
+          ],
+          "polygon": [
+            [
+              -6.0893726,
+              -0.1009829
+            ],
+            [
+              -6.2893729,
+              -0.1009828
+            ],
+            [
+              -6.2893729,
+              0.2199998
+            ],
+            [
+              -6.0893726,
+              0.2199997
+            ]
+          ],
+          "widthMm": 200.0,
+          "heightMm": 320.98,
+          "edgeLengthsMm": [
+            200.0,
+            320.98,
+            200.0,
+            320.98
+          ],
+          "areaM2": 0.0641966,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "wall-034"
+          ],
+          "sourceFaceIndices": [
+            33
+          ],
+          "surfaceId": "wall-11",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "wall-036",
+          "faceIndex": 35,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -16621,415 +17063,19 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-029",
-            "wall-039"
+            "wall-036",
+            "wall-038"
           ],
           "sourceFaceIndices": [
-            28,
-            38
+            35,
+            37
           ],
           "surfaceId": "wall-11",
           "cuttingClass": "cut"
         },
         {
-          "id": "wall-030",
-          "faceIndex": 29,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.6351902,
-              -7.4893727,
-              -0.7000004
-            ],
-            [
-              0.6351902,
-              -7.4893727,
-              -0.1009828
-            ],
-            [
-              0.6351902,
-              -6.8893728,
-              -0.1009828
-            ],
-            [
-              0.6351902,
-              -6.8893728,
-              -0.7000004
-            ]
-          ],
-          "polygon": [
-            [
-              -7.4893727,
-              -0.7000004
-            ],
-            [
-              -7.4893727,
-              -0.1009828
-            ],
-            [
-              -6.8893728,
-              -0.1009828
-            ],
-            [
-              -6.8893728,
-              -0.7000004
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 599.02,
-          "edgeLengthsMm": [
-            599.02,
-            600.0,
-            599.02,
-            600.0
-          ],
-          "areaM2": 0.3594105,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "wall-030"
-          ],
-          "sourceFaceIndices": [
-            29
-          ],
-          "surfaceId": "wall-11",
-          "cuttingClass": "cut"
-        },
-        {
-          "id": "wall-031",
-          "faceIndex": 30,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.6351902,
-              -6.8893728,
-              -0.1009828
-            ],
-            [
-              0.6351902,
-              -6.8893728,
-              0.2199998
-            ],
-            [
-              0.6351902,
-              -6.2893729,
-              0.2199998
-            ],
-            [
-              0.6351902,
-              -6.2893729,
-              -0.1009828
-            ]
-          ],
-          "polygon": [
-            [
-              -6.8893728,
-              -0.1009828
-            ],
-            [
-              -6.8893728,
-              0.2199998
-            ],
-            [
-              -6.2893729,
-              0.2199998
-            ],
-            [
-              -6.2893729,
-              -0.1009828
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 320.98,
-          "edgeLengthsMm": [
-            320.98,
-            600.0,
-            320.98,
-            600.0
-          ],
-          "areaM2": 0.1925895,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "wall-031"
-          ],
-          "sourceFaceIndices": [
-            30
-          ],
-          "surfaceId": "wall-11",
-          "cuttingClass": "cut"
-        },
-        {
-          "id": "wall-032",
-          "faceIndex": 31,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.6351902,
-              -6.8893728,
-              1.55
-            ],
-            [
-              0.6351902,
-              -6.8893728,
-              1.75
-            ],
-            [
-              0.6351902,
-              -6.2893729,
-              1.75
-            ],
-            [
-              0.6351902,
-              -6.2893729,
-              1.55
-            ]
-          ],
-          "polygon": [
-            [
-              -6.8893728,
-              1.55
-            ],
-            [
-              -6.8893728,
-              1.75
-            ],
-            [
-              -6.2893729,
-              1.75
-            ],
-            [
-              -6.2893729,
-              1.55
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 200.0,
-          "edgeLengthsMm": [
-            200.0,
-            600.0,
-            200.0,
-            600.0
-          ],
-          "areaM2": 0.12,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "wall-032"
-          ],
-          "sourceFaceIndices": [
-            31
-          ],
-          "surfaceId": "wall-11",
-          "cuttingClass": "cut"
-        },
-        {
-          "id": "wall-033",
-          "faceIndex": 32,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.6351902,
-              -6.8893728,
-              -0.7000004
-            ],
-            [
-              0.6351902,
-              -6.8893728,
-              -0.1009828
-            ],
-            [
-              0.6351902,
-              -6.2893729,
-              -0.1009828
-            ],
-            [
-              0.6351902,
-              -6.2893729,
-              -0.7000004
-            ]
-          ],
-          "polygon": [
-            [
-              -6.8893728,
-              -0.7000004
-            ],
-            [
-              -6.8893728,
-              -0.1009828
-            ],
-            [
-              -6.2893729,
-              -0.1009828
-            ],
-            [
-              -6.2893729,
-              -0.7000004
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 599.02,
-          "edgeLengthsMm": [
-            599.02,
-            600.0,
-            599.02,
-            600.0
-          ],
-          "areaM2": 0.3594105,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "wall-033"
-          ],
-          "sourceFaceIndices": [
-            32
-          ],
-          "surfaceId": "wall-11",
-          "cuttingClass": "cut"
-        },
-        {
-          "id": "wall-034",
-          "faceIndex": 33,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.6351902,
-              -6.2893729,
-              1.55
-            ],
-            [
-              0.6351902,
-              -6.2893729,
-              1.75
-            ],
-            [
-              0.6351902,
-              -6.0893726,
-              1.75
-            ],
-            [
-              0.6351902,
-              -6.0893726,
-              1.55
-            ]
-          ],
-          "polygon": [
-            [
-              -6.2893729,
-              1.55
-            ],
-            [
-              -6.2893729,
-              1.75
-            ],
-            [
-              -6.0893726,
-              1.75
-            ],
-            [
-              -6.0893726,
-              1.55
-            ]
-          ],
-          "widthMm": 200.0,
-          "heightMm": 200.0,
-          "edgeLengthsMm": [
-            200.0,
-            200.0,
-            200.0,
-            200.0
-          ],
-          "areaM2": 0.0400001,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "wall-034"
-          ],
-          "sourceFaceIndices": [
-            33
-          ],
-          "surfaceId": "wall-11",
-          "cuttingClass": "cut"
-        },
-        {
-          "id": "wall-035",
-          "faceIndex": 34,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.6351902,
-              -6.0893726,
-              -0.1009829
-            ],
-            [
-              0.6351902,
-              -6.2893729,
-              -0.1009828
-            ],
-            [
-              0.6351902,
-              -6.2893729,
-              0.2199998
-            ],
-            [
-              0.6351902,
-              -6.0893726,
-              0.2199997
-            ]
-          ],
-          "polygon": [
-            [
-              -6.0893726,
-              -0.1009829
-            ],
-            [
-              -6.2893729,
-              -0.1009828
-            ],
-            [
-              -6.2893729,
-              0.2199998
-            ],
-            [
-              -6.0893726,
-              0.2199997
-            ]
-          ],
-          "widthMm": 200.0,
-          "heightMm": 320.98,
-          "edgeLengthsMm": [
-            200.0,
-            320.98,
-            200.0,
-            320.98
-          ],
-          "areaM2": 0.0641966,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "wall-035"
-          ],
-          "sourceFaceIndices": [
-            34
-          ],
-          "surfaceId": "wall-11",
-          "cuttingClass": "cut"
-        },
-        {
-          "id": "wall-040",
-          "faceIndex": 39,
+          "id": "wall-039",
+          "faceIndex": 38,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -17105,12 +17151,12 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-040",
-            "wall-041"
+            "wall-039",
+            "wall-040"
           ],
           "sourceFaceIndices": [
-            39,
-            40
+            38,
+            39
           ],
           "surfaceId": "wall-11",
           "cuttingClass": "cut"
@@ -17176,8 +17222,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-026",
-          "faceIndex": 25,
+          "id": "wall-025",
+          "faceIndex": 24,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -17242,64 +17288,6 @@
             [
               0.6351902,
               -8.0893726,
-              1.0990174
-            ],
-            [
-              0.6351902,
-              -8.0893726,
-              1.75
-            ],
-            [
-              0.6351902,
-              -7.4893727,
-              1.75
-            ],
-            [
-              0.6351902,
-              -7.4893727,
-              1.0990174
-            ]
-          ],
-          "polygon": [
-            [
-              -8.0893726,
-              1.0990174
-            ],
-            [
-              -8.0893726,
-              1.75
-            ],
-            [
-              -7.4893727,
-              1.75
-            ],
-            [
-              -7.4893727,
-              1.0990174
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 650.98,
-          "edgeLengthsMm": [
-            650.98,
-            600.0,
-            650.98,
-            600.0
-          ],
-          "areaM2": 0.3905895,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null
-        },
-        {
-          "id": "wall-028",
-          "faceIndex": 27,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.6351902,
-              -8.0893726,
               -0.7000004
             ],
             [
@@ -17350,15 +17338,20 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-029",
-          "faceIndex": 28,
+          "id": "wall-028",
+          "faceIndex": 27,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
             [
               0.6351902,
-              -7.4893727,
+              -8.0893726,
               1.0990174
+            ],
+            [
+              0.6351902,
+              -8.0893726,
+              1.75
             ],
             [
               0.6351902,
@@ -17367,49 +17360,44 @@
             ],
             [
               0.6351902,
-              -7.289372,
-              1.55
-            ],
-            [
-              0.6351902,
-              -7.289372,
+              -7.4893727,
               1.0990174
             ]
           ],
           "polygon": [
             [
-              -7.4893727,
+              -8.0893726,
               1.0990174
+            ],
+            [
+              -8.0893726,
+              1.75
             ],
             [
               -7.4893727,
               1.75
             ],
             [
-              -7.289372,
-              1.55
-            ],
-            [
-              -7.289372,
+              -7.4893727,
               1.0990174
             ]
           ],
-          "widthMm": 200.0,
+          "widthMm": 600.0,
           "heightMm": 650.98,
           "edgeLengthsMm": [
             650.98,
-            282.84,
-            450.98,
-            200.0
+            600.0,
+            650.98,
+            600.0
           ],
-          "areaM2": 0.1101969,
-          "rectangle": false,
+          "areaM2": 0.3905895,
+          "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-030",
-          "faceIndex": 29,
+          "id": "wall-029",
+          "faceIndex": 28,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -17466,8 +17454,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-031",
-          "faceIndex": 30,
+          "id": "wall-030",
+          "faceIndex": 29,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -17524,8 +17512,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-032",
-          "faceIndex": 31,
+          "id": "wall-031",
+          "faceIndex": 30,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -17582,8 +17570,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-033",
-          "faceIndex": 32,
+          "id": "wall-032",
+          "faceIndex": 31,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -17640,8 +17628,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-034",
-          "faceIndex": 33,
+          "id": "wall-033",
+          "faceIndex": 32,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -17698,8 +17686,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-035",
-          "faceIndex": 34,
+          "id": "wall-034",
+          "faceIndex": 33,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -17756,8 +17744,66 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-039",
-          "faceIndex": 38,
+          "id": "wall-036",
+          "faceIndex": 35,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              0.6351902,
+              -7.4893727,
+              1.0990174
+            ],
+            [
+              0.6351902,
+              -7.4893727,
+              1.75
+            ],
+            [
+              0.6351902,
+              -7.289372,
+              1.55
+            ],
+            [
+              0.6351902,
+              -7.289372,
+              1.0990174
+            ]
+          ],
+          "polygon": [
+            [
+              -7.4893727,
+              1.0990174
+            ],
+            [
+              -7.4893727,
+              1.75
+            ],
+            [
+              -7.289372,
+              1.55
+            ],
+            [
+              -7.289372,
+              1.0990174
+            ]
+          ],
+          "widthMm": 200.0,
+          "heightMm": 650.98,
+          "edgeLengthsMm": [
+            650.98,
+            282.84,
+            450.98,
+            200.0
+          ],
+          "areaM2": 0.1101969,
+          "rectangle": false,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "wall-038",
+          "faceIndex": 37,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -17814,8 +17860,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-040",
-          "faceIndex": 39,
+          "id": "wall-039",
+          "faceIndex": 38,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -17872,8 +17918,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-041",
-          "faceIndex": 40,
+          "id": "wall-040",
+          "faceIndex": 39,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -17948,7 +17994,7 @@
         "X",
         "Z"
       ],
-      "planeCoordinate": -6.089371681213379,
+      "planeCoordinate": -6.089371204376221,
       "nominalMm": [
         1200,
         600
@@ -17956,179 +18002,47 @@
       "sourceObject": "一楼墙面区域排版1200x600",
       "tiles": [
         {
-          "id": "wall-042",
-          "faceIndex": 41,
+          "id": "wall-041",
+          "faceIndex": 40,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
             [
-              -1.7648098,
-              -6.0893707,
-              -0.1009827
-            ],
-            [
-              -1.7648098,
-              -6.0893707,
-              1.0990174
-            ],
-            [
-              -2.3648114,
-              -6.0893726,
-              1.0990171
-            ],
-            [
-              -2.3648114,
-              -6.0893726,
-              -0.1009829
-            ]
-          ],
-          "polygon": [
-            [
-              -1.7648098,
-              -0.1009827
-            ],
-            [
-              -1.7648098,
-              1.0990174
-            ],
-            [
-              -2.3648114,
-              1.0990171
-            ],
-            [
-              -2.3648114,
-              -0.1009829
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 1200.0,
-          "edgeLengthsMm": [
-            1200.0,
-            600.0,
-            1200.0,
-            600.0
-          ],
-          "areaM2": 0.7200019,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "wall-042"
-          ],
-          "sourceFaceIndices": [
-            41
-          ],
-          "surfaceId": "wall-12",
-          "cuttingClass": "full"
-        },
-        {
-          "id": "wall-043",
-          "faceIndex": 42,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              -1.7648098,
-              -6.0893707,
-              1.0990174
-            ],
-            [
-              -1.7648098,
-              -6.0893707,
-              1.75
-            ],
-            [
-              -2.3648114,
-              -6.0893726,
-              1.75
-            ],
-            [
-              -2.3648114,
-              -6.0893726,
-              1.0990171
-            ]
-          ],
-          "polygon": [
-            [
-              -1.7648098,
-              1.0990174
-            ],
-            [
-              -1.7648098,
-              1.75
-            ],
-            [
-              -2.3648114,
-              1.75
-            ],
-            [
-              -2.3648114,
-              1.0990171
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 650.98,
-          "edgeLengthsMm": [
-            650.98,
-            600.0,
-            650.98,
-            600.0
-          ],
-          "areaM2": 0.3905907,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "wall-043"
-          ],
-          "sourceFaceIndices": [
-            42
-          ],
-          "surfaceId": "wall-12",
-          "cuttingClass": "cut"
-        },
-        {
-          "id": "wall-044",
-          "faceIndex": 43,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              -1.7648098,
+              -1.6648123,
               -6.0893707,
               -0.7000004
             ],
             [
-              -1.7648098,
+              -1.6648123,
               -6.0893707,
               -0.1009827
             ],
             [
-              -2.3648114,
-              -6.0893726,
-              -0.1009829
+              -2.2648115,
+              -6.0893717,
+              -0.1009828
             ],
             [
-              -2.3648114,
-              -6.0893726,
+              -2.2648115,
+              -6.0893717,
               -0.7000004
             ]
           ],
           "polygon": [
             [
-              -1.7648098,
+              -1.6648123,
               -0.7000004
             ],
             [
-              -1.7648098,
+              -1.6648123,
               -0.1009827
             ],
             [
-              -2.3648114,
-              -0.1009829
+              -2.2648115,
+              -0.1009828
             ],
             [
-              -2.3648114,
+              -2.2648115,
               -0.7000004
             ]
           ],
@@ -18140,61 +18054,127 @@
             599.02,
             600.0
           ],
-          "areaM2": 0.3594115,
+          "areaM2": 0.3594101,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-044"
+            "wall-041"
           ],
           "sourceFaceIndices": [
-            43
+            40
           ],
           "surfaceId": "wall-12",
           "cuttingClass": "cut"
         },
         {
-          "id": "wall-045",
-          "faceIndex": 44,
+          "id": "wall-042",
+          "faceIndex": 41,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
             [
-              -1.1648082,
+              -2.2648115,
+              -6.0893717,
+              -0.1009828
+            ],
+            [
+              -2.2648115,
+              -6.0893717,
+              1.0990174
+            ],
+            [
+              -2.3648114,
+              -6.0893726,
+              1.0990171
+            ],
+            [
+              -2.3648114,
+              -6.0893726,
+              -0.1009829
+            ]
+          ],
+          "polygon": [
+            [
+              -2.2648115,
+              -0.1009828
+            ],
+            [
+              -2.2648115,
+              1.0990174
+            ],
+            [
+              -2.3648114,
+              1.0990171
+            ],
+            [
+              -2.3648114,
+              -0.1009829
+            ]
+          ],
+          "widthMm": 100.0,
+          "heightMm": 1200.0,
+          "edgeLengthsMm": [
+            1200.0,
+            100.0,
+            1200.0,
+            100.0
+          ],
+          "areaM2": 0.1199999,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "wall-042"
+          ],
+          "sourceFaceIndices": [
+            41
+          ],
+          "surfaceId": "wall-12",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "wall-044",
+          "faceIndex": 43,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.0648106,
               -6.0893707,
               -0.1009827
             ],
             [
-              -1.1648082,
+              -1.0648106,
               -6.0893707,
               1.0990174
             ],
             [
-              -1.7648098,
+              -1.6648123,
               -6.0893707,
               1.0990174
             ],
             [
-              -1.7648098,
+              -1.6648123,
               -6.0893707,
               -0.1009827
             ]
           ],
           "polygon": [
             [
-              -1.1648082,
+              -1.0648106,
               -0.1009827
             ],
             [
-              -1.1648082,
+              -1.0648106,
               1.0990174
             ],
             [
-              -1.7648098,
+              -1.6648123,
               1.0990174
             ],
             [
-              -1.7648098,
+              -1.6648123,
               -0.1009827
             ]
           ],
@@ -18211,13 +18191,81 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-045"
+            "wall-044"
           ],
           "sourceFaceIndices": [
-            44
+            43
           ],
           "surfaceId": "wall-12",
           "cuttingClass": "full"
+        },
+        {
+          "id": "wall-045",
+          "faceIndex": 44,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.6648123,
+              -6.0893707,
+              1.0990174
+            ],
+            [
+              -1.0648106,
+              -6.0893707,
+              1.0990174
+            ],
+            [
+              -1.0648106,
+              -6.0893707,
+              1.75
+            ],
+            [
+              -1.6648123,
+              -6.0893707,
+              1.75
+            ]
+          ],
+          "polygon": [
+            [
+              -1.6648123,
+              1.0990174
+            ],
+            [
+              -1.0648106,
+              1.0990174
+            ],
+            [
+              -1.0648106,
+              1.75
+            ],
+            [
+              -1.6648123,
+              1.75
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 650.98,
+          "edgeLengthsMm": [
+            600.0,
+            650.98,
+            600.0,
+            650.98
+          ],
+          "areaM2": 0.3905907,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "wall-045",
+            "wall-057"
+          ],
+          "sourceFaceIndices": [
+            44,
+            56
+          ],
+          "surfaceId": "wall-12",
+          "cuttingClass": "cut"
         },
         {
           "id": "wall-046",
@@ -18226,53 +18274,53 @@
           "materialIndex": 0,
           "points": [
             [
-              -1.1648082,
+              -1.0648106,
               -6.0893707,
-              1.0990174
+              -0.7000004
             ],
             [
-              -1.1648082,
+              -1.0648106,
               -6.0893707,
-              1.75
+              -0.1009827
             ],
             [
-              -1.7648098,
+              -1.6648123,
               -6.0893707,
-              1.75
+              -0.1009827
             ],
             [
-              -1.7648098,
+              -1.6648123,
               -6.0893707,
-              1.0990174
+              -0.7000004
             ]
           ],
           "polygon": [
             [
-              -1.1648082,
-              1.0990174
+              -1.0648106,
+              -0.7000004
             ],
             [
-              -1.1648082,
-              1.75
+              -1.0648106,
+              -0.1009827
             ],
             [
-              -1.7648098,
-              1.75
+              -1.6648123,
+              -0.1009827
             ],
             [
-              -1.7648098,
-              1.0990174
+              -1.6648123,
+              -0.7000004
             ]
           ],
           "widthMm": 600.0,
-          "heightMm": 650.98,
+          "heightMm": 599.02,
           "edgeLengthsMm": [
-            650.98,
+            599.02,
             600.0,
-            650.98,
+            599.02,
             600.0
           ],
-          "areaM2": 0.3905907,
+          "areaM2": 0.3594117,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
@@ -18292,53 +18340,53 @@
           "materialIndex": 0,
           "points": [
             [
-              -1.1648082,
-              -6.0893707,
-              -0.7000004
+              0.5351894,
+              -6.0893726,
+              -0.1009828
             ],
             [
-              -1.1648082,
-              -6.0893707,
+              0.5351894,
+              -6.0893726,
+              1.0990174
+            ],
+            [
+              -0.0648115,
+              -6.0893726,
+              1.0990174
+            ],
+            [
+              -0.0648115,
+              -6.0893726,
               -0.1009827
-            ],
-            [
-              -1.7648098,
-              -6.0893707,
-              -0.1009827
-            ],
-            [
-              -1.7648098,
-              -6.0893707,
-              -0.7000004
             ]
           ],
           "polygon": [
             [
-              -1.1648082,
-              -0.7000004
+              0.5351894,
+              -0.1009828
             ],
             [
-              -1.1648082,
+              0.5351894,
+              1.0990174
+            ],
+            [
+              -0.0648115,
+              1.0990174
+            ],
+            [
+              -0.0648115,
               -0.1009827
-            ],
-            [
-              -1.7648098,
-              -0.1009827
-            ],
-            [
-              -1.7648098,
-              -0.7000004
             ]
           ],
           "widthMm": 600.0,
-          "heightMm": 599.02,
+          "heightMm": 1200.0,
           "edgeLengthsMm": [
-            599.02,
+            1200.0,
             600.0,
-            599.02,
+            1200.0,
             600.0
           ],
-          "areaM2": 0.3594117,
+          "areaM2": 0.7200012,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
@@ -18349,7 +18397,7 @@
             46
           ],
           "surfaceId": "wall-12",
-          "cuttingClass": "cut"
+          "cuttingClass": "full"
         },
         {
           "id": "wall-048",
@@ -18358,53 +18406,53 @@
           "materialIndex": 0,
           "points": [
             [
-              0.0351895,
-              -6.0893726,
-              -0.1009828
-            ],
-            [
-              0.0351895,
+              0.5351894,
               -6.0893726,
               1.0990174
+            ],
+            [
+              0.5351894,
+              -6.0893726,
+              1.75
+            ],
+            [
+              -0.0648115,
+              -6.0893726,
+              1.75
             ],
             [
               -0.0648115,
               -6.0893726,
               1.0990174
-            ],
-            [
-              -0.0648115,
-              -6.0893726,
-              -0.1009827
             ]
           ],
           "polygon": [
             [
-              0.0351895,
-              -0.1009828
+              0.5351894,
+              1.0990174
             ],
             [
-              0.0351895,
-              1.0990174
+              0.5351894,
+              1.75
+            ],
+            [
+              -0.0648115,
+              1.75
             ],
             [
               -0.0648115,
               1.0990174
-            ],
-            [
-              -0.0648115,
-              -0.1009827
             ]
           ],
-          "widthMm": 100.0,
-          "heightMm": 1200.0,
+          "widthMm": 600.0,
+          "heightMm": 650.98,
           "edgeLengthsMm": [
-            1200.0,
-            100.0,
-            1200.0,
-            100.0
+            650.98,
+            600.0,
+            650.98,
+            600.0
           ],
-          "areaM2": 0.1200011,
+          "areaM2": 0.3905901,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
@@ -18424,53 +18472,53 @@
           "materialIndex": 0,
           "points": [
             [
-              0.0351895,
+              0.5351894,
               -6.0893726,
-              1.0990174
+              -0.7000004
             ],
             [
-              0.0351894,
+              0.5351894,
               -6.0893726,
-              1.75
-            ],
-            [
-              -0.0648115,
-              -6.0893726,
-              1.75
+              -0.1009828
             ],
             [
               -0.0648115,
               -6.0893726,
-              1.0990174
+              -0.1009827
+            ],
+            [
+              -0.0648115,
+              -6.0893726,
+              -0.7000004
             ]
           ],
           "polygon": [
             [
-              0.0351895,
-              1.0990174
+              0.5351894,
+              -0.7000004
             ],
             [
-              0.0351894,
-              1.75
-            ],
-            [
-              -0.0648115,
-              1.75
+              0.5351894,
+              -0.1009828
             ],
             [
               -0.0648115,
-              1.0990174
+              -0.1009827
+            ],
+            [
+              -0.0648115,
+              -0.7000004
             ]
           ],
-          "widthMm": 100.0,
-          "heightMm": 650.98,
+          "widthMm": 600.0,
+          "heightMm": 599.02,
           "edgeLengthsMm": [
-            650.98,
-            100.0,
-            650.98,
-            100.0
+            599.02,
+            600.0,
+            599.02,
+            600.0
           ],
-          "areaM2": 0.0650988,
+          "areaM2": 0.3594112,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
@@ -18490,41 +18538,41 @@
           "materialIndex": 0,
           "points": [
             [
-              0.0351895,
+              0.6351902,
               -6.0893726,
               -0.7000004
             ],
             [
-              0.0351895,
+              0.6351902,
+              -6.0893726,
+              -0.1009829
+            ],
+            [
+              0.5351894,
               -6.0893726,
               -0.1009828
             ],
             [
-              -0.0648115,
-              -6.0893726,
-              -0.1009827
-            ],
-            [
-              -0.0648115,
+              0.5351894,
               -6.0893726,
               -0.7000004
             ]
           ],
           "polygon": [
             [
-              0.0351895,
+              0.6351902,
               -0.7000004
             ],
             [
-              0.0351895,
+              0.6351902,
+              -0.1009829
+            ],
+            [
+              0.5351894,
               -0.1009828
             ],
             [
-              -0.0648115,
-              -0.1009827
-            ],
-            [
-              -0.0648115,
+              0.5351894,
               -0.7000004
             ]
           ],
@@ -18536,7 +18584,7 @@
             599.02,
             100.0
           ],
-          "areaM2": 0.0599023,
+          "areaM2": 0.0599022,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
@@ -18558,51 +18606,51 @@
             [
               0.6351902,
               -6.0893726,
-              -0.7000004
+              1.0990174
             ],
             [
               0.6351902,
               -6.0893726,
-              -0.1009829
+              1.75
             ],
             [
-              0.0351895,
+              0.5351894,
               -6.0893726,
-              -0.1009828
+              1.75
             ],
             [
-              0.0351895,
+              0.5351894,
               -6.0893726,
-              -0.7000004
+              1.0990174
             ]
           ],
           "polygon": [
             [
               0.6351902,
-              -0.7000004
+              1.0990174
             ],
             [
               0.6351902,
-              -0.1009829
+              1.75
             ],
             [
-              0.0351895,
-              -0.1009828
+              0.5351894,
+              1.75
             ],
             [
-              0.0351895,
-              -0.7000004
+              0.5351894,
+              1.0990174
             ]
           ],
-          "widthMm": 600.0,
-          "heightMm": 599.02,
+          "widthMm": 100.0,
+          "heightMm": 650.98,
           "edgeLengthsMm": [
-            599.02,
-            600.0,
-            599.02,
-            600.0
+            650.98,
+            100.0,
+            650.98,
+            100.0
           ],
-          "areaM2": 0.359411,
+          "areaM2": 0.0650988,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
@@ -18624,51 +18672,51 @@
             [
               0.6351902,
               -6.0893726,
-              1.0990174
+              -0.1009829
             ],
             [
               0.6351902,
               -6.0893726,
-              1.75
+              1.0990174
             ],
             [
-              0.0351894,
-              -6.0893726,
-              1.75
-            ],
-            [
-              0.0351895,
+              0.5351894,
               -6.0893726,
               1.0990174
+            ],
+            [
+              0.5351894,
+              -6.0893726,
+              -0.1009828
             ]
           ],
           "polygon": [
             [
               0.6351902,
-              1.0990174
+              -0.1009829
             ],
             [
               0.6351902,
-              1.75
-            ],
-            [
-              0.0351894,
-              1.75
-            ],
-            [
-              0.0351895,
               1.0990174
+            ],
+            [
+              0.5351894,
+              1.0990174
+            ],
+            [
+              0.5351894,
+              -0.1009828
             ]
           ],
-          "widthMm": 600.0,
-          "heightMm": 650.98,
+          "widthMm": 100.0,
+          "heightMm": 1200.0,
           "edgeLengthsMm": [
-            650.98,
-            600.0,
-            650.98,
-            600.0
+            1200.0,
+            100.0,
+            1200.0,
+            100.0
           ],
-          "areaM2": 0.3905901,
+          "areaM2": 0.120001,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
@@ -18688,41 +18736,41 @@
           "materialIndex": 0,
           "points": [
             [
-              0.6351902,
-              -6.0893726,
-              -0.1009829
+              -1.6648123,
+              -6.0893707,
+              -0.1009827
             ],
             [
-              0.6351902,
-              -6.0893726,
+              -1.6648123,
+              -6.0893707,
               1.0990174
             ],
             [
-              0.0351895,
-              -6.0893726,
+              -2.2648115,
+              -6.0893717,
               1.0990174
             ],
             [
-              0.0351895,
-              -6.0893726,
+              -2.2648115,
+              -6.0893717,
               -0.1009828
             ]
           ],
           "polygon": [
             [
-              0.6351902,
-              -0.1009829
+              -1.6648123,
+              -0.1009827
             ],
             [
-              0.6351902,
+              -1.6648123,
               1.0990174
             ],
             [
-              0.0351895,
+              -2.2648115,
               1.0990174
             ],
             [
-              0.0351895,
+              -2.2648115,
               -0.1009828
             ]
           ],
@@ -18734,7 +18782,7 @@
             1200.0,
             600.0
           ],
-          "areaM2": 0.7200011,
+          "areaM2": 0.7199991,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
@@ -18746,81 +18794,21 @@
           ],
           "surfaceId": "wall-12",
           "cuttingClass": "full"
-        }
-      ],
-      "sourceFaces": [
-        {
-          "id": "wall-042",
-          "faceIndex": 41,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              -1.7648098,
-              -6.0893707,
-              -0.1009827
-            ],
-            [
-              -1.7648098,
-              -6.0893707,
-              1.0990174
-            ],
-            [
-              -2.3648114,
-              -6.0893726,
-              1.0990171
-            ],
-            [
-              -2.3648114,
-              -6.0893726,
-              -0.1009829
-            ]
-          ],
-          "polygon": [
-            [
-              -1.7648098,
-              -0.1009827
-            ],
-            [
-              -1.7648098,
-              1.0990174
-            ],
-            [
-              -2.3648114,
-              1.0990171
-            ],
-            [
-              -2.3648114,
-              -0.1009829
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 1200.0,
-          "edgeLengthsMm": [
-            1200.0,
-            600.0,
-            1200.0,
-            600.0
-          ],
-          "areaM2": 0.7200019,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null
         },
         {
-          "id": "wall-043",
-          "faceIndex": 42,
+          "id": "wall-054",
+          "faceIndex": 53,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
             [
-              -1.7648098,
-              -6.0893707,
+              -2.2648115,
+              -6.0893717,
               1.0990174
             ],
             [
-              -1.7648098,
-              -6.0893707,
+              -2.2648115,
+              -6.0893717,
               1.75
             ],
             [
@@ -18836,11 +18824,11 @@
           ],
           "polygon": [
             [
-              -1.7648098,
+              -2.2648115,
               1.0990174
             ],
             [
-              -1.7648098,
+              -2.2648115,
               1.75
             ],
             [
@@ -18850,6 +18838,138 @@
             [
               -2.3648114,
               1.0990171
+            ]
+          ],
+          "widthMm": 100.0,
+          "heightMm": 650.98,
+          "edgeLengthsMm": [
+            650.98,
+            100.0,
+            650.98,
+            100.0
+          ],
+          "areaM2": 0.0650982,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "wall-054"
+          ],
+          "sourceFaceIndices": [
+            53
+          ],
+          "surfaceId": "wall-12",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "wall-055",
+          "faceIndex": 54,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -2.2648115,
+              -6.0893717,
+              -0.7000004
+            ],
+            [
+              -2.2648115,
+              -6.0893717,
+              -0.1009828
+            ],
+            [
+              -2.3648114,
+              -6.0893726,
+              -0.1009829
+            ],
+            [
+              -2.3648114,
+              -6.0893726,
+              -0.7000004
+            ]
+          ],
+          "polygon": [
+            [
+              -2.2648115,
+              -0.7000004
+            ],
+            [
+              -2.2648115,
+              -0.1009828
+            ],
+            [
+              -2.3648114,
+              -0.1009829
+            ],
+            [
+              -2.3648114,
+              -0.7000004
+            ]
+          ],
+          "widthMm": 100.0,
+          "heightMm": 599.02,
+          "edgeLengthsMm": [
+            599.02,
+            100.0,
+            599.02,
+            100.0
+          ],
+          "areaM2": 0.0599017,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "wall-055"
+          ],
+          "sourceFaceIndices": [
+            54
+          ],
+          "surfaceId": "wall-12",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "wall-056",
+          "faceIndex": 55,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.6648123,
+              -6.0893707,
+              1.0990174
+            ],
+            [
+              -1.6648123,
+              -6.0893707,
+              1.75
+            ],
+            [
+              -2.2648115,
+              -6.0893717,
+              1.75
+            ],
+            [
+              -2.2648115,
+              -6.0893717,
+              1.0990174
+            ]
+          ],
+          "polygon": [
+            [
+              -1.6648123,
+              1.0990174
+            ],
+            [
+              -1.6648123,
+              1.75
+            ],
+            [
+              -2.2648115,
+              1.75
+            ],
+            [
+              -2.2648115,
+              1.0990174
             ]
           ],
           "widthMm": 600.0,
@@ -18860,53 +18980,129 @@
             650.98,
             600.0
           ],
-          "areaM2": 0.3905907,
+          "areaM2": 0.390589,
           "rectangle": true,
           "oversize": false,
-          "heightMmFromOrigin": null
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "wall-056"
+          ],
+          "sourceFaceIndices": [
+            55
+          ],
+          "surfaceId": "wall-12",
+          "cuttingClass": "cut"
         },
         {
-          "id": "wall-044",
-          "faceIndex": 43,
+          "id": "wall-058",
+          "faceIndex": 57,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
             [
-              -1.7648098,
+              -1.0648106,
+              -6.0893707,
+              1.75
+            ],
+            [
+              -1.0648106,
+              -6.0893707,
+              1.3999999
+            ],
+            [
+              -0.0648115,
+              -6.0893707,
+              1.3999999
+            ],
+            [
+              -0.0648115,
+              -6.0893726,
+              1.75
+            ]
+          ],
+          "polygon": [
+            [
+              -1.0648106,
+              1.75
+            ],
+            [
+              -1.0648106,
+              1.3999999
+            ],
+            [
+              -0.0648115,
+              1.3999999
+            ],
+            [
+              -0.0648115,
+              1.75
+            ]
+          ],
+          "widthMm": 1000.0,
+          "heightMm": 350.0,
+          "edgeLengthsMm": [
+            350.0,
+            1000.0,
+            350.0,
+            1000.0
+          ],
+          "areaM2": 0.3499999,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "wall-058"
+          ],
+          "sourceFaceIndices": [
+            57
+          ],
+          "surfaceId": "wall-12",
+          "cuttingClass": "cut"
+        }
+      ],
+      "sourceFaces": [
+        {
+          "id": "wall-041",
+          "faceIndex": 40,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.6648123,
               -6.0893707,
               -0.7000004
             ],
             [
-              -1.7648098,
+              -1.6648123,
               -6.0893707,
               -0.1009827
             ],
             [
-              -2.3648114,
-              -6.0893726,
-              -0.1009829
+              -2.2648115,
+              -6.0893717,
+              -0.1009828
             ],
             [
-              -2.3648114,
-              -6.0893726,
+              -2.2648115,
+              -6.0893717,
               -0.7000004
             ]
           ],
           "polygon": [
             [
-              -1.7648098,
+              -1.6648123,
               -0.7000004
             ],
             [
-              -1.7648098,
+              -1.6648123,
               -0.1009827
             ],
             [
-              -2.3648114,
-              -0.1009829
+              -2.2648115,
+              -0.1009828
             ],
             [
-              -2.3648114,
+              -2.2648115,
               -0.7000004
             ]
           ],
@@ -18918,53 +19114,111 @@
             599.02,
             600.0
           ],
-          "areaM2": 0.3594115,
+          "areaM2": 0.3594101,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-045",
-          "faceIndex": 44,
+          "id": "wall-042",
+          "faceIndex": 41,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
             [
-              -1.1648082,
+              -2.2648115,
+              -6.0893717,
+              -0.1009828
+            ],
+            [
+              -2.2648115,
+              -6.0893717,
+              1.0990174
+            ],
+            [
+              -2.3648114,
+              -6.0893726,
+              1.0990171
+            ],
+            [
+              -2.3648114,
+              -6.0893726,
+              -0.1009829
+            ]
+          ],
+          "polygon": [
+            [
+              -2.2648115,
+              -0.1009828
+            ],
+            [
+              -2.2648115,
+              1.0990174
+            ],
+            [
+              -2.3648114,
+              1.0990171
+            ],
+            [
+              -2.3648114,
+              -0.1009829
+            ]
+          ],
+          "widthMm": 100.0,
+          "heightMm": 1200.0,
+          "edgeLengthsMm": [
+            1200.0,
+            100.0,
+            1200.0,
+            100.0
+          ],
+          "areaM2": 0.1199999,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "wall-044",
+          "faceIndex": 43,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.0648106,
               -6.0893707,
               -0.1009827
             ],
             [
-              -1.1648082,
+              -1.0648106,
               -6.0893707,
               1.0990174
             ],
             [
-              -1.7648098,
+              -1.6648123,
               -6.0893707,
               1.0990174
             ],
             [
-              -1.7648098,
+              -1.6648123,
               -6.0893707,
               -0.1009827
             ]
           ],
           "polygon": [
             [
-              -1.1648082,
+              -1.0648106,
               -0.1009827
             ],
             [
-              -1.1648082,
+              -1.0648106,
               1.0990174
             ],
             [
-              -1.7648098,
+              -1.6648123,
               1.0990174
             ],
             [
-              -1.7648098,
+              -1.6648123,
               -0.1009827
             ]
           ],
@@ -18982,105 +19236,95 @@
           "heightMmFromOrigin": null
         },
         {
+          "id": "wall-045",
+          "faceIndex": 44,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.0648106,
+              -6.0893707,
+              1.3999999
+            ],
+            [
+              -1.0648106,
+              -6.0893707,
+              1.75
+            ],
+            [
+              -1.6648123,
+              -6.0893707,
+              1.75
+            ]
+          ],
+          "polygon": [
+            [
+              -1.0648106,
+              1.3999999
+            ],
+            [
+              -1.0648106,
+              1.75
+            ],
+            [
+              -1.6648123,
+              1.75
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 350.0,
+          "edgeLengthsMm": [
+            350.0,
+            600.0,
+            694.62
+          ],
+          "areaM2": 0.1050003,
+          "rectangle": false,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
           "id": "wall-046",
           "faceIndex": 45,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
             [
-              -1.1648082,
-              -6.0893707,
-              1.0990174
-            ],
-            [
-              -1.1648082,
-              -6.0893707,
-              1.75
-            ],
-            [
-              -1.7648098,
-              -6.0893707,
-              1.75
-            ],
-            [
-              -1.7648098,
-              -6.0893707,
-              1.0990174
-            ]
-          ],
-          "polygon": [
-            [
-              -1.1648082,
-              1.0990174
-            ],
-            [
-              -1.1648082,
-              1.75
-            ],
-            [
-              -1.7648098,
-              1.75
-            ],
-            [
-              -1.7648098,
-              1.0990174
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 650.98,
-          "edgeLengthsMm": [
-            650.98,
-            600.0,
-            650.98,
-            600.0
-          ],
-          "areaM2": 0.3905907,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null
-        },
-        {
-          "id": "wall-047",
-          "faceIndex": 46,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              -1.1648082,
+              -1.0648106,
               -6.0893707,
               -0.7000004
             ],
             [
-              -1.1648082,
+              -1.0648106,
               -6.0893707,
               -0.1009827
             ],
             [
-              -1.7648098,
+              -1.6648123,
               -6.0893707,
               -0.1009827
             ],
             [
-              -1.7648098,
+              -1.6648123,
               -6.0893707,
               -0.7000004
             ]
           ],
           "polygon": [
             [
-              -1.1648082,
+              -1.0648106,
               -0.7000004
             ],
             [
-              -1.1648082,
+              -1.0648106,
               -0.1009827
             ],
             [
-              -1.7648098,
+              -1.6648123,
               -0.1009827
             ],
             [
-              -1.7648098,
+              -1.6648123,
               -0.7000004
             ]
           ],
@@ -19098,76 +19342,76 @@
           "heightMmFromOrigin": null
         },
         {
+          "id": "wall-047",
+          "faceIndex": 46,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              0.5351894,
+              -6.0893726,
+              -0.1009828
+            ],
+            [
+              0.5351894,
+              -6.0893726,
+              1.0990174
+            ],
+            [
+              -0.0648115,
+              -6.0893726,
+              1.0990174
+            ],
+            [
+              -0.0648115,
+              -6.0893726,
+              -0.1009827
+            ]
+          ],
+          "polygon": [
+            [
+              0.5351894,
+              -0.1009828
+            ],
+            [
+              0.5351894,
+              1.0990174
+            ],
+            [
+              -0.0648115,
+              1.0990174
+            ],
+            [
+              -0.0648115,
+              -0.1009827
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 1200.0,
+          "edgeLengthsMm": [
+            1200.0,
+            600.0,
+            1200.0,
+            600.0
+          ],
+          "areaM2": 0.7200012,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
           "id": "wall-048",
           "faceIndex": 47,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
             [
-              0.0351895,
-              -6.0893726,
-              -0.1009828
-            ],
-            [
-              0.0351895,
+              0.5351894,
               -6.0893726,
               1.0990174
             ],
             [
-              -0.0648115,
-              -6.0893726,
-              1.0990174
-            ],
-            [
-              -0.0648115,
-              -6.0893726,
-              -0.1009827
-            ]
-          ],
-          "polygon": [
-            [
-              0.0351895,
-              -0.1009828
-            ],
-            [
-              0.0351895,
-              1.0990174
-            ],
-            [
-              -0.0648115,
-              1.0990174
-            ],
-            [
-              -0.0648115,
-              -0.1009827
-            ]
-          ],
-          "widthMm": 100.0,
-          "heightMm": 1200.0,
-          "edgeLengthsMm": [
-            1200.0,
-            100.0,
-            1200.0,
-            100.0
-          ],
-          "areaM2": 0.1200011,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null
-        },
-        {
-          "id": "wall-049",
-          "faceIndex": 48,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.0351895,
-              -6.0893726,
-              1.0990174
-            ],
-            [
-              0.0351894,
+              0.5351894,
               -6.0893726,
               1.75
             ],
@@ -19184,11 +19428,11 @@
           ],
           "polygon": [
             [
-              0.0351895,
+              0.5351894,
               1.0990174
             ],
             [
-              0.0351894,
+              0.5351894,
               1.75
             ],
             [
@@ -19197,180 +19441,6 @@
             ],
             [
               -0.0648115,
-              1.0990174
-            ]
-          ],
-          "widthMm": 100.0,
-          "heightMm": 650.98,
-          "edgeLengthsMm": [
-            650.98,
-            100.0,
-            650.98,
-            100.0
-          ],
-          "areaM2": 0.0650988,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null
-        },
-        {
-          "id": "wall-050",
-          "faceIndex": 49,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.0351895,
-              -6.0893726,
-              -0.7000004
-            ],
-            [
-              0.0351895,
-              -6.0893726,
-              -0.1009828
-            ],
-            [
-              -0.0648115,
-              -6.0893726,
-              -0.1009827
-            ],
-            [
-              -0.0648115,
-              -6.0893726,
-              -0.7000004
-            ]
-          ],
-          "polygon": [
-            [
-              0.0351895,
-              -0.7000004
-            ],
-            [
-              0.0351895,
-              -0.1009828
-            ],
-            [
-              -0.0648115,
-              -0.1009827
-            ],
-            [
-              -0.0648115,
-              -0.7000004
-            ]
-          ],
-          "widthMm": 100.0,
-          "heightMm": 599.02,
-          "edgeLengthsMm": [
-            599.02,
-            100.0,
-            599.02,
-            100.0
-          ],
-          "areaM2": 0.0599023,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null
-        },
-        {
-          "id": "wall-051",
-          "faceIndex": 50,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.6351902,
-              -6.0893726,
-              -0.7000004
-            ],
-            [
-              0.6351902,
-              -6.0893726,
-              -0.1009829
-            ],
-            [
-              0.0351895,
-              -6.0893726,
-              -0.1009828
-            ],
-            [
-              0.0351895,
-              -6.0893726,
-              -0.7000004
-            ]
-          ],
-          "polygon": [
-            [
-              0.6351902,
-              -0.7000004
-            ],
-            [
-              0.6351902,
-              -0.1009829
-            ],
-            [
-              0.0351895,
-              -0.1009828
-            ],
-            [
-              0.0351895,
-              -0.7000004
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 599.02,
-          "edgeLengthsMm": [
-            599.02,
-            600.0,
-            599.02,
-            600.0
-          ],
-          "areaM2": 0.359411,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null
-        },
-        {
-          "id": "wall-052",
-          "faceIndex": 51,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.6351902,
-              -6.0893726,
-              1.0990174
-            ],
-            [
-              0.6351902,
-              -6.0893726,
-              1.75
-            ],
-            [
-              0.0351894,
-              -6.0893726,
-              1.75
-            ],
-            [
-              0.0351895,
-              -6.0893726,
-              1.0990174
-            ]
-          ],
-          "polygon": [
-            [
-              0.6351902,
-              1.0990174
-            ],
-            [
-              0.6351902,
-              1.75
-            ],
-            [
-              0.0351894,
-              1.75
-            ],
-            [
-              0.0351895,
               1.0990174
             ]
           ],
@@ -19388,8 +19458,182 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-053",
-          "faceIndex": 52,
+          "id": "wall-049",
+          "faceIndex": 48,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              0.5351894,
+              -6.0893726,
+              -0.7000004
+            ],
+            [
+              0.5351894,
+              -6.0893726,
+              -0.1009828
+            ],
+            [
+              -0.0648115,
+              -6.0893726,
+              -0.1009827
+            ],
+            [
+              -0.0648115,
+              -6.0893726,
+              -0.7000004
+            ]
+          ],
+          "polygon": [
+            [
+              0.5351894,
+              -0.7000004
+            ],
+            [
+              0.5351894,
+              -0.1009828
+            ],
+            [
+              -0.0648115,
+              -0.1009827
+            ],
+            [
+              -0.0648115,
+              -0.7000004
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 599.02,
+          "edgeLengthsMm": [
+            599.02,
+            600.0,
+            599.02,
+            600.0
+          ],
+          "areaM2": 0.3594112,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "wall-050",
+          "faceIndex": 49,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              0.6351902,
+              -6.0893726,
+              -0.7000004
+            ],
+            [
+              0.6351902,
+              -6.0893726,
+              -0.1009829
+            ],
+            [
+              0.5351894,
+              -6.0893726,
+              -0.1009828
+            ],
+            [
+              0.5351894,
+              -6.0893726,
+              -0.7000004
+            ]
+          ],
+          "polygon": [
+            [
+              0.6351902,
+              -0.7000004
+            ],
+            [
+              0.6351902,
+              -0.1009829
+            ],
+            [
+              0.5351894,
+              -0.1009828
+            ],
+            [
+              0.5351894,
+              -0.7000004
+            ]
+          ],
+          "widthMm": 100.0,
+          "heightMm": 599.02,
+          "edgeLengthsMm": [
+            599.02,
+            100.0,
+            599.02,
+            100.0
+          ],
+          "areaM2": 0.0599022,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "wall-051",
+          "faceIndex": 50,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              0.6351902,
+              -6.0893726,
+              1.0990174
+            ],
+            [
+              0.6351902,
+              -6.0893726,
+              1.75
+            ],
+            [
+              0.5351894,
+              -6.0893726,
+              1.75
+            ],
+            [
+              0.5351894,
+              -6.0893726,
+              1.0990174
+            ]
+          ],
+          "polygon": [
+            [
+              0.6351902,
+              1.0990174
+            ],
+            [
+              0.6351902,
+              1.75
+            ],
+            [
+              0.5351894,
+              1.75
+            ],
+            [
+              0.5351894,
+              1.0990174
+            ]
+          ],
+          "widthMm": 100.0,
+          "heightMm": 650.98,
+          "edgeLengthsMm": [
+            650.98,
+            100.0,
+            650.98,
+            100.0
+          ],
+          "areaM2": 0.0650988,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "wall-052",
+          "faceIndex": 51,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -19404,12 +19648,12 @@
               1.0990174
             ],
             [
-              0.0351895,
+              0.5351894,
               -6.0893726,
               1.0990174
             ],
             [
-              0.0351895,
+              0.5351894,
               -6.0893726,
               -0.1009828
             ]
@@ -19424,11 +19668,69 @@
               1.0990174
             ],
             [
-              0.0351895,
+              0.5351894,
               1.0990174
             ],
             [
-              0.0351895,
+              0.5351894,
+              -0.1009828
+            ]
+          ],
+          "widthMm": 100.0,
+          "heightMm": 1200.0,
+          "edgeLengthsMm": [
+            1200.0,
+            100.0,
+            1200.0,
+            100.0
+          ],
+          "areaM2": 0.120001,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "wall-053",
+          "faceIndex": 52,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.6648123,
+              -6.0893707,
+              -0.1009827
+            ],
+            [
+              -1.6648123,
+              -6.0893707,
+              1.0990174
+            ],
+            [
+              -2.2648115,
+              -6.0893717,
+              1.0990174
+            ],
+            [
+              -2.2648115,
+              -6.0893717,
+              -0.1009828
+            ]
+          ],
+          "polygon": [
+            [
+              -1.6648123,
+              -0.1009827
+            ],
+            [
+              -1.6648123,
+              1.0990174
+            ],
+            [
+              -2.2648115,
+              1.0990174
+            ],
+            [
+              -2.2648115,
               -0.1009828
             ]
           ],
@@ -19440,7 +19742,297 @@
             1200.0,
             600.0
           ],
-          "areaM2": 0.7200011,
+          "areaM2": 0.7199991,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "wall-054",
+          "faceIndex": 53,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -2.2648115,
+              -6.0893717,
+              1.0990174
+            ],
+            [
+              -2.2648115,
+              -6.0893717,
+              1.75
+            ],
+            [
+              -2.3648114,
+              -6.0893726,
+              1.75
+            ],
+            [
+              -2.3648114,
+              -6.0893726,
+              1.0990171
+            ]
+          ],
+          "polygon": [
+            [
+              -2.2648115,
+              1.0990174
+            ],
+            [
+              -2.2648115,
+              1.75
+            ],
+            [
+              -2.3648114,
+              1.75
+            ],
+            [
+              -2.3648114,
+              1.0990171
+            ]
+          ],
+          "widthMm": 100.0,
+          "heightMm": 650.98,
+          "edgeLengthsMm": [
+            650.98,
+            100.0,
+            650.98,
+            100.0
+          ],
+          "areaM2": 0.0650982,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "wall-055",
+          "faceIndex": 54,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -2.2648115,
+              -6.0893717,
+              -0.7000004
+            ],
+            [
+              -2.2648115,
+              -6.0893717,
+              -0.1009828
+            ],
+            [
+              -2.3648114,
+              -6.0893726,
+              -0.1009829
+            ],
+            [
+              -2.3648114,
+              -6.0893726,
+              -0.7000004
+            ]
+          ],
+          "polygon": [
+            [
+              -2.2648115,
+              -0.7000004
+            ],
+            [
+              -2.2648115,
+              -0.1009828
+            ],
+            [
+              -2.3648114,
+              -0.1009829
+            ],
+            [
+              -2.3648114,
+              -0.7000004
+            ]
+          ],
+          "widthMm": 100.0,
+          "heightMm": 599.02,
+          "edgeLengthsMm": [
+            599.02,
+            100.0,
+            599.02,
+            100.0
+          ],
+          "areaM2": 0.0599017,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "wall-056",
+          "faceIndex": 55,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.6648123,
+              -6.0893707,
+              1.0990174
+            ],
+            [
+              -1.6648123,
+              -6.0893707,
+              1.75
+            ],
+            [
+              -2.2648115,
+              -6.0893717,
+              1.75
+            ],
+            [
+              -2.2648115,
+              -6.0893717,
+              1.0990174
+            ]
+          ],
+          "polygon": [
+            [
+              -1.6648123,
+              1.0990174
+            ],
+            [
+              -1.6648123,
+              1.75
+            ],
+            [
+              -2.2648115,
+              1.75
+            ],
+            [
+              -2.2648115,
+              1.0990174
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 650.98,
+          "edgeLengthsMm": [
+            650.98,
+            600.0,
+            650.98,
+            600.0
+          ],
+          "areaM2": 0.390589,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "wall-057",
+          "faceIndex": 56,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.0648106,
+              -6.0893707,
+              1.0990174
+            ],
+            [
+              -1.0648106,
+              -6.0893707,
+              1.3999999
+            ],
+            [
+              -1.6648123,
+              -6.0893707,
+              1.75
+            ],
+            [
+              -1.6648123,
+              -6.0893707,
+              1.0990174
+            ]
+          ],
+          "polygon": [
+            [
+              -1.0648106,
+              1.0990174
+            ],
+            [
+              -1.0648106,
+              1.3999999
+            ],
+            [
+              -1.6648123,
+              1.75
+            ],
+            [
+              -1.6648123,
+              1.0990174
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 650.98,
+          "edgeLengthsMm": [
+            300.98,
+            694.62,
+            650.98,
+            600.0
+          ],
+          "areaM2": 0.2855903,
+          "rectangle": false,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "wall-058",
+          "faceIndex": 57,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.0648106,
+              -6.0893707,
+              1.75
+            ],
+            [
+              -1.0648106,
+              -6.0893707,
+              1.3999999
+            ],
+            [
+              -0.0648115,
+              -6.0893707,
+              1.3999999
+            ],
+            [
+              -0.0648115,
+              -6.0893726,
+              1.75
+            ]
+          ],
+          "polygon": [
+            [
+              -1.0648106,
+              1.75
+            ],
+            [
+              -1.0648106,
+              1.3999999
+            ],
+            [
+              -0.0648115,
+              1.3999999
+            ],
+            [
+              -0.0648115,
+              1.75
+            ]
+          ],
+          "widthMm": 1000.0,
+          "heightMm": 350.0,
+          "edgeLengthsMm": [
+            350.0,
+            1000.0,
+            350.0,
+            1000.0
+          ],
+          "areaM2": 0.3499999,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null
@@ -19449,7 +20041,7 @@
       "internalWiringDiagonalRatio": 0.1,
       "id": "wall-12",
       "name": "一楼墙面 · 1200×600 · 立面 03",
-      "areaM2": 4.65501,
+      "areaM2": 5.25001,
       "flipX": true,
       "flipY": true,
       "planGroupName": "一楼墙面 · 1200×600",
@@ -19546,72 +20138,6 @@
             [
               0.6351902,
               -8.0893726,
-              1.0990174
-            ],
-            [
-              0.0351901,
-              -8.0893726,
-              1.0990174
-            ],
-            [
-              0.0351901,
-              -8.0893726,
-              1.75
-            ],
-            [
-              0.6351902,
-              -8.0893726,
-              1.75
-            ]
-          ],
-          "polygon": [
-            [
-              0.6351902,
-              1.0990174
-            ],
-            [
-              0.0351901,
-              1.0990174
-            ],
-            [
-              0.0351901,
-              1.75
-            ],
-            [
-              0.6351902,
-              1.75
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 650.98,
-          "edgeLengthsMm": [
-            600.0,
-            650.98,
-            600.0,
-            650.98
-          ],
-          "areaM2": 0.3905896,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "wall-003"
-          ],
-          "sourceFaceIndices": [
-            2
-          ],
-          "surfaceId": "wall-13",
-          "cuttingClass": "cut"
-        },
-        {
-          "id": "wall-004",
-          "faceIndex": 3,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.6351902,
-              -8.0893726,
               -0.7000004
             ],
             [
@@ -19661,17 +20187,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-004"
+            "wall-003"
           ],
           "sourceFaceIndices": [
-            3
+            2
           ],
           "surfaceId": "wall-13",
           "cuttingClass": "cut"
         },
         {
-          "id": "wall-005",
-          "faceIndex": 4,
+          "id": "wall-004",
+          "faceIndex": 3,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -19727,56 +20253,56 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-005"
+            "wall-004"
           ],
           "sourceFaceIndices": [
-            4
+            3
           ],
           "surfaceId": "wall-13",
           "cuttingClass": "full"
         },
         {
-          "id": "wall-006",
-          "faceIndex": 5,
+          "id": "wall-005",
+          "faceIndex": 4,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
             [
+              0.6351902,
+              -8.0893726,
+              1.0990174
+            ],
+            [
               0.0351901,
               -8.0893726,
               1.0990174
             ],
             [
-              -0.5648099,
-              -8.0893726,
-              1.0990174
-            ],
-            [
-              -0.5648099,
+              0.0351901,
               -8.0893726,
               1.75
             ],
             [
-              0.0351901,
+              0.6351902,
               -8.0893726,
               1.75
             ]
           ],
           "polygon": [
             [
+              0.6351902,
+              1.0990174
+            ],
+            [
               0.0351901,
               1.0990174
             ],
             [
-              -0.5648099,
-              1.0990174
-            ],
-            [
-              -0.5648099,
+              0.0351901,
               1.75
             ],
             [
-              0.0351901,
+              0.6351902,
               1.75
             ]
           ],
@@ -19793,17 +20319,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-006"
+            "wall-005"
           ],
           "sourceFaceIndices": [
-            5
+            4
           ],
           "surfaceId": "wall-13",
           "cuttingClass": "cut"
         },
         {
-          "id": "wall-007",
-          "faceIndex": 6,
+          "id": "wall-006",
+          "faceIndex": 5,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -19859,17 +20385,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-007"
+            "wall-006"
           ],
           "sourceFaceIndices": [
-            6
+            5
           ],
           "surfaceId": "wall-13",
           "cuttingClass": "cut"
         },
         {
-          "id": "wall-008",
-          "faceIndex": 7,
+          "id": "wall-007",
+          "faceIndex": 6,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -19925,56 +20451,56 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-008"
+            "wall-007"
           ],
           "sourceFaceIndices": [
-            7
+            6
           ],
           "surfaceId": "wall-13",
           "cuttingClass": "full"
         },
         {
-          "id": "wall-009",
-          "faceIndex": 8,
+          "id": "wall-008",
+          "faceIndex": 7,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
             [
+              0.0351901,
+              -8.0893726,
+              1.0990174
+            ],
+            [
               -0.5648099,
               -8.0893726,
               1.0990174
             ],
             [
-              -1.1648101,
-              -8.0893726,
-              1.0990174
-            ],
-            [
-              -1.1648101,
+              -0.5648099,
               -8.0893726,
               1.75
             ],
             [
-              -0.5648099,
+              0.0351901,
               -8.0893726,
               1.75
             ]
           ],
           "polygon": [
             [
+              0.0351901,
+              1.0990174
+            ],
+            [
               -0.5648099,
               1.0990174
             ],
             [
-              -1.1648101,
-              1.0990174
-            ],
-            [
-              -1.1648101,
+              -0.5648099,
               1.75
             ],
             [
-              -0.5648099,
+              0.0351901,
               1.75
             ]
           ],
@@ -19986,22 +20512,22 @@
             600.0,
             650.98
           ],
-          "areaM2": 0.3905897,
+          "areaM2": 0.3905896,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-009"
+            "wall-008"
           ],
           "sourceFaceIndices": [
-            8
+            7
           ],
           "surfaceId": "wall-13",
           "cuttingClass": "cut"
         },
         {
-          "id": "wall-010",
-          "faceIndex": 9,
+          "id": "wall-009",
+          "faceIndex": 8,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -20057,17 +20583,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-010"
+            "wall-009"
           ],
           "sourceFaceIndices": [
-            9
+            8
           ],
           "surfaceId": "wall-13",
           "cuttingClass": "cut"
         },
         {
-          "id": "wall-011",
-          "faceIndex": 10,
+          "id": "wall-010",
+          "faceIndex": 9,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -20123,56 +20649,56 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-011"
+            "wall-010"
           ],
           "sourceFaceIndices": [
-            10
+            9
           ],
           "surfaceId": "wall-13",
           "cuttingClass": "full"
         },
         {
-          "id": "wall-012",
-          "faceIndex": 11,
+          "id": "wall-011",
+          "faceIndex": 10,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
             [
+              -0.5648099,
+              -8.0893726,
+              1.0990174
+            ],
+            [
               -1.1648101,
               -8.0893726,
               1.0990174
             ],
             [
-              -1.76481,
-              -8.0893726,
-              1.0990174
-            ],
-            [
-              -1.76481,
+              -1.1648101,
               -8.0893726,
               1.75
             ],
             [
-              -1.1648101,
+              -0.5648099,
               -8.0893726,
               1.75
             ]
           ],
           "polygon": [
             [
+              -0.5648099,
+              1.0990174
+            ],
+            [
               -1.1648101,
               1.0990174
             ],
             [
-              -1.76481,
-              1.0990174
-            ],
-            [
-              -1.76481,
+              -1.1648101,
               1.75
             ],
             [
-              -1.1648101,
+              -0.5648099,
               1.75
             ]
           ],
@@ -20184,22 +20710,22 @@
             600.0,
             650.98
           ],
-          "areaM2": 0.3905895,
+          "areaM2": 0.3905897,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-012"
+            "wall-011"
           ],
           "sourceFaceIndices": [
-            11
+            10
           ],
           "surfaceId": "wall-13",
           "cuttingClass": "cut"
         },
         {
-          "id": "wall-013",
-          "faceIndex": 12,
+          "id": "wall-012",
+          "faceIndex": 11,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -20255,17 +20781,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-013"
+            "wall-012"
           ],
           "sourceFaceIndices": [
-            12
+            11
           ],
           "surfaceId": "wall-13",
           "cuttingClass": "cut"
         },
         {
-          "id": "wall-014",
-          "faceIndex": 13,
+          "id": "wall-013",
+          "faceIndex": 12,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -20321,56 +20847,56 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-014"
+            "wall-013"
           ],
           "sourceFaceIndices": [
-            13
+            12
           ],
           "surfaceId": "wall-13",
           "cuttingClass": "full"
         },
         {
-          "id": "wall-015",
-          "faceIndex": 14,
+          "id": "wall-014",
+          "faceIndex": 13,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
+            [
+              -1.1648101,
+              -8.0893726,
+              1.0990174
+            ],
             [
               -1.76481,
               -8.0893726,
               1.0990174
             ],
             [
-              -2.3648107,
-              -8.0893745,
-              1.0990174
-            ],
-            [
-              -2.3648107,
-              -8.0893745,
+              -1.76481,
+              -8.0893726,
               1.75
             ],
             [
-              -1.76481,
+              -1.1648101,
               -8.0893726,
               1.75
             ]
           ],
           "polygon": [
             [
+              -1.1648101,
+              1.0990174
+            ],
+            [
               -1.76481,
               1.0990174
             ],
             [
-              -2.3648107,
-              1.0990174
-            ],
-            [
-              -2.3648107,
+              -1.76481,
               1.75
             ],
             [
-              -1.76481,
+              -1.1648101,
               1.75
             ]
           ],
@@ -20382,22 +20908,22 @@
             600.0,
             650.98
           ],
-          "areaM2": 0.3905901,
+          "areaM2": 0.3905895,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-015"
+            "wall-014"
           ],
           "sourceFaceIndices": [
-            14
+            13
           ],
           "surfaceId": "wall-13",
           "cuttingClass": "cut"
         },
         {
-          "id": "wall-016",
-          "faceIndex": 15,
+          "id": "wall-015",
+          "faceIndex": 14,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -20453,10 +20979,76 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "wall-016"
+            "wall-015"
           ],
           "sourceFaceIndices": [
-            15
+            14
+          ],
+          "surfaceId": "wall-13",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "wall-017",
+          "faceIndex": 16,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.76481,
+              -8.0893726,
+              1.0990174
+            ],
+            [
+              -2.3648107,
+              -8.0893745,
+              1.0990174
+            ],
+            [
+              -2.3648107,
+              -8.0893745,
+              1.75
+            ],
+            [
+              -1.76481,
+              -8.0893726,
+              1.75
+            ]
+          ],
+          "polygon": [
+            [
+              -1.76481,
+              1.0990174
+            ],
+            [
+              -2.3648107,
+              1.0990174
+            ],
+            [
+              -2.3648107,
+              1.75
+            ],
+            [
+              -1.76481,
+              1.75
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 650.98,
+          "edgeLengthsMm": [
+            600.0,
+            650.98,
+            600.0,
+            650.98
+          ],
+          "areaM2": 0.3905901,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "wall-017"
+          ],
+          "sourceFaceIndices": [
+            16
           ],
           "surfaceId": "wall-13",
           "cuttingClass": "cut"
@@ -20530,64 +21122,6 @@
             [
               0.6351902,
               -8.0893726,
-              1.0990174
-            ],
-            [
-              0.0351901,
-              -8.0893726,
-              1.0990174
-            ],
-            [
-              0.0351901,
-              -8.0893726,
-              1.75
-            ],
-            [
-              0.6351902,
-              -8.0893726,
-              1.75
-            ]
-          ],
-          "polygon": [
-            [
-              0.6351902,
-              1.0990174
-            ],
-            [
-              0.0351901,
-              1.0990174
-            ],
-            [
-              0.0351901,
-              1.75
-            ],
-            [
-              0.6351902,
-              1.75
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 650.98,
-          "edgeLengthsMm": [
-            600.0,
-            650.98,
-            600.0,
-            650.98
-          ],
-          "areaM2": 0.3905896,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null
-        },
-        {
-          "id": "wall-004",
-          "faceIndex": 3,
-          "sourceObject": "一楼墙面区域排版1200x600",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.6351902,
-              -8.0893726,
               -0.7000004
             ],
             [
@@ -20638,8 +21172,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-005",
-          "faceIndex": 4,
+          "id": "wall-004",
+          "faceIndex": 3,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -20696,47 +21230,47 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-006",
-          "faceIndex": 5,
+          "id": "wall-005",
+          "faceIndex": 4,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
             [
+              0.6351902,
+              -8.0893726,
+              1.0990174
+            ],
+            [
               0.0351901,
               -8.0893726,
               1.0990174
             ],
             [
-              -0.5648099,
-              -8.0893726,
-              1.0990174
-            ],
-            [
-              -0.5648099,
+              0.0351901,
               -8.0893726,
               1.75
             ],
             [
-              0.0351901,
+              0.6351902,
               -8.0893726,
               1.75
             ]
           ],
           "polygon": [
             [
+              0.6351902,
+              1.0990174
+            ],
+            [
               0.0351901,
               1.0990174
             ],
             [
-              -0.5648099,
-              1.0990174
-            ],
-            [
-              -0.5648099,
+              0.0351901,
               1.75
             ],
             [
-              0.0351901,
+              0.6351902,
               1.75
             ]
           ],
@@ -20754,8 +21288,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-007",
-          "faceIndex": 6,
+          "id": "wall-006",
+          "faceIndex": 5,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -20812,8 +21346,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-008",
-          "faceIndex": 7,
+          "id": "wall-007",
+          "faceIndex": 6,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -20870,47 +21404,47 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-009",
-          "faceIndex": 8,
+          "id": "wall-008",
+          "faceIndex": 7,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
             [
+              0.0351901,
+              -8.0893726,
+              1.0990174
+            ],
+            [
               -0.5648099,
               -8.0893726,
               1.0990174
             ],
             [
-              -1.1648101,
-              -8.0893726,
-              1.0990174
-            ],
-            [
-              -1.1648101,
+              -0.5648099,
               -8.0893726,
               1.75
             ],
             [
-              -0.5648099,
+              0.0351901,
               -8.0893726,
               1.75
             ]
           ],
           "polygon": [
             [
+              0.0351901,
+              1.0990174
+            ],
+            [
               -0.5648099,
               1.0990174
             ],
             [
-              -1.1648101,
-              1.0990174
-            ],
-            [
-              -1.1648101,
+              -0.5648099,
               1.75
             ],
             [
-              -0.5648099,
+              0.0351901,
               1.75
             ]
           ],
@@ -20922,14 +21456,14 @@
             600.0,
             650.98
           ],
-          "areaM2": 0.3905897,
+          "areaM2": 0.3905896,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-010",
-          "faceIndex": 9,
+          "id": "wall-009",
+          "faceIndex": 8,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -20986,8 +21520,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-011",
-          "faceIndex": 10,
+          "id": "wall-010",
+          "faceIndex": 9,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -21044,47 +21578,47 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-012",
-          "faceIndex": 11,
+          "id": "wall-011",
+          "faceIndex": 10,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
             [
+              -0.5648099,
+              -8.0893726,
+              1.0990174
+            ],
+            [
               -1.1648101,
               -8.0893726,
               1.0990174
             ],
             [
-              -1.76481,
-              -8.0893726,
-              1.0990174
-            ],
-            [
-              -1.76481,
+              -1.1648101,
               -8.0893726,
               1.75
             ],
             [
-              -1.1648101,
+              -0.5648099,
               -8.0893726,
               1.75
             ]
           ],
           "polygon": [
             [
+              -0.5648099,
+              1.0990174
+            ],
+            [
               -1.1648101,
               1.0990174
             ],
             [
-              -1.76481,
-              1.0990174
-            ],
-            [
-              -1.76481,
+              -1.1648101,
               1.75
             ],
             [
-              -1.1648101,
+              -0.5648099,
               1.75
             ]
           ],
@@ -21096,14 +21630,14 @@
             600.0,
             650.98
           ],
-          "areaM2": 0.3905895,
+          "areaM2": 0.3905897,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-013",
-          "faceIndex": 12,
+          "id": "wall-012",
+          "faceIndex": 11,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -21160,8 +21694,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-014",
-          "faceIndex": 13,
+          "id": "wall-013",
+          "faceIndex": 12,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -21218,47 +21752,47 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-015",
-          "faceIndex": 14,
+          "id": "wall-014",
+          "faceIndex": 13,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
+            [
+              -1.1648101,
+              -8.0893726,
+              1.0990174
+            ],
             [
               -1.76481,
               -8.0893726,
               1.0990174
             ],
             [
-              -2.3648107,
-              -8.0893745,
-              1.0990174
-            ],
-            [
-              -2.3648107,
-              -8.0893745,
+              -1.76481,
+              -8.0893726,
               1.75
             ],
             [
-              -1.76481,
+              -1.1648101,
               -8.0893726,
               1.75
             ]
           ],
           "polygon": [
             [
+              -1.1648101,
+              1.0990174
+            ],
+            [
               -1.76481,
               1.0990174
             ],
             [
-              -2.3648107,
-              1.0990174
-            ],
-            [
-              -2.3648107,
+              -1.76481,
               1.75
             ],
             [
-              -1.76481,
+              -1.1648101,
               1.75
             ]
           ],
@@ -21270,14 +21804,14 @@
             600.0,
             650.98
           ],
-          "areaM2": 0.3905901,
+          "areaM2": 0.3905895,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null
         },
         {
-          "id": "wall-016",
-          "faceIndex": 15,
+          "id": "wall-015",
+          "faceIndex": 14,
           "sourceObject": "一楼墙面区域排版1200x600",
           "materialIndex": 0,
           "points": [
@@ -21332,6 +21866,64 @@
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null
+        },
+        {
+          "id": "wall-017",
+          "faceIndex": 16,
+          "sourceObject": "一楼墙面区域排版1200x600",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.76481,
+              -8.0893726,
+              1.0990174
+            ],
+            [
+              -2.3648107,
+              -8.0893745,
+              1.0990174
+            ],
+            [
+              -2.3648107,
+              -8.0893745,
+              1.75
+            ],
+            [
+              -1.76481,
+              -8.0893726,
+              1.75
+            ]
+          ],
+          "polygon": [
+            [
+              -1.76481,
+              1.0990174
+            ],
+            [
+              -2.3648107,
+              1.0990174
+            ],
+            [
+              -2.3648107,
+              1.75
+            ],
+            [
+              -1.76481,
+              1.75
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 650.98,
+          "edgeLengthsMm": [
+            600.0,
+            650.98,
+            600.0,
+            650.98
+          ],
+          "areaM2": 0.3905901,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
         }
       ],
       "internalWiringDiagonalRatio": 0.1,
@@ -21347,9 +21939,9 @@
   ],
   "checks": {
     "rulerCount": 13,
-    "faceCount": 136,
-    "sourceFaceCount": 144,
-    "hiddenTopologySeams": 8,
+    "faceCount": 140,
+    "sourceFaceCount": 149,
+    "hiddenTopologySeams": 9,
     "oversizeCount": 0,
     "specialHandlingCount": 0,
     "issues": []
@@ -21357,7 +21949,8 @@
   "availableSections": [
     "板块一",
     "板块二",
-    "板块三"
+    "板块三",
+    "板块四"
   ],
   "tilingAreas": [
     {
@@ -22776,9 +23369,9 @@
       "name": "一楼墙面",
       "sourceObject": "一楼墙面区域排版1200x600",
       "color": "#b44d80",
-      "areaM2": 20.2090234,
+      "areaM2": 20.8040173,
       "horizontalAreaM2": 0.0,
-      "verticalAreaM2": 20.2090234,
+      "verticalAreaM2": 20.8040173,
       "positions": [
         [
           0.6351902,
@@ -23086,17 +23679,17 @@
           -0.7000004
         ],
         [
-          -1.7648098,
+          -1.6648123,
           -6.0893707,
           1.0990174
         ],
         [
-          -1.7648098,
+          -1.6648123,
           -6.0893707,
           1.75
         ],
         [
-          -1.7648098,
+          -1.6648123,
           -6.0893707,
           -0.7000004
         ],
@@ -23111,7 +23704,7 @@
           -0.7000004
         ],
         [
-          -1.7648098,
+          -1.6648123,
           -6.0893707,
           -0.1009827
         ],
@@ -23126,42 +23719,42 @@
           1.0990174
         ],
         [
-          -1.1648082,
+          -1.0648106,
           -6.0893707,
           1.0990174
         ],
         [
-          -1.1648082,
+          -1.0648106,
           -6.0893707,
           1.75
         ],
         [
-          -1.1648082,
+          -1.0648106,
           -6.0893707,
           -0.7000004
         ],
         [
-          -1.1648082,
+          -1.0648106,
           -6.0893707,
           -0.1009827
         ],
         [
-          0.0351895,
+          0.5351894,
           -6.0893726,
           -0.1009828
         ],
         [
-          0.0351895,
+          0.5351894,
           -6.0893726,
           1.0990174
         ],
         [
-          0.0351894,
+          0.5351894,
           -6.0893726,
           1.75
         ],
         [
-          0.0351895,
+          0.5351894,
           -6.0893726,
           -0.7000004
         ],
@@ -23174,6 +23767,36 @@
           0.6351902,
           -6.0893726,
           1.55
+        ],
+        [
+          -2.2648115,
+          -6.0893717,
+          -0.7000004
+        ],
+        [
+          -2.2648115,
+          -6.0893717,
+          1.75
+        ],
+        [
+          -2.2648115,
+          -6.0893717,
+          1.0990174
+        ],
+        [
+          -2.2648115,
+          -6.0893717,
+          -0.1009828
+        ],
+        [
+          -1.0648106,
+          -6.0893707,
+          1.3999999
+        ],
+        [
+          -0.0648115,
+          -6.0893707,
+          1.3999999
         ]
       ],
       "indices": [
@@ -23189,12 +23812,6 @@
         37,
         1,
         2,
-        2,
-        1,
-        7,
-        2,
-        7,
-        36,
         4,
         9,
         3,
@@ -23207,12 +23824,12 @@
         3,
         6,
         1,
+        2,
         1,
-        6,
-        8,
-        1,
-        8,
         7,
+        2,
+        7,
+        36,
         9,
         10,
         5,
@@ -23225,12 +23842,12 @@
         5,
         11,
         6,
+        1,
         6,
-        11,
-        14,
-        6,
-        14,
         8,
+        1,
+        8,
+        7,
         10,
         16,
         12,
@@ -23243,12 +23860,12 @@
         12,
         13,
         11,
+        6,
         11,
-        13,
-        15,
-        11,
-        15,
         14,
+        6,
+        14,
+        8,
         16,
         17,
         20,
@@ -23261,12 +23878,12 @@
         20,
         18,
         13,
+        11,
         13,
-        18,
-        19,
-        13,
-        19,
         15,
+        11,
+        15,
+        14,
         17,
         22,
         21,
@@ -23279,12 +23896,12 @@
         21,
         25,
         18,
+        13,
         18,
-        25,
-        27,
-        18,
-        27,
         19,
+        13,
+        19,
+        15,
         22,
         29,
         23,
@@ -23297,12 +23914,12 @@
         23,
         26,
         25,
+        18,
         25,
-        26,
-        28,
-        25,
-        28,
         27,
+        18,
+        27,
+        19,
         29,
         33,
         24,
@@ -23315,12 +23932,12 @@
         24,
         31,
         26,
+        25,
         26,
-        31,
-        32,
-        26,
-        32,
         28,
+        25,
+        28,
+        27,
         33,
         34,
         30,
@@ -23333,24 +23950,24 @@
         37,
         41,
         35,
-        2,
-        36,
-        42,
-        2,
-        42,
-        41,
+        26,
+        31,
+        32,
+        26,
+        32,
+        28,
         4,
         37,
         35,
         4,
         35,
         47,
-        41,
+        2,
+        36,
         42,
-        45,
+        2,
+        42,
         41,
-        45,
-        38,
         47,
         35,
         46,
@@ -23393,12 +24010,12 @@
         30,
         58,
         31,
-        31,
-        58,
-        59,
-        31,
-        59,
-        32,
+        41,
+        42,
+        45,
+        41,
+        45,
+        38,
         34,
         60,
         57,
@@ -23423,36 +24040,33 @@
         40,
         46,
         35,
-        66,
-        61,
-        58,
-        66,
-        58,
-        57,
-        61,
-        62,
-        59,
-        61,
-        59,
-        58,
         63,
         66,
-        57,
+        82,
         63,
+        82,
+        79,
+        82,
+        81,
+        58,
+        82,
+        58,
         57,
-        60,
+        31,
+        58,
+        59,
+        31,
+        59,
+        32,
         72,
         69,
         61,
         72,
         61,
         66,
-        69,
+        83,
         70,
         62,
-        69,
-        62,
-        61,
         71,
         72,
         66,
@@ -23494,7 +24108,43 @@
         74,
         54,
         74,
-        73
+        73,
+        66,
+        61,
+        81,
+        66,
+        81,
+        82,
+        81,
+        80,
+        59,
+        81,
+        59,
+        58,
+        79,
+        82,
+        57,
+        79,
+        57,
+        60,
+        61,
+        62,
+        80,
+        61,
+        80,
+        81,
+        69,
+        83,
+        62,
+        69,
+        62,
+        61,
+        70,
+        83,
+        84,
+        70,
+        84,
+        67
       ],
       "anchors": [
         [
@@ -23503,14 +24153,14 @@
           0.6990174
         ],
         [
+          -1.2648113,
+          -6.0893707,
+          0.6990174
+        ],
+        [
           -2.3648114,
           -7.0893764,
           0.2990173
-        ],
-        [
-          -1.3648088,
-          -6.0893707,
-          0.6990174
         ],
         [
           0.6351902,
