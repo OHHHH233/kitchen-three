@@ -66,7 +66,3 @@
  #room-doors button{flex:1;min-width:0}
  .dining-row strong{line-height:1.45}
 }
-#layers #joint-preview{justify-self:center;padding:6px 9px;background:#edf0f3;color:#536171}
-#layers #joint-preview[aria-pressed=true]{background:#d8edff;color:#135f99}
-#joint-note{display:block;font-size:12px;line-height:1.5;color:#49637b;padding:3px 4px 9px}
-#layers:has(#tile-overlay-toggle:not(:checked)) #joint-note{display:none}
