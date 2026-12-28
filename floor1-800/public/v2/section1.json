@@ -2,9 +2,9 @@
   "version": "2.0",
   "section": "板块一",
   "source": "K:\\家装修\\厨房+二楼装修_v2.blend",
-  "sourceModifiedAt": "2026-12-28T21:37:18.766164+08:00",
-  "sourceSha256": "79c136937a816246d9eb74e7c8e9e35fcb515180d6043835a6c113c499f08e22",
-  "exportedAt": "2026-12-28T21:39:14.579456+08:00",
+  "sourceModifiedAt": "2026-12-28T21:47:37.665760+08:00",
+  "sourceSha256": "3bfc7d53fbc8c357dc89bd2d105df7b90f16f9443e434be091901bf744de4a88",
+  "exportedAt": "2026-12-28T21:48:18.942177+08:00",
   "unit": "m",
   "displayUnit": "mm",
   "unitScale": 1.0,
@@ -1722,7 +1722,7 @@
         {
           "placements": [
             {
-              "id": "bathroom-wall-019",
+              "id": "bathroom-wall-018",
               "x": 0,
               "y": 0,
               "w": 800.0,
@@ -1738,7 +1738,7 @@
         {
           "placements": [
             {
-              "id": "bathroom-wall-022",
+              "id": "bathroom-wall-020",
               "x": 0,
               "y": 0,
               "w": 800.0,
@@ -1746,7 +1746,7 @@
               "rotated": false
             },
             {
-              "id": "bathroom-wall-020",
+              "id": "bathroom-wall-022",
               "x": 0,
               "y": 329.17,
               "w": 800.0,
@@ -1754,7 +1754,7 @@
               "rotated": true
             },
             {
-              "id": "bathroom-wall-021",
+              "id": "bathroom-wall-019",
               "x": 0,
               "y": 529.17,
               "w": 329.17,
@@ -1787,7 +1787,7 @@
         {
           "placements": [
             {
-              "id": "bathroom-wall-009",
+              "id": "bathroom-wall-008",
               "x": 0,
               "y": 0,
               "w": 200.0,
@@ -1803,7 +1803,7 @@
               "rotated": false
             },
             {
-              "id": "bathroom-wall-017",
+              "id": "bathroom-wall-015",
               "x": 400.0,
               "y": 0,
               "w": 200.0,
@@ -1836,7 +1836,7 @@
         {
           "placements": [
             {
-              "id": "bathroom-wall-003",
+              "id": "bathroom-wall-002",
               "x": 0,
               "y": 0,
               "w": 800.0,
@@ -1852,7 +1852,7 @@
         {
           "placements": [
             {
-              "id": "bathroom-wall-025",
+              "id": "bathroom-wall-026",
               "x": 0,
               "y": 0,
               "w": 800.0,
@@ -1868,23 +1868,7 @@
         {
           "placements": [
             {
-              "id": "bathroom-wall-018",
-              "x": 0,
-              "y": 0,
-              "w": 600.0,
-              "h": 800.0,
-              "rotated": false
-            }
-          ],
-          "w": 800,
-          "h": 800,
-          "usedAreaM2": 0.48,
-          "wasteAreaM2": 0.16
-        },
-        {
-          "placements": [
-            {
-              "id": "bathroom-wall-005",
+              "id": "bathroom-wall-017",
               "x": 0,
               "y": 0,
               "w": 600.0,
@@ -1903,12 +1887,28 @@
               "id": "bathroom-wall-004",
               "x": 0,
               "y": 0,
+              "w": 600.0,
+              "h": 800.0,
+              "rotated": false
+            }
+          ],
+          "w": 800,
+          "h": 800,
+          "usedAreaM2": 0.48,
+          "wasteAreaM2": 0.16
+        },
+        {
+          "placements": [
+            {
+              "id": "bathroom-wall-003",
+              "x": 0,
+              "y": 0,
               "w": 800.0,
               "h": 300.01,
               "rotated": false
             },
             {
-              "id": "bathroom-wall-010",
+              "id": "bathroom-wall-009",
               "x": 0,
               "y": 300.01,
               "w": 599.99,
@@ -1931,13 +1931,29 @@
         800
       ],
       "stockAreaM2": 0.64,
-      "netAreaM2": 3.61001,
-      "fullTiles": 4,
-      "theoreticalMinimumTiles": 6,
-      "rawEstimatedStockTiles": 7,
-      "estimatedStockTiles": 7,
-      "cutPieces": 5,
+      "netAreaM2": 5.45176,
+      "fullTiles": 5,
+      "theoreticalMinimumTiles": 9,
+      "rawEstimatedStockTiles": 10,
+      "estimatedStockTiles": 10,
+      "cutPieces": 7,
       "stocks": [
+        {
+          "placements": [
+            {
+              "id": "bathroom-wall-005",
+              "x": 0,
+              "y": 0,
+              "w": 800.0,
+              "h": 800.0,
+              "rotated": false
+            }
+          ],
+          "w": 800,
+          "h": 800,
+          "usedAreaM2": 0.64,
+          "wasteAreaM2": 0.0
+        },
         {
           "placements": [
             {
@@ -1957,7 +1973,7 @@
         {
           "placements": [
             {
-              "id": "bathroom-wall-002",
+              "id": "bathroom-wall-037",
               "x": 0,
               "y": 0,
               "w": 800.0,
@@ -1973,7 +1989,7 @@
         {
           "placements": [
             {
-              "id": "bathroom-wall-024",
+              "id": "bathroom-wall-023",
               "x": 0,
               "y": 0,
               "w": 800.0,
@@ -1989,7 +2005,7 @@
         {
           "placements": [
             {
-              "id": "bathroom-wall-015",
+              "id": "bathroom-wall-014",
               "x": 0,
               "y": 0,
               "w": 800.0,
@@ -2005,7 +2021,63 @@
         {
           "placements": [
             {
-              "id": "bathroom-wall-012",
+              "id": "bathroom-wall-034",
+              "x": 0,
+              "y": 0,
+              "w": 651.09,
+              "h": 800.0,
+              "rotated": false
+            }
+          ],
+          "w": 800,
+          "h": 800,
+          "usedAreaM2": 0.52087,
+          "wasteAreaM2": 0.11913
+        },
+        {
+          "placements": [
+            {
+              "id": "bathroom-wall-029",
+              "x": 0,
+              "y": 0,
+              "w": 800.0,
+              "h": 800.0,
+              "rotated": false
+            }
+          ],
+          "w": 800,
+          "h": 800,
+          "usedAreaM2": 0.64,
+          "wasteAreaM2": 0.0
+        },
+        {
+          "placements": [
+            {
+              "id": "bathroom-wall-036",
+              "x": 0,
+              "y": 0,
+              "w": 651.09,
+              "h": 500.0,
+              "rotated": false
+            },
+            {
+              "id": "bathroom-wall-011",
+              "x": 0,
+              "y": 500.0,
+              "w": 800.0,
+              "h": 300.01,
+              "rotated": false
+            }
+          ],
+          "w": 800,
+          "h": 800,
+          "usedAreaM2": 0.56555,
+          "wasteAreaM2": 0.07445
+        },
+        {
+          "placements": [
+            {
+              "id": "bathroom-wall-021",
               "x": 0,
               "y": 0,
               "w": 800.0,
@@ -2013,7 +2085,7 @@
               "rotated": false
             },
             {
-              "id": "bathroom-wall-026",
+              "id": "bathroom-wall-024",
               "x": 0,
               "y": 300.01,
               "w": 800.0,
@@ -2029,42 +2101,18 @@
         {
           "placements": [
             {
-              "id": "bathroom-wall-016",
+              "id": "bathroom-wall-032",
               "x": 0,
               "y": 0,
-              "w": 300.0,
-              "h": 800.0,
-              "rotated": false
-            },
-            {
-              "id": "bathroom-wall-023",
-              "x": 300.0,
-              "y": 0,
-              "w": 300.0,
-              "h": 800.0,
-              "rotated": false
-            }
-          ],
-          "w": 800,
-          "h": 800,
-          "usedAreaM2": 0.48,
-          "wasteAreaM2": 0.16
-        },
-        {
-          "placements": [
-            {
-              "id": "bathroom-wall-031",
-              "x": 0,
-              "y": 0,
-              "w": 300.0,
+              "w": 651.09,
               "h": 300.01,
               "rotated": false
             }
           ],
           "w": 800,
           "h": 800,
-          "usedAreaM2": 0.09,
-          "wasteAreaM2": 0.55
+          "usedAreaM2": 0.19533,
+          "wasteAreaM2": 0.44467
         }
       ],
       "unplaced": [],
@@ -2094,7 +2142,7 @@
               "rotated": false
             },
             {
-              "id": "bathroom-wall-008",
+              "id": "bathroom-wall-012",
               "x": 200.0,
               "y": 0,
               "w": 200.0,
@@ -2102,7 +2150,7 @@
               "rotated": false
             },
             {
-              "id": "bathroom-wall-011",
+              "id": "bathroom-wall-010",
               "x": 400.0,
               "y": 0,
               "w": 200.0,
@@ -2135,23 +2183,7 @@
         {
           "placements": [
             {
-              "id": "bathroom-wall-013",
-              "x": 0,
-              "y": 0,
-              "w": 800.0,
-              "h": 800.0,
-              "rotated": false
-            }
-          ],
-          "w": 800,
-          "h": 800,
-          "usedAreaM2": 0.64,
-          "wasteAreaM2": 0.0
-        },
-        {
-          "placements": [
-            {
-              "id": "bathroom-wall-030",
+              "id": "bathroom-wall-016",
               "x": 0,
               "y": 0,
               "w": 800.0,
@@ -2170,6 +2202,22 @@
               "id": "bathroom-wall-028",
               "x": 0,
               "y": 0,
+              "w": 800.0,
+              "h": 800.0,
+              "rotated": false
+            }
+          ],
+          "w": 800,
+          "h": 800,
+          "usedAreaM2": 0.64,
+          "wasteAreaM2": 0.0
+        },
+        {
+          "placements": [
+            {
+              "id": "bathroom-wall-031",
+              "x": 0,
+              "y": 0,
               "w": 600.0,
               "h": 800.0,
               "rotated": false
@@ -2183,7 +2231,7 @@
         {
           "placements": [
             {
-              "id": "bathroom-wall-029",
+              "id": "bathroom-wall-027",
               "x": 0,
               "y": 0,
               "w": 600.0,
@@ -2207,7 +2255,7 @@
               "rotated": false
             },
             {
-              "id": "bathroom-wall-032",
+              "id": "bathroom-wall-030",
               "x": 300.0,
               "y": 0,
               "w": 300.0,
@@ -2223,7 +2271,7 @@
         {
           "placements": [
             {
-              "id": "bathroom-wall-027",
+              "id": "bathroom-wall-025",
               "x": 0,
               "y": 0,
               "w": 600.0,
@@ -2231,7 +2279,7 @@
               "rotated": false
             },
             {
-              "id": "bathroom-wall-014",
+              "id": "bathroom-wall-013",
               "x": 0,
               "y": 300.01,
               "w": 400.0,
@@ -3343,8 +3391,8 @@
         800,
         800
       ],
-      "faceCount": 33,
-      "tileCount": 33
+      "faceCount": 37,
+      "tileCount": 36
     },
     {
       "name": "一楼地面铺贴区域排版800x800",
@@ -10530,8 +10578,8 @@
       "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
       "tiles": [
         {
-          "id": "bathroom-wall-019",
-          "faceIndex": 18,
+          "id": "bathroom-wall-018",
+          "faceIndex": 17,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -10587,83 +10635,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-019"
+            "bathroom-wall-018"
           ],
           "sourceFaceIndices": [
-            18
+            17
           ],
           "surfaceId": "wall-04",
           "cuttingClass": "full"
         },
         {
-          "id": "bathroom-wall-020",
-          "faceIndex": 19,
-          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
-          "materialIndex": 0,
-          "points": [
-            [
-              -1.2648096,
-              -9.0893717,
-              -0.2000004
-            ],
-            [
-              -1.2648096,
-              -9.0893717,
-              -1.0000006
-            ],
-            [
-              -1.2648094,
-              -8.8893738,
-              -1.0000006
-            ],
-            [
-              -1.2648096,
-              -8.8893738,
-              -0.2000004
-            ]
-          ],
-          "polygon": [
-            [
-              -9.0893717,
-              -0.2000004
-            ],
-            [
-              -9.0893717,
-              -1.0000006
-            ],
-            [
-              -8.8893738,
-              -1.0000006
-            ],
-            [
-              -8.8893738,
-              -0.2000004
-            ]
-          ],
-          "widthMm": 200.0,
-          "heightMm": 800.0,
-          "edgeLengthsMm": [
-            800.0,
-            200.0,
-            800.0,
-            200.0
-          ],
-          "areaM2": 0.1599984,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "bathroom-wall-020"
-          ],
-          "sourceFaceIndices": [
-            19
-          ],
-          "surfaceId": "wall-04",
-          "cuttingClass": "cut"
-        },
-        {
-          "id": "bathroom-wall-021",
-          "faceIndex": 20,
+          "id": "bathroom-wall-019",
+          "faceIndex": 18,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -10719,17 +10701,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-021"
+            "bathroom-wall-019"
           ],
           "sourceFaceIndices": [
-            20
+            18
           ],
           "surfaceId": "wall-04",
           "cuttingClass": "cut"
         },
         {
-          "id": "bathroom-wall-022",
-          "faceIndex": 21,
+          "id": "bathroom-wall-020",
+          "faceIndex": 19,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -10781,6 +10763,72 @@
             329.17
           ],
           "areaM2": 0.2633347,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "bathroom-wall-020"
+          ],
+          "sourceFaceIndices": [
+            19
+          ],
+          "surfaceId": "wall-04",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "bathroom-wall-022",
+          "faceIndex": 21,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.2648096,
+              -9.0893717,
+              -0.2000004
+            ],
+            [
+              -1.2648096,
+              -9.0893717,
+              -1.0000006
+            ],
+            [
+              -1.2648094,
+              -8.8893738,
+              -1.0000006
+            ],
+            [
+              -1.2648096,
+              -8.8893738,
+              -0.2000004
+            ]
+          ],
+          "polygon": [
+            [
+              -9.0893717,
+              -0.2000004
+            ],
+            [
+              -9.0893717,
+              -1.0000006
+            ],
+            [
+              -8.8893738,
+              -1.0000006
+            ],
+            [
+              -8.8893738,
+              -0.2000004
+            ]
+          ],
+          "widthMm": 200.0,
+          "heightMm": 800.0,
+          "edgeLengthsMm": [
+            800.0,
+            200.0,
+            800.0,
+            200.0
+          ],
+          "areaM2": 0.1599984,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
@@ -10796,8 +10844,8 @@
       ],
       "sourceFaces": [
         {
-          "id": "bathroom-wall-019",
-          "faceIndex": 18,
+          "id": "bathroom-wall-018",
+          "faceIndex": 17,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -10854,66 +10902,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-020",
-          "faceIndex": 19,
-          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
-          "materialIndex": 0,
-          "points": [
-            [
-              -1.2648096,
-              -9.0893717,
-              -0.2000004
-            ],
-            [
-              -1.2648096,
-              -9.0893717,
-              -1.0000006
-            ],
-            [
-              -1.2648094,
-              -8.8893738,
-              -1.0000006
-            ],
-            [
-              -1.2648096,
-              -8.8893738,
-              -0.2000004
-            ]
-          ],
-          "polygon": [
-            [
-              -9.0893717,
-              -0.2000004
-            ],
-            [
-              -9.0893717,
-              -1.0000006
-            ],
-            [
-              -8.8893738,
-              -1.0000006
-            ],
-            [
-              -8.8893738,
-              -0.2000004
-            ]
-          ],
-          "widthMm": 200.0,
-          "heightMm": 800.0,
-          "edgeLengthsMm": [
-            800.0,
-            200.0,
-            800.0,
-            200.0
-          ],
-          "areaM2": 0.1599984,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null
-        },
-        {
-          "id": "bathroom-wall-021",
-          "faceIndex": 20,
+          "id": "bathroom-wall-019",
+          "faceIndex": 18,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -10970,8 +10960,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-022",
-          "faceIndex": 21,
+          "id": "bathroom-wall-020",
+          "faceIndex": 19,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -11023,6 +11013,64 @@
             329.17
           ],
           "areaM2": 0.2633347,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "bathroom-wall-022",
+          "faceIndex": 21,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.2648096,
+              -9.0893717,
+              -0.2000004
+            ],
+            [
+              -1.2648096,
+              -9.0893717,
+              -1.0000006
+            ],
+            [
+              -1.2648094,
+              -8.8893738,
+              -1.0000006
+            ],
+            [
+              -1.2648096,
+              -8.8893738,
+              -0.2000004
+            ]
+          ],
+          "polygon": [
+            [
+              -9.0893717,
+              -0.2000004
+            ],
+            [
+              -9.0893717,
+              -1.0000006
+            ],
+            [
+              -8.8893738,
+              -1.0000006
+            ],
+            [
+              -8.8893738,
+              -0.2000004
+            ]
+          ],
+          "widthMm": 200.0,
+          "heightMm": 800.0,
+          "edgeLengthsMm": [
+            800.0,
+            200.0,
+            800.0,
+            200.0
+          ],
+          "areaM2": 0.1599984,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null
@@ -11120,8 +11168,8 @@
           "cuttingClass": "cut"
         },
         {
-          "id": "bathroom-wall-009",
-          "faceIndex": 8,
+          "id": "bathroom-wall-008",
+          "faceIndex": 7,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -11177,17 +11225,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-009"
+            "bathroom-wall-008"
           ],
           "sourceFaceIndices": [
-            8
+            7
           ],
           "surfaceId": "wall-05",
           "cuttingClass": "cut"
         },
         {
-          "id": "bathroom-wall-017",
-          "faceIndex": 16,
+          "id": "bathroom-wall-015",
+          "faceIndex": 14,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -11243,10 +11291,10 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-017"
+            "bathroom-wall-015"
           ],
           "sourceFaceIndices": [
-            16
+            14
           ],
           "surfaceId": "wall-05",
           "cuttingClass": "cut"
@@ -11312,8 +11360,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-009",
-          "faceIndex": 8,
+          "id": "bathroom-wall-008",
+          "faceIndex": 7,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -11370,8 +11418,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-017",
-          "faceIndex": 16,
+          "id": "bathroom-wall-015",
+          "faceIndex": 14,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -11454,8 +11502,8 @@
       "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
       "tiles": [
         {
-          "id": "bathroom-wall-003",
-          "faceIndex": 2,
+          "id": "bathroom-wall-002",
+          "faceIndex": 1,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -11511,17 +11559,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-003"
+            "bathroom-wall-002"
           ],
           "sourceFaceIndices": [
-            2
+            1
           ],
           "surfaceId": "wall-06",
           "cuttingClass": "full"
         },
         {
-          "id": "bathroom-wall-004",
-          "faceIndex": 3,
+          "id": "bathroom-wall-003",
+          "faceIndex": 2,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -11577,17 +11625,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-004"
+            "bathroom-wall-003"
           ],
           "sourceFaceIndices": [
-            3
+            2
           ],
           "surfaceId": "wall-06",
           "cuttingClass": "cut"
         },
         {
-          "id": "bathroom-wall-005",
-          "faceIndex": 4,
+          "id": "bathroom-wall-004",
+          "faceIndex": 3,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -11643,17 +11691,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-005"
+            "bathroom-wall-004"
           ],
           "sourceFaceIndices": [
-            4
+            3
           ],
           "surfaceId": "wall-06",
           "cuttingClass": "cut"
         },
         {
-          "id": "bathroom-wall-010",
-          "faceIndex": 9,
+          "id": "bathroom-wall-009",
+          "faceIndex": 8,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -11709,17 +11757,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-010"
+            "bathroom-wall-009"
           ],
           "sourceFaceIndices": [
-            9
+            8
           ],
           "surfaceId": "wall-06",
           "cuttingClass": "cut"
         },
         {
-          "id": "bathroom-wall-018",
-          "faceIndex": 17,
+          "id": "bathroom-wall-017",
+          "faceIndex": 16,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -11775,17 +11823,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-018"
+            "bathroom-wall-017"
           ],
           "sourceFaceIndices": [
-            17
+            16
           ],
           "surfaceId": "wall-06",
           "cuttingClass": "cut"
         },
         {
-          "id": "bathroom-wall-025",
-          "faceIndex": 24,
+          "id": "bathroom-wall-026",
+          "faceIndex": 25,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -11841,10 +11889,10 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-025"
+            "bathroom-wall-026"
           ],
           "sourceFaceIndices": [
-            24
+            25
           ],
           "surfaceId": "wall-06",
           "cuttingClass": "full"
@@ -11852,8 +11900,8 @@
       ],
       "sourceFaces": [
         {
-          "id": "bathroom-wall-003",
-          "faceIndex": 2,
+          "id": "bathroom-wall-002",
+          "faceIndex": 1,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -11910,8 +11958,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-004",
-          "faceIndex": 3,
+          "id": "bathroom-wall-003",
+          "faceIndex": 2,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -11968,8 +12016,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-005",
-          "faceIndex": 4,
+          "id": "bathroom-wall-004",
+          "faceIndex": 3,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -12026,8 +12074,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-010",
-          "faceIndex": 9,
+          "id": "bathroom-wall-009",
+          "faceIndex": 8,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -12084,8 +12132,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-018",
-          "faceIndex": 17,
+          "id": "bathroom-wall-017",
+          "faceIndex": 16,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -12142,8 +12190,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-025",
-          "faceIndex": 24,
+          "id": "bathroom-wall-026",
+          "faceIndex": 25,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -12218,7 +12266,7 @@
         "X",
         "Z"
       ],
-      "planeCoordinate": -8.289372444152832,
+      "planeCoordinate": -8.289372205734253,
       "nominalMm": [
         800,
         800
@@ -12232,42 +12280,42 @@
           "materialIndex": 0,
           "points": [
             [
+              -0.1648103,
+              -8.2893715,
+              0.5999995
+            ],
+            [
               -0.1648101,
               -8.2893724,
               -0.2000003
-            ],
-            [
-              -0.1648101,
-              -8.2893724,
-              -1.0000001
-            ],
-            [
-              0.6351902,
-              -8.2893715,
-              -1.0000005
             ],
             [
               0.6351899,
               -8.2893734,
               -0.2000004
+            ],
+            [
+              0.6351901,
+              -8.2893715,
+              0.5999994
             ]
           ],
           "polygon": [
+            [
+              -0.1648103,
+              0.5999995
+            ],
             [
               -0.1648101,
               -0.2000003
             ],
             [
-              -0.1648101,
-              -1.0000001
-            ],
-            [
-              0.6351902,
-              -1.0000005
-            ],
-            [
               0.6351899,
               -0.2000004
+            ],
+            [
+              0.6351901,
+              0.5999994
             ]
           ],
           "widthMm": 800.0,
@@ -12278,7 +12326,7 @@
             800.0,
             800.0
           ],
-          "areaM2": 0.6400001,
+          "areaM2": 0.64,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
@@ -12292,48 +12340,48 @@
           "cuttingClass": "full"
         },
         {
-          "id": "bathroom-wall-002",
-          "faceIndex": 1,
+          "id": "bathroom-wall-005",
+          "faceIndex": 4,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
-            [
-              -0.1648103,
-              -8.2893715,
-              0.5999995
-            ],
             [
               -0.1648101,
               -8.2893724,
               -0.2000003
             ],
             [
+              -0.1648101,
+              -8.2893724,
+              -1.0000001
+            ],
+            [
+              0.6351902,
+              -8.2893715,
+              -1.0000005
+            ],
+            [
               0.6351899,
               -8.2893734,
               -0.2000004
-            ],
-            [
-              0.6351901,
-              -8.2893715,
-              0.5999994
             ]
           ],
           "polygon": [
-            [
-              -0.1648103,
-              0.5999995
-            ],
             [
               -0.1648101,
               -0.2000003
             ],
             [
-              0.6351899,
-              -0.2000004
+              -0.1648101,
+              -1.0000001
             ],
             [
-              0.6351901,
-              0.5999994
+              0.6351902,
+              -1.0000005
+            ],
+            [
+              0.6351899,
+              -0.2000004
             ]
           ],
           "widthMm": 800.0,
@@ -12344,22 +12392,22 @@
             800.0,
             800.0
           ],
-          "areaM2": 0.64,
+          "areaM2": 0.6400001,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-002"
+            "bathroom-wall-005"
           ],
           "sourceFaceIndices": [
-            1
+            4
           ],
           "surfaceId": "wall-07",
           "cuttingClass": "full"
         },
         {
-          "id": "bathroom-wall-012",
-          "faceIndex": 11,
+          "id": "bathroom-wall-011",
+          "faceIndex": 10,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -12415,17 +12463,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-012"
+            "bathroom-wall-011"
           ],
           "sourceFaceIndices": [
-            11
+            10
           ],
           "surfaceId": "wall-07",
           "cuttingClass": "cut"
         },
         {
-          "id": "bathroom-wall-015",
-          "faceIndex": 14,
+          "id": "bathroom-wall-014",
+          "faceIndex": 13,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -12481,76 +12529,76 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-015"
+            "bathroom-wall-014"
           ],
           "sourceFaceIndices": [
-            14
+            13
           ],
           "surfaceId": "wall-07",
           "cuttingClass": "full"
         },
         {
-          "id": "bathroom-wall-016",
-          "faceIndex": 15,
+          "id": "bathroom-wall-021",
+          "faceIndex": 20,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
             [
-              -0.9648087,
-              -8.2893705,
-              -1.0000006
-            ],
-            [
-              -0.9648092,
+              -0.964809,
               -8.2893724,
-              -0.2000002
+              0.5999997
             ],
             [
-              -1.26481,
+              -0.9648091,
               -8.2893724,
-              -0.2000002
+              0.9000069
             ],
             [
-              -1.2648091,
-              -8.2893705,
-              -1.0000006
+              -1.764809,
+              -8.2893724,
+              0.9000069
+            ],
+            [
+              -1.764809,
+              -8.2893724,
+              0.5999997
             ]
           ],
           "polygon": [
             [
-              -0.9648087,
-              -1.0000006
+              -0.964809,
+              0.5999997
             ],
             [
-              -0.9648092,
-              -0.2000002
+              -0.9648091,
+              0.9000069
             ],
             [
-              -1.26481,
-              -0.2000002
+              -1.764809,
+              0.9000069
             ],
             [
-              -1.2648091,
-              -1.0000006
+              -1.764809,
+              0.5999997
             ]
           ],
-          "widthMm": 300.0,
-          "heightMm": 800.0,
+          "widthMm": 800.0,
+          "heightMm": 300.01,
           "edgeLengthsMm": [
+            300.01,
             800.0,
-            300.0,
-            800.0,
-            300.0
+            300.01,
+            800.0
           ],
-          "areaM2": 0.2400006,
+          "areaM2": 0.2400058,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-016"
+            "bathroom-wall-021"
           ],
           "sourceFaceIndices": [
-            15
+            20
           ],
           "surfaceId": "wall-07",
           "cuttingClass": "cut"
@@ -12558,72 +12606,6 @@
         {
           "id": "bathroom-wall-023",
           "faceIndex": 22,
-          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
-          "materialIndex": 0,
-          "points": [
-            [
-              -0.9648092,
-              -8.2893724,
-              -0.2000002
-            ],
-            [
-              -0.964809,
-              -8.2893724,
-              0.5999997
-            ],
-            [
-              -1.2648098,
-              -8.2893724,
-              0.5999997
-            ],
-            [
-              -1.26481,
-              -8.2893724,
-              -0.2000002
-            ]
-          ],
-          "polygon": [
-            [
-              -0.9648092,
-              -0.2000002
-            ],
-            [
-              -0.964809,
-              0.5999997
-            ],
-            [
-              -1.2648098,
-              0.5999997
-            ],
-            [
-              -1.26481,
-              -0.2000002
-            ]
-          ],
-          "widthMm": 300.0,
-          "heightMm": 800.0,
-          "edgeLengthsMm": [
-            800.0,
-            300.0,
-            800.0,
-            300.0
-          ],
-          "areaM2": 0.2400006,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "bathroom-wall-023"
-          ],
-          "sourceFaceIndices": [
-            22
-          ],
-          "surfaceId": "wall-07",
-          "cuttingClass": "cut"
-        },
-        {
-          "id": "bathroom-wall-024",
-          "faceIndex": 23,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -12679,17 +12661,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-024"
+            "bathroom-wall-023"
           ],
           "sourceFaceIndices": [
-            23
+            22
           ],
           "surfaceId": "wall-07",
           "cuttingClass": "full"
         },
         {
-          "id": "bathroom-wall-026",
-          "faceIndex": 25,
+          "id": "bathroom-wall-024",
+          "faceIndex": 23,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -12745,85 +12727,429 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-026"
+            "bathroom-wall-024"
           ],
           "sourceFaceIndices": [
-            25
+            23
           ],
           "surfaceId": "wall-07",
           "cuttingClass": "cut"
         },
         {
-          "id": "bathroom-wall-031",
-          "faceIndex": 30,
+          "id": "bathroom-wall-029",
+          "faceIndex": 28,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
             [
-              -0.964809,
+              -1.2648098,
+              -8.2893715,
+              -0.7000005
+            ],
+            [
+              -1.2648095,
+              -8.2893705,
+              -1.0000007
+            ],
+            [
+              -0.9648087,
+              -8.2893705,
+              -1.0000006
+            ],
+            [
+              -0.9648092,
+              -8.2893724,
+              -0.2000002
+            ],
+            [
+              -1.7648091,
+              -8.2893724,
+              -0.2000002
+            ],
+            [
+              -1.7648087,
+              -8.2893715,
+              -0.7000004
+            ]
+          ],
+          "polygon": [
+            [
+              -1.2648098,
+              -0.7000005
+            ],
+            [
+              -1.2648095,
+              -1.0000007
+            ],
+            [
+              -0.9648087,
+              -1.0000006
+            ],
+            [
+              -0.9648092,
+              -0.2000002
+            ],
+            [
+              -1.7648091,
+              -0.2000002
+            ],
+            [
+              -1.7648087,
+              -0.7000004
+            ]
+          ],
+          "widthMm": 800.0,
+          "heightMm": 800.0,
+          "edgeLengthsMm": [
+            300.0,
+            300.0,
+            800.0,
+            800.0,
+            500.0,
+            500.0
+          ],
+          "areaM2": 0.4900004,
+          "rectangle": false,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "bathroom-wall-029",
+            "bathroom-wall-035"
+          ],
+          "sourceFaceIndices": [
+            28,
+            34
+          ],
+          "surfaceId": "wall-07",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "bathroom-wall-032",
+          "faceIndex": 31,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.764809,
               -8.2893724,
               0.5999997
             ],
             [
-              -0.9648091,
+              -1.764809,
               -8.2893724,
               0.9000069
             ],
             [
-              -1.26481,
+              -2.4158947,
               -8.2893724,
               0.9000069
             ],
             [
-              -1.2648098,
+              -2.4158947,
               -8.2893724,
               0.5999997
             ]
           ],
           "polygon": [
             [
-              -0.964809,
+              -1.764809,
               0.5999997
             ],
             [
-              -0.9648091,
+              -1.764809,
               0.9000069
             ],
             [
-              -1.26481,
+              -2.4158947,
               0.9000069
             ],
             [
-              -1.2648098,
+              -2.4158947,
               0.5999997
             ]
           ],
-          "widthMm": 300.0,
+          "widthMm": 651.09,
           "heightMm": 300.01,
           "edgeLengthsMm": [
             300.01,
-            300.0,
+            651.09,
             300.01,
-            300.0
+            651.09
           ],
-          "areaM2": 0.0900024,
+          "areaM2": 0.1953305,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-031"
+            "bathroom-wall-032"
           ],
           "sourceFaceIndices": [
-            30
+            31
           ],
           "surfaceId": "wall-07",
           "cuttingClass": "cut"
+        },
+        {
+          "id": "bathroom-wall-034",
+          "faceIndex": 33,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.7648091,
+              -8.2893724,
+              -0.2000002
+            ],
+            [
+              -1.764809,
+              -8.2893724,
+              0.5999997
+            ],
+            [
+              -2.4158947,
+              -8.2893724,
+              0.5999997
+            ],
+            [
+              -2.415895,
+              -8.2893724,
+              -0.2000002
+            ]
+          ],
+          "polygon": [
+            [
+              -1.7648091,
+              -0.2000002
+            ],
+            [
+              -1.764809,
+              0.5999997
+            ],
+            [
+              -2.4158947,
+              0.5999997
+            ],
+            [
+              -2.415895,
+              -0.2000002
+            ]
+          ],
+          "widthMm": 651.09,
+          "heightMm": 800.0,
+          "edgeLengthsMm": [
+            800.0,
+            651.09,
+            800.0,
+            651.09
+          ],
+          "areaM2": 0.5208685,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "bathroom-wall-034"
+          ],
+          "sourceFaceIndices": [
+            33
+          ],
+          "surfaceId": "wall-07",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "bathroom-wall-036",
+          "faceIndex": 35,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.7648087,
+              -8.2893715,
+              -0.7000004
+            ],
+            [
+              -1.7648091,
+              -8.2893724,
+              -0.2000002
+            ],
+            [
+              -2.415895,
+              -8.2893724,
+              -0.2000002
+            ],
+            [
+              -2.4158945,
+              -8.2893715,
+              -0.7000005
+            ]
+          ],
+          "polygon": [
+            [
+              -1.7648087,
+              -0.7000004
+            ],
+            [
+              -1.7648091,
+              -0.2000002
+            ],
+            [
+              -2.415895,
+              -0.2000002
+            ],
+            [
+              -2.4158945,
+              -0.7000005
+            ]
+          ],
+          "widthMm": 651.09,
+          "heightMm": 500.0,
+          "edgeLengthsMm": [
+            500.0,
+            651.09,
+            500.0,
+            651.09
+          ],
+          "areaM2": 0.3255431,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "bathroom-wall-036"
+          ],
+          "sourceFaceIndices": [
+            35
+          ],
+          "surfaceId": "wall-07",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "bathroom-wall-037",
+          "faceIndex": 36,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              -0.9648092,
+              -8.2893724,
+              -0.2000002
+            ],
+            [
+              -0.964809,
+              -8.2893724,
+              0.5999997
+            ],
+            [
+              -1.764809,
+              -8.2893724,
+              0.5999997
+            ],
+            [
+              -1.7648091,
+              -8.2893724,
+              -0.2000002
+            ]
+          ],
+          "polygon": [
+            [
+              -0.9648092,
+              -0.2000002
+            ],
+            [
+              -0.964809,
+              0.5999997
+            ],
+            [
+              -1.764809,
+              0.5999997
+            ],
+            [
+              -1.7648091,
+              -0.2000002
+            ]
+          ],
+          "widthMm": 800.0,
+          "heightMm": 800.0,
+          "edgeLengthsMm": [
+            800.0,
+            800.0,
+            800.0,
+            800.0
+          ],
+          "areaM2": 0.6399999,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "bathroom-wall-037"
+          ],
+          "sourceFaceIndices": [
+            36
+          ],
+          "surfaceId": "wall-07",
+          "cuttingClass": "full"
         }
       ],
       "sourceFaces": [
         {
           "id": "bathroom-wall-001",
           "faceIndex": 0,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              -0.1648103,
+              -8.2893715,
+              0.5999995
+            ],
+            [
+              -0.1648101,
+              -8.2893724,
+              -0.2000003
+            ],
+            [
+              0.6351899,
+              -8.2893734,
+              -0.2000004
+            ],
+            [
+              0.6351901,
+              -8.2893715,
+              0.5999994
+            ]
+          ],
+          "polygon": [
+            [
+              -0.1648103,
+              0.5999995
+            ],
+            [
+              -0.1648101,
+              -0.2000003
+            ],
+            [
+              0.6351899,
+              -0.2000004
+            ],
+            [
+              0.6351901,
+              0.5999994
+            ]
+          ],
+          "widthMm": 800.0,
+          "heightMm": 800.0,
+          "edgeLengthsMm": [
+            800.0,
+            800.0,
+            800.0,
+            800.0
+          ],
+          "areaM2": 0.64,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "bathroom-wall-005",
+          "faceIndex": 4,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -12880,66 +13206,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-002",
-          "faceIndex": 1,
-          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
-          "materialIndex": 0,
-          "points": [
-            [
-              -0.1648103,
-              -8.2893715,
-              0.5999995
-            ],
-            [
-              -0.1648101,
-              -8.2893724,
-              -0.2000003
-            ],
-            [
-              0.6351899,
-              -8.2893734,
-              -0.2000004
-            ],
-            [
-              0.6351901,
-              -8.2893715,
-              0.5999994
-            ]
-          ],
-          "polygon": [
-            [
-              -0.1648103,
-              0.5999995
-            ],
-            [
-              -0.1648101,
-              -0.2000003
-            ],
-            [
-              0.6351899,
-              -0.2000004
-            ],
-            [
-              0.6351901,
-              0.5999994
-            ]
-          ],
-          "widthMm": 800.0,
-          "heightMm": 800.0,
-          "edgeLengthsMm": [
-            800.0,
-            800.0,
-            800.0,
-            800.0
-          ],
-          "areaM2": 0.64,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null
-        },
-        {
-          "id": "bathroom-wall-012",
-          "faceIndex": 11,
+          "id": "bathroom-wall-011",
+          "faceIndex": 10,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -12996,8 +13264,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-015",
-          "faceIndex": 14,
+          "id": "bathroom-wall-014",
+          "faceIndex": 13,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -13054,59 +13322,59 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-016",
-          "faceIndex": 15,
+          "id": "bathroom-wall-021",
+          "faceIndex": 20,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
             [
-              -0.9648087,
-              -8.2893705,
-              -1.0000006
-            ],
-            [
-              -0.9648092,
+              -0.964809,
               -8.2893724,
-              -0.2000002
+              0.5999997
             ],
             [
-              -1.26481,
+              -0.9648091,
               -8.2893724,
-              -0.2000002
+              0.9000069
             ],
             [
-              -1.2648091,
-              -8.2893705,
-              -1.0000006
+              -1.764809,
+              -8.2893724,
+              0.9000069
+            ],
+            [
+              -1.764809,
+              -8.2893724,
+              0.5999997
             ]
           ],
           "polygon": [
             [
-              -0.9648087,
-              -1.0000006
+              -0.964809,
+              0.5999997
             ],
             [
-              -0.9648092,
-              -0.2000002
+              -0.9648091,
+              0.9000069
             ],
             [
-              -1.26481,
-              -0.2000002
+              -1.764809,
+              0.9000069
             ],
             [
-              -1.2648091,
-              -1.0000006
+              -1.764809,
+              0.5999997
             ]
           ],
-          "widthMm": 300.0,
-          "heightMm": 800.0,
+          "widthMm": 800.0,
+          "heightMm": 300.01,
           "edgeLengthsMm": [
+            300.01,
             800.0,
-            300.0,
-            800.0,
-            300.0
+            300.01,
+            800.0
           ],
-          "areaM2": 0.2400006,
+          "areaM2": 0.2400058,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null
@@ -13114,64 +13382,6 @@
         {
           "id": "bathroom-wall-023",
           "faceIndex": 22,
-          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
-          "materialIndex": 0,
-          "points": [
-            [
-              -0.9648092,
-              -8.2893724,
-              -0.2000002
-            ],
-            [
-              -0.964809,
-              -8.2893724,
-              0.5999997
-            ],
-            [
-              -1.2648098,
-              -8.2893724,
-              0.5999997
-            ],
-            [
-              -1.26481,
-              -8.2893724,
-              -0.2000002
-            ]
-          ],
-          "polygon": [
-            [
-              -0.9648092,
-              -0.2000002
-            ],
-            [
-              -0.964809,
-              0.5999997
-            ],
-            [
-              -1.2648098,
-              0.5999997
-            ],
-            [
-              -1.26481,
-              -0.2000002
-            ]
-          ],
-          "widthMm": 300.0,
-          "heightMm": 800.0,
-          "edgeLengthsMm": [
-            800.0,
-            300.0,
-            800.0,
-            300.0
-          ],
-          "areaM2": 0.2400006,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null
-        },
-        {
-          "id": "bathroom-wall-024",
-          "faceIndex": 23,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -13228,8 +13438,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-026",
-          "faceIndex": 25,
+          "id": "bathroom-wall-024",
+          "faceIndex": 23,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -13286,59 +13496,349 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-031",
-          "faceIndex": 30,
+          "id": "bathroom-wall-029",
+          "faceIndex": 28,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
             [
-              -0.964809,
+              -0.9648087,
+              -8.2893705,
+              -1.0000006
+            ],
+            [
+              -0.9648092,
+              -8.2893724,
+              -0.2000002
+            ],
+            [
+              -1.2648098,
+              -8.2893715,
+              -0.7000005
+            ],
+            [
+              -1.2648095,
+              -8.2893705,
+              -1.0000007
+            ]
+          ],
+          "polygon": [
+            [
+              -0.9648087,
+              -1.0000006
+            ],
+            [
+              -0.9648092,
+              -0.2000002
+            ],
+            [
+              -1.2648098,
+              -0.7000005
+            ],
+            [
+              -1.2648095,
+              -1.0000007
+            ]
+          ],
+          "widthMm": 300.0,
+          "heightMm": 800.0,
+          "edgeLengthsMm": [
+            800.0,
+            583.1,
+            300.0,
+            300.0
+          ],
+          "areaM2": 0.1650006,
+          "rectangle": false,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "bathroom-wall-032",
+          "faceIndex": 31,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.764809,
               -8.2893724,
               0.5999997
             ],
             [
-              -0.9648091,
+              -1.764809,
               -8.2893724,
               0.9000069
             ],
             [
-              -1.26481,
+              -2.4158947,
               -8.2893724,
               0.9000069
             ],
             [
-              -1.2648098,
+              -2.4158947,
               -8.2893724,
               0.5999997
             ]
           ],
           "polygon": [
             [
+              -1.764809,
+              0.5999997
+            ],
+            [
+              -1.764809,
+              0.9000069
+            ],
+            [
+              -2.4158947,
+              0.9000069
+            ],
+            [
+              -2.4158947,
+              0.5999997
+            ]
+          ],
+          "widthMm": 651.09,
+          "heightMm": 300.01,
+          "edgeLengthsMm": [
+            300.01,
+            651.09,
+            300.01,
+            651.09
+          ],
+          "areaM2": 0.1953305,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "bathroom-wall-034",
+          "faceIndex": 33,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.7648091,
+              -8.2893724,
+              -0.2000002
+            ],
+            [
+              -1.764809,
+              -8.2893724,
+              0.5999997
+            ],
+            [
+              -2.4158947,
+              -8.2893724,
+              0.5999997
+            ],
+            [
+              -2.415895,
+              -8.2893724,
+              -0.2000002
+            ]
+          ],
+          "polygon": [
+            [
+              -1.7648091,
+              -0.2000002
+            ],
+            [
+              -1.764809,
+              0.5999997
+            ],
+            [
+              -2.4158947,
+              0.5999997
+            ],
+            [
+              -2.415895,
+              -0.2000002
+            ]
+          ],
+          "widthMm": 651.09,
+          "heightMm": 800.0,
+          "edgeLengthsMm": [
+            800.0,
+            651.09,
+            800.0,
+            651.09
+          ],
+          "areaM2": 0.5208685,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "bathroom-wall-035",
+          "faceIndex": 34,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.7648091,
+              -8.2893724,
+              -0.2000002
+            ],
+            [
+              -1.7648087,
+              -8.2893715,
+              -0.7000004
+            ],
+            [
+              -1.2648098,
+              -8.2893715,
+              -0.7000005
+            ],
+            [
+              -0.9648092,
+              -8.2893724,
+              -0.2000002
+            ]
+          ],
+          "polygon": [
+            [
+              -1.7648091,
+              -0.2000002
+            ],
+            [
+              -1.7648087,
+              -0.7000004
+            ],
+            [
+              -1.2648098,
+              -0.7000005
+            ],
+            [
+              -0.9648092,
+              -0.2000002
+            ]
+          ],
+          "widthMm": 800.0,
+          "heightMm": 500.0,
+          "edgeLengthsMm": [
+            500.0,
+            500.0,
+            583.1,
+            800.0
+          ],
+          "areaM2": 0.3249998,
+          "rectangle": false,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "bathroom-wall-036",
+          "faceIndex": 35,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              -1.7648087,
+              -8.2893715,
+              -0.7000004
+            ],
+            [
+              -1.7648091,
+              -8.2893724,
+              -0.2000002
+            ],
+            [
+              -2.415895,
+              -8.2893724,
+              -0.2000002
+            ],
+            [
+              -2.4158945,
+              -8.2893715,
+              -0.7000005
+            ]
+          ],
+          "polygon": [
+            [
+              -1.7648087,
+              -0.7000004
+            ],
+            [
+              -1.7648091,
+              -0.2000002
+            ],
+            [
+              -2.415895,
+              -0.2000002
+            ],
+            [
+              -2.4158945,
+              -0.7000005
+            ]
+          ],
+          "widthMm": 651.09,
+          "heightMm": 500.0,
+          "edgeLengthsMm": [
+            500.0,
+            651.09,
+            500.0,
+            651.09
+          ],
+          "areaM2": 0.3255431,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "bathroom-wall-037",
+          "faceIndex": 36,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              -0.9648092,
+              -8.2893724,
+              -0.2000002
+            ],
+            [
+              -0.964809,
+              -8.2893724,
+              0.5999997
+            ],
+            [
+              -1.764809,
+              -8.2893724,
+              0.5999997
+            ],
+            [
+              -1.7648091,
+              -8.2893724,
+              -0.2000002
+            ]
+          ],
+          "polygon": [
+            [
+              -0.9648092,
+              -0.2000002
+            ],
+            [
               -0.964809,
               0.5999997
             ],
             [
-              -0.9648091,
-              0.9000069
-            ],
-            [
-              -1.26481,
-              0.9000069
-            ],
-            [
-              -1.2648098,
+              -1.764809,
               0.5999997
+            ],
+            [
+              -1.7648091,
+              -0.2000002
             ]
           ],
-          "widthMm": 300.0,
-          "heightMm": 300.01,
+          "widthMm": 800.0,
+          "heightMm": 800.0,
           "edgeLengthsMm": [
-            300.01,
-            300.0,
-            300.01,
-            300.0
+            800.0,
+            800.0,
+            800.0,
+            800.0
           ],
-          "areaM2": 0.0900024,
+          "areaM2": 0.6399999,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null
@@ -13347,7 +13847,7 @@
       "internalWiringDiagonalRatio": 0.1,
       "id": "wall-07",
       "name": "卫生间墙面 · 800×800 · 立面 04",
-      "areaM2": 3.61001,
+      "areaM2": 5.45176,
       "flipX": true,
       "flipY": true,
       "planGroupName": "卫生间墙面 · 800×800",
@@ -13362,7 +13862,7 @@
         "X",
         "Z"
       ],
-      "planeCoordinate": -9.689371109008789,
+      "planeCoordinate": -9.68937063217163,
       "nominalMm": [
         800,
         800
@@ -13377,41 +13877,41 @@
           "points": [
             [
               0.6351897,
+              -9.6893702,
+              0.5999997
+            ],
+            [
+              0.6351897,
               -9.6893711,
               -0.2
-            ],
-            [
-              0.6351898,
-              -9.6893711,
-              -0.9999997
-            ],
-            [
-              0.43519,
-              -9.6893711,
-              -0.9999996
             ],
             [
               0.43519,
               -9.6893711,
               -0.1999999
+            ],
+            [
+              0.43519,
+              -9.6893702,
+              0.5999998
             ]
           ],
           "polygon": [
             [
               0.6351897,
+              0.5999997
+            ],
+            [
+              0.6351897,
               -0.2
-            ],
-            [
-              0.6351898,
-              -0.9999997
-            ],
-            [
-              0.43519,
-              -0.9999996
             ],
             [
               0.43519,
               -0.1999999
+            ],
+            [
+              0.43519,
+              0.5999998
             ]
           ],
           "widthMm": 200.0,
@@ -13436,74 +13936,8 @@
           "cuttingClass": "cut"
         },
         {
-          "id": "bathroom-wall-008",
-          "faceIndex": 7,
-          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.6351897,
-              -9.6893702,
-              0.5999997
-            ],
-            [
-              0.6351897,
-              -9.6893711,
-              -0.2
-            ],
-            [
-              0.43519,
-              -9.6893711,
-              -0.1999999
-            ],
-            [
-              0.43519,
-              -9.6893702,
-              0.5999998
-            ]
-          ],
-          "polygon": [
-            [
-              0.6351897,
-              0.5999997
-            ],
-            [
-              0.6351897,
-              -0.2
-            ],
-            [
-              0.43519,
-              -0.1999999
-            ],
-            [
-              0.43519,
-              0.5999998
-            ]
-          ],
-          "widthMm": 200.0,
-          "heightMm": 800.0,
-          "edgeLengthsMm": [
-            800.0,
-            200.0,
-            800.0,
-            200.0
-          ],
-          "areaM2": 0.1599997,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "bathroom-wall-008"
-          ],
-          "sourceFaceIndices": [
-            7
-          ],
-          "surfaceId": "wall-08",
-          "cuttingClass": "cut"
-        },
-        {
-          "id": "bathroom-wall-011",
-          "faceIndex": 10,
+          "id": "bathroom-wall-010",
+          "faceIndex": 9,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -13559,10 +13993,76 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-011"
+            "bathroom-wall-010"
           ],
           "sourceFaceIndices": [
-            10
+            9
+          ],
+          "surfaceId": "wall-08",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "bathroom-wall-012",
+          "faceIndex": 11,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              0.6351897,
+              -9.6893711,
+              -0.2
+            ],
+            [
+              0.6351898,
+              -9.6893711,
+              -0.9999997
+            ],
+            [
+              0.43519,
+              -9.6893711,
+              -0.9999996
+            ],
+            [
+              0.43519,
+              -9.6893711,
+              -0.1999999
+            ]
+          ],
+          "polygon": [
+            [
+              0.6351897,
+              -0.2
+            ],
+            [
+              0.6351898,
+              -0.9999997
+            ],
+            [
+              0.43519,
+              -0.9999996
+            ],
+            [
+              0.43519,
+              -0.1999999
+            ]
+          ],
+          "widthMm": 200.0,
+          "heightMm": 800.0,
+          "edgeLengthsMm": [
+            800.0,
+            200.0,
+            800.0,
+            200.0
+          ],
+          "areaM2": 0.1599997,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "bathroom-wall-012"
+          ],
+          "sourceFaceIndices": [
+            11
           ],
           "surfaceId": "wall-08",
           "cuttingClass": "cut"
@@ -13577,64 +14077,6 @@
           "points": [
             [
               0.6351897,
-              -9.6893711,
-              -0.2
-            ],
-            [
-              0.6351898,
-              -9.6893711,
-              -0.9999997
-            ],
-            [
-              0.43519,
-              -9.6893711,
-              -0.9999996
-            ],
-            [
-              0.43519,
-              -9.6893711,
-              -0.1999999
-            ]
-          ],
-          "polygon": [
-            [
-              0.6351897,
-              -0.2
-            ],
-            [
-              0.6351898,
-              -0.9999997
-            ],
-            [
-              0.43519,
-              -0.9999996
-            ],
-            [
-              0.43519,
-              -0.1999999
-            ]
-          ],
-          "widthMm": 200.0,
-          "heightMm": 800.0,
-          "edgeLengthsMm": [
-            800.0,
-            200.0,
-            800.0,
-            200.0
-          ],
-          "areaM2": 0.1599997,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null
-        },
-        {
-          "id": "bathroom-wall-008",
-          "faceIndex": 7,
-          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.6351897,
               -9.6893702,
               0.5999997
             ],
@@ -13686,8 +14128,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-011",
-          "faceIndex": 10,
+          "id": "bathroom-wall-010",
+          "faceIndex": 9,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -13739,6 +14181,64 @@
             200.0
           ],
           "areaM2": 0.0600014,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "bathroom-wall-012",
+          "faceIndex": 11,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              0.6351897,
+              -9.6893711,
+              -0.2
+            ],
+            [
+              0.6351898,
+              -9.6893711,
+              -0.9999997
+            ],
+            [
+              0.43519,
+              -9.6893711,
+              -0.9999996
+            ],
+            [
+              0.43519,
+              -9.6893711,
+              -0.1999999
+            ]
+          ],
+          "polygon": [
+            [
+              0.6351897,
+              -0.2
+            ],
+            [
+              0.6351898,
+              -0.9999997
+            ],
+            [
+              0.43519,
+              -0.9999996
+            ],
+            [
+              0.43519,
+              -0.1999999
+            ]
+          ],
+          "widthMm": 200.0,
+          "heightMm": 800.0,
+          "edgeLengthsMm": [
+            800.0,
+            200.0,
+            800.0,
+            200.0
+          ],
+          "areaM2": 0.1599997,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null
@@ -13762,7 +14262,7 @@
         "X",
         "Z"
       ],
-      "planeCoordinate": -9.889370679855347,
+      "planeCoordinate": -9.889370441436768,
       "nominalMm": [
         800,
         800
@@ -13772,72 +14272,6 @@
         {
           "id": "bathroom-wall-013",
           "faceIndex": 12,
-          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
-          "materialIndex": 0,
-          "points": [
-            [
-              -0.1648103,
-              -9.88937,
-              -0.2
-            ],
-            [
-              -0.1648103,
-              -9.8893709,
-              -1.0000005
-            ],
-            [
-              -0.9648088,
-              -9.8893709,
-              -1.0000006
-            ],
-            [
-              -0.9648088,
-              -9.8893709,
-              -0.2
-            ]
-          ],
-          "polygon": [
-            [
-              -0.1648103,
-              -0.2
-            ],
-            [
-              -0.1648103,
-              -1.0000005
-            ],
-            [
-              -0.9648088,
-              -1.0000006
-            ],
-            [
-              -0.9648088,
-              -0.2
-            ]
-          ],
-          "widthMm": 800.0,
-          "heightMm": 800.0,
-          "edgeLengthsMm": [
-            800.0,
-            800.0,
-            800.0,
-            800.0
-          ],
-          "areaM2": 0.6399992,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "bathroom-wall-013"
-          ],
-          "sourceFaceIndices": [
-            12
-          ],
-          "surfaceId": "wall-09",
-          "cuttingClass": "full"
-        },
-        {
-          "id": "bathroom-wall-014",
-          "faceIndex": 13,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -13893,17 +14327,83 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-014"
+            "bathroom-wall-013"
           ],
           "sourceFaceIndices": [
-            13
+            12
           ],
           "surfaceId": "wall-09",
           "cuttingClass": "cut"
         },
         {
-          "id": "bathroom-wall-027",
-          "faceIndex": 26,
+          "id": "bathroom-wall-016",
+          "faceIndex": 15,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              -0.1648103,
+              -9.88937,
+              -0.2
+            ],
+            [
+              -0.1648103,
+              -9.8893709,
+              -1.0000005
+            ],
+            [
+              -0.9648088,
+              -9.8893709,
+              -1.0000006
+            ],
+            [
+              -0.9648088,
+              -9.8893709,
+              -0.2
+            ]
+          ],
+          "polygon": [
+            [
+              -0.1648103,
+              -0.2
+            ],
+            [
+              -0.1648103,
+              -1.0000005
+            ],
+            [
+              -0.9648088,
+              -1.0000006
+            ],
+            [
+              -0.9648088,
+              -0.2
+            ]
+          ],
+          "widthMm": 800.0,
+          "heightMm": 800.0,
+          "edgeLengthsMm": [
+            800.0,
+            800.0,
+            800.0,
+            800.0
+          ],
+          "areaM2": 0.6399992,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "bathroom-wall-016"
+          ],
+          "sourceFaceIndices": [
+            15
+          ],
+          "surfaceId": "wall-09",
+          "cuttingClass": "full"
+        },
+        {
+          "id": "bathroom-wall-025",
+          "faceIndex": 24,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -13959,83 +14459,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-027"
+            "bathroom-wall-025"
           ],
           "sourceFaceIndices": [
-            26
+            24
           ],
           "surfaceId": "wall-09",
           "cuttingClass": "cut"
         },
         {
-          "id": "bathroom-wall-028",
-          "faceIndex": 27,
-          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.4351902,
-              -9.88937,
-              -0.2000001
-            ],
-            [
-              0.4351902,
-              -9.88937,
-              -0.9999999
-            ],
-            [
-              -0.1648103,
-              -9.8893709,
-              -1.0000005
-            ],
-            [
-              -0.1648103,
-              -9.88937,
-              -0.2
-            ]
-          ],
-          "polygon": [
-            [
-              0.4351902,
-              -0.2000001
-            ],
-            [
-              0.4351902,
-              -0.9999999
-            ],
-            [
-              -0.1648103,
-              -1.0000005
-            ],
-            [
-              -0.1648103,
-              -0.2
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 800.0,
-          "edgeLengthsMm": [
-            800.0,
-            600.0,
-            800.0,
-            600.0
-          ],
-          "areaM2": 0.4800004,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null,
-          "sourceFaceIds": [
-            "bathroom-wall-028"
-          ],
-          "sourceFaceIndices": [
-            27
-          ],
-          "surfaceId": "wall-09",
-          "cuttingClass": "cut"
-        },
-        {
-          "id": "bathroom-wall-029",
-          "faceIndex": 28,
+          "id": "bathroom-wall-027",
+          "faceIndex": 26,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -14091,17 +14525,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-029"
+            "bathroom-wall-027"
           ],
           "sourceFaceIndices": [
-            28
+            26
           ],
           "surfaceId": "wall-09",
           "cuttingClass": "cut"
         },
         {
-          "id": "bathroom-wall-030",
-          "faceIndex": 29,
+          "id": "bathroom-wall-028",
+          "faceIndex": 27,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -14167,17 +14601,17 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-030"
+            "bathroom-wall-028"
           ],
           "sourceFaceIndices": [
-            29
+            27
           ],
           "surfaceId": "wall-09",
           "cuttingClass": "cut"
         },
         {
-          "id": "bathroom-wall-032",
-          "faceIndex": 31,
+          "id": "bathroom-wall-030",
+          "faceIndex": 29,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -14233,10 +14667,76 @@
           "oversize": false,
           "heightMmFromOrigin": null,
           "sourceFaceIds": [
-            "bathroom-wall-032"
+            "bathroom-wall-030"
           ],
           "sourceFaceIndices": [
-            31
+            29
+          ],
+          "surfaceId": "wall-09",
+          "cuttingClass": "cut"
+        },
+        {
+          "id": "bathroom-wall-031",
+          "faceIndex": 30,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              0.4351902,
+              -9.88937,
+              -0.2000001
+            ],
+            [
+              0.4351902,
+              -9.88937,
+              -0.9999999
+            ],
+            [
+              -0.1648103,
+              -9.8893709,
+              -1.0000005
+            ],
+            [
+              -0.1648103,
+              -9.88937,
+              -0.2
+            ]
+          ],
+          "polygon": [
+            [
+              0.4351902,
+              -0.2000001
+            ],
+            [
+              0.4351902,
+              -0.9999999
+            ],
+            [
+              -0.1648103,
+              -1.0000005
+            ],
+            [
+              -0.1648103,
+              -0.2
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 800.0,
+          "edgeLengthsMm": [
+            800.0,
+            600.0,
+            800.0,
+            600.0
+          ],
+          "areaM2": 0.4800004,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null,
+          "sourceFaceIds": [
+            "bathroom-wall-031"
+          ],
+          "sourceFaceIndices": [
+            30
           ],
           "surfaceId": "wall-09",
           "cuttingClass": "cut"
@@ -14316,64 +14816,6 @@
           "materialIndex": 0,
           "points": [
             [
-              -0.1648103,
-              -9.88937,
-              -0.2
-            ],
-            [
-              -0.1648103,
-              -9.8893709,
-              -1.0000005
-            ],
-            [
-              -0.9648088,
-              -9.8893709,
-              -1.0000006
-            ],
-            [
-              -0.9648088,
-              -9.8893709,
-              -0.2
-            ]
-          ],
-          "polygon": [
-            [
-              -0.1648103,
-              -0.2
-            ],
-            [
-              -0.1648103,
-              -1.0000005
-            ],
-            [
-              -0.9648088,
-              -1.0000006
-            ],
-            [
-              -0.9648088,
-              -0.2
-            ]
-          ],
-          "widthMm": 800.0,
-          "heightMm": 800.0,
-          "edgeLengthsMm": [
-            800.0,
-            800.0,
-            800.0,
-            800.0
-          ],
-          "areaM2": 0.6399992,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null
-        },
-        {
-          "id": "bathroom-wall-014",
-          "faceIndex": 13,
-          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
-          "materialIndex": 0,
-          "points": [
-            [
               -0.1648102,
               -9.88937,
               0.9000071
@@ -14426,8 +14868,66 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-027",
-          "faceIndex": 26,
+          "id": "bathroom-wall-016",
+          "faceIndex": 15,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              -0.1648103,
+              -9.88937,
+              -0.2
+            ],
+            [
+              -0.1648103,
+              -9.8893709,
+              -1.0000005
+            ],
+            [
+              -0.9648088,
+              -9.8893709,
+              -1.0000006
+            ],
+            [
+              -0.9648088,
+              -9.8893709,
+              -0.2
+            ]
+          ],
+          "polygon": [
+            [
+              -0.1648103,
+              -0.2
+            ],
+            [
+              -0.1648103,
+              -1.0000005
+            ],
+            [
+              -0.9648088,
+              -1.0000006
+            ],
+            [
+              -0.9648088,
+              -0.2
+            ]
+          ],
+          "widthMm": 800.0,
+          "heightMm": 800.0,
+          "edgeLengthsMm": [
+            800.0,
+            800.0,
+            800.0,
+            800.0
+          ],
+          "areaM2": 0.6399992,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "bathroom-wall-025",
+          "faceIndex": 24,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -14484,66 +14984,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-028",
-          "faceIndex": 27,
-          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
-          "materialIndex": 0,
-          "points": [
-            [
-              0.4351902,
-              -9.88937,
-              -0.2000001
-            ],
-            [
-              0.4351902,
-              -9.88937,
-              -0.9999999
-            ],
-            [
-              -0.1648103,
-              -9.8893709,
-              -1.0000005
-            ],
-            [
-              -0.1648103,
-              -9.88937,
-              -0.2
-            ]
-          ],
-          "polygon": [
-            [
-              0.4351902,
-              -0.2000001
-            ],
-            [
-              0.4351902,
-              -0.9999999
-            ],
-            [
-              -0.1648103,
-              -1.0000005
-            ],
-            [
-              -0.1648103,
-              -0.2
-            ]
-          ],
-          "widthMm": 600.0,
-          "heightMm": 800.0,
-          "edgeLengthsMm": [
-            800.0,
-            600.0,
-            800.0,
-            600.0
-          ],
-          "areaM2": 0.4800004,
-          "rectangle": true,
-          "oversize": false,
-          "heightMmFromOrigin": null
-        },
-        {
-          "id": "bathroom-wall-029",
-          "faceIndex": 28,
+          "id": "bathroom-wall-027",
+          "faceIndex": 26,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -14600,8 +15042,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-030",
-          "faceIndex": 29,
+          "id": "bathroom-wall-028",
+          "faceIndex": 27,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -14668,8 +15110,8 @@
           "heightMmFromOrigin": null
         },
         {
-          "id": "bathroom-wall-032",
-          "faceIndex": 31,
+          "id": "bathroom-wall-030",
+          "faceIndex": 29,
           "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
           "materialIndex": 0,
           "points": [
@@ -14721,6 +15163,64 @@
             300.0
           ],
           "areaM2": 0.2370007,
+          "rectangle": true,
+          "oversize": false,
+          "heightMmFromOrigin": null
+        },
+        {
+          "id": "bathroom-wall-031",
+          "faceIndex": 30,
+          "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
+          "materialIndex": 0,
+          "points": [
+            [
+              0.4351902,
+              -9.88937,
+              -0.2000001
+            ],
+            [
+              0.4351902,
+              -9.88937,
+              -0.9999999
+            ],
+            [
+              -0.1648103,
+              -9.8893709,
+              -1.0000005
+            ],
+            [
+              -0.1648103,
+              -9.88937,
+              -0.2
+            ]
+          ],
+          "polygon": [
+            [
+              0.4351902,
+              -0.2000001
+            ],
+            [
+              0.4351902,
+              -0.9999999
+            ],
+            [
+              -0.1648103,
+              -1.0000005
+            ],
+            [
+              -0.1648103,
+              -0.2
+            ]
+          ],
+          "widthMm": 600.0,
+          "heightMm": 800.0,
+          "edgeLengthsMm": [
+            800.0,
+            600.0,
+            800.0,
+            600.0
+          ],
+          "areaM2": 0.4800004,
           "rectangle": true,
           "oversize": false,
           "heightMmFromOrigin": null
@@ -21939,9 +22439,9 @@
   ],
   "checks": {
     "rulerCount": 13,
-    "faceCount": 140,
-    "sourceFaceCount": 149,
-    "hiddenTopologySeams": 9,
+    "faceCount": 143,
+    "sourceFaceCount": 153,
+    "hiddenTopologySeams": 10,
     "oversizeCount": 0,
     "specialHandlingCount": 0,
     "issues": []
@@ -22235,9 +22735,9 @@
       "name": "卫生间墙面",
       "sourceObject": "一楼卫生间墙面铺贴区域排版800x800",
       "color": "#27a396",
-      "areaM2": 11.1741939,
+      "areaM2": 13.0159385,
       "horizontalAreaM2": 0.0,
-      "verticalAreaM2": 11.1741939,
+      "verticalAreaM2": 13.0159385,
       "positions": [
         [
           -0.9648088,
@@ -22247,11 +22747,6 @@
         [
           -1.2648096,
           -9.0893717,
-          -1.0000006
-        ],
-        [
-          -1.2648091,
-          -8.2893705,
           -1.0000006
         ],
         [
@@ -22430,12 +22925,12 @@
           0.5999997
         ],
         [
-          -1.26481,
+          -1.7648091,
           -8.2893724,
           -0.2000002
         ],
         [
-          -1.2648098,
+          -1.764809,
           -8.2893724,
           0.5999997
         ],
@@ -22485,7 +22980,7 @@
           0.9000069
         ],
         [
-          -1.26481,
+          -1.764809,
           -8.2893724,
           0.9000069
         ],
@@ -22493,216 +22988,275 @@
           -1.2648097,
           -9.8893709,
           0.5899998
+        ],
+        [
+          -2.415895,
+          -8.2893724,
+          -0.2000002
+        ],
+        [
+          -2.4158947,
+          -8.2893724,
+          0.5999997
+        ],
+        [
+          -2.4158947,
+          -8.2893724,
+          0.9000069
+        ],
+        [
+          -1.7648087,
+          -8.2893715,
+          -0.7000004
+        ],
+        [
+          -2.4158945,
+          -8.2893715,
+          -0.7000005
+        ],
+        [
+          -1.2648095,
+          -8.2893705,
+          -1.0000007
+        ],
+        [
+          -1.2648098,
+          -8.2893715,
+          -0.7000005
         ]
       ],
       "indices": [
+        20,
+        6,
+        9,
+        20,
+        9,
+        5,
+        5,
+        9,
         7,
         5,
-        4,
-        7,
-        4,
-        10,
-        21,
         7,
         10,
-        21,
-        10,
-        6,
-        6,
-        10,
-        8,
-        6,
-        8,
-        11,
-        44,
-        6,
-        11,
-        44,
-        11,
-        47,
-        19,
-        18,
-        11,
-        19,
-        11,
-        8,
-        15,
-        16,
-        14,
-        15,
-        14,
-        13,
-        19,
-        12,
-        16,
-        19,
-        16,
-        15,
-        18,
-        19,
-        15,
-        18,
-        15,
-        17,
-        17,
-        15,
-        13,
-        17,
-        13,
-        20,
-        47,
-        11,
-        18,
-        47,
-        18,
-        46,
-        46,
-        18,
-        17,
-        46,
-        17,
-        45,
         43,
-        21,
-        6,
+        5,
+        10,
         43,
-        6,
-        44,
-        40,
-        26,
-        0,
-        40,
-        0,
-        23,
-        42,
-        41,
-        22,
-        42,
-        22,
-        28,
-        21,
-        37,
-        36,
-        21,
-        36,
-        7,
-        35,
-        36,
-        38,
-        35,
-        38,
-        2,
-        45,
+        10,
+        46,
+        18,
         17,
-        20,
-        45,
-        20,
-        27,
-        8,
-        9,
-        12,
-        8,
-        12,
-        19,
-        24,
+        10,
+        18,
+        10,
+        7,
+        6,
+        4,
         3,
+        6,
+        3,
+        9,
+        14,
+        15,
+        13,
+        14,
+        13,
+        12,
+        17,
+        18,
+        14,
+        17,
+        14,
+        16,
+        16,
+        14,
+        12,
+        16,
+        12,
+        19,
+        46,
+        10,
+        17,
+        46,
+        17,
+        45,
+        45,
+        17,
+        16,
+        45,
+        16,
+        44,
+        42,
+        20,
+        5,
+        42,
+        5,
+        43,
+        18,
+        11,
+        15,
+        18,
+        15,
+        14,
+        41,
+        40,
+        21,
+        41,
+        21,
+        27,
+        20,
+        36,
+        35,
+        20,
+        35,
+        6,
+        44,
+        16,
+        19,
+        44,
+        19,
+        26,
+        39,
+        25,
+        0,
+        39,
+        0,
+        22,
+        7,
+        8,
+        11,
+        7,
+        11,
+        18,
+        23,
+        2,
         1,
-        24,
-        1,
-        30,
-        30,
+        23,
         1,
         29,
-        30,
         29,
-        31,
-        30,
-        31,
-        34,
-        30,
-        34,
-        33,
-        24,
         30,
         33,
-        24,
+        29,
         33,
         32,
+        23,
+        29,
+        32,
+        23,
+        32,
+        31,
         36,
-        37,
-        39,
+        47,
+        48,
         36,
-        39,
+        48,
         38,
-        7,
-        36,
+        29,
+        1,
+        28,
+        29,
+        28,
+        30,
+        6,
         35,
-        7,
-        35,
-        5,
-        10,
+        34,
+        6,
+        34,
         4,
+        42,
+        47,
+        36,
+        42,
+        36,
+        20,
+        26,
+        19,
+        40,
+        26,
+        40,
+        41,
         9,
-        10,
+        3,
+        8,
         9,
         8,
-        43,
-        48,
-        37,
-        43,
-        37,
-        21,
-        27,
-        20,
-        41,
-        27,
-        41,
-        42,
-        13,
-        14,
-        26,
-        13,
-        26,
-        40,
-        20,
-        13,
-        40,
-        20,
-        40,
-        41,
-        40,
-        23,
-        25,
-        25,
-        22,
-        41,
-        25,
-        41,
-        40,
-        37,
-        48,
-        49,
-        37,
-        49,
+        7,
+        19,
+        12,
         39,
+        19,
+        39,
+        40,
+        39,
+        22,
         24,
-        50,
-        25,
         24,
+        21,
+        40,
+        24,
+        40,
+        39,
+        34,
+        35,
+        56,
+        34,
+        56,
+        55,
+        23,
+        49,
+        24,
+        23,
+        24,
+        22,
+        12,
+        13,
         25,
+        12,
+        25,
+        39,
+        38,
+        48,
+        52,
+        38,
+        52,
+        51,
+        0,
+        2,
         23,
         0,
-        3,
-        24,
-        0,
-        24,
-        23
+        23,
+        22,
+        37,
+        38,
+        51,
+        37,
+        51,
+        50,
+        37,
+        53,
+        56,
+        37,
+        56,
+        35,
+        53,
+        37,
+        50,
+        53,
+        50,
+        54,
+        35,
+        36,
+        38,
+        35,
+        38,
+        37
       ],
       "anchors": [
         [
-          -0.4314765,
+          -0.6981429,
           -8.2893715,
-          0.0666663
+          0.333333
         ],
         [
           -0.6981427,
