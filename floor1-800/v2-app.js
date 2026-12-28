@@ -1,22 +1,22 @@
-import {syncDisplayControls,isWallObject} from './display-controls.js?v=1.37';
-import {loadCompressedGltf} from './model-loader.js?v=1.37';
-import {createSocketOutline} from './socket-outline.js?v=1.37';
-import {isSocketObject,socketEdgeStyle} from './socket-highlight.js?v=1.37';
+import {syncDisplayControls,isWallObject} from './display-controls.js?v=1.38';
+import {loadCompressedGltf} from './model-loader.js?v=1.38';
+import {createSocketOutline} from './socket-outline.js?v=1.38';
+import {isSocketObject,socketEdgeStyle} from './socket-highlight.js?v=1.38';
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
-import {bindTapToZoom,tapFocusFrame} from './tap-zoom.js?v=1.37';
-import {mm,areaM2,drawingBounds,scheduleCsv,dimensionVisible,validateSection} from './v2-math.js?v=1.37';
-import {tileSurfaceEdges,keepTileEdge,mergeTileFacesForDisplay} from './tile-edges.js?v=1.37';
-import {dedupeTopViewDimensions} from './scene-math.js?v=1.37';
-import {surfaceDepth,outlineMaterial,fitDepthRange} from './render-depth.js?v=1.37';
-import {tilePresentation,TILE_FOCUS_OBJECT} from './tile-presentation.js?v=1.37';
-import {tileUV,hatchTexture,gradientTexture,CEILING_COLORS} from './tile-gradient.js?v=1.37';
-import {cabinetMaterial,studioEnvironment} from './cabinet-materials.js?v=1.37';
-import {cuttingOutline,stockRemainderPath} from './cutting-geometry.js?v=1.37';
+import {bindTapToZoom,tapFocusFrame} from './tap-zoom.js?v=1.38';
+import {mm,areaM2,drawingBounds,scheduleCsv,dimensionVisible,validateSection} from './v2-math.js?v=1.38';
+import {tileSurfaceEdges,keepTileEdge,mergeTileFacesForDisplay} from './tile-edges.js?v=1.38';
+import {dedupeTopViewDimensions} from './scene-math.js?v=1.38';
+import {surfaceDepth,outlineMaterial,fitDepthRange} from './render-depth.js?v=1.38';
+import {tilePresentation,TILE_FOCUS_OBJECT} from './tile-presentation.js?v=1.38';
+import {tileUV,hatchTexture,gradientTexture,CEILING_COLORS} from './tile-gradient.js?v=1.38';
+import {cabinetMaterial,studioEnvironment} from './cabinet-materials.js?v=1.38';
+import {cuttingOutline,stockRemainderPath} from './cutting-geometry.js?v=1.38';
 
 const $=s=>document.querySelector(s), ns='http://www.w3.org/2000/svg';
-const releaseVersion='1.37';
+const releaseVersion='1.38';
 const isHostedRelease=document.documentElement.dataset.release==='github'||/(?:^|\.)github\.io$/i.test(location.hostname);
 document.documentElement.classList.toggle('github-release',isHostedRelease);
 const state={section:1,hardVisible:true,hardDimensions:true,cabinetVisible:false,wallCabinetVisible:false,cabinetDimensions:false,wallCabinetDimensions:false,cabinetDoorsVisible:false,wallCabinetDoorsVisible:false,cabinetTransparency:70,floor2HardVisible:true,floor2SoftVisible:false,floor2Transparency:0,floor2TileType:'1200',view:'3d',perspectivePreset:null,direction:'front',edges:true,socketHighlights:{1:false,3:true},dimensions:true,tileFocus:true,tileOverlayVisible:false,tilingAreasVisible:false,ceilingVisible:false,contextTransparency:0,baseTransparency:0,tileTransparency:0,selectedRuler:null,selectedTile:null,surface:null};
@@ -202,12 +202,13 @@ function syncLayers(){
   $('#layers').dataset.empty=String(!groups.some(g=>state[g.model])&&!state.dimensions&&!state.socketHighlights[1]&&!state.tileOverlayVisible&&!state.ceilingVisible&&!state.tilingAreasVisible);
 }
 function showGroup(index,solo){
-  activeGroup=index;
+  if(index>=0)activeGroup=index;
   groups.forEach((g,i)=>{
     state[g.dim]=i===index;
     if(solo||i===index)state[g.model]=i===index;
   });
   if(solo){
+    state.socketHighlights[1]=false;
     state.tileOverlayVisible=state.ceilingVisible=state.tilingAreasVisible=false;
     $('#tiling-area-toggle').checked=false;
   }
@@ -252,6 +253,33 @@ function bindLayers(){
     tab.onclick=()=>{activeGroup=i;renderRulerTable();};
     $('#group-tabs').append(tab);
   });
+  for(const [name,id] of [['插座位置','socket-highlight-toggle'],['瓷砖','tile-overlay-toggle']]){
+    const tiles=id==='tile-overlay-toggle';
+    const row=document.createElement('div');
+    row.className='layer-row '+(tiles?'tiles-row':'sockets-row');
+    row.innerHTML='<strong>'+name+'</strong>';
+    for(const [control,title] of [[id,'显示'],[tiles?'tiling-area-toggle':null,'面积'],[null]]){
+      const label=document.createElement('label');
+      if(control){
+        const input=$('#'+control);
+        input.closest('label').remove();
+        input.setAttribute('aria-label',name+title);
+        label.append(input,title);
+      }else label.textContent='—';
+      row.append(label);
+    }
+    const solo=document.createElement('button');
+    solo.textContent='单看';
+    solo.setAttribute('aria-label','单看'+name);
+    solo.onclick=()=>{
+      showGroup(-1,true);
+      if(tiles)state.tileOverlayVisible=true;
+      else state.socketHighlights[1]=true;
+      refresh();
+    };
+    row.append(solo);
+    $('#layers').append(row);
+  }
 }
 
 
@@ -508,7 +536,7 @@ function frameCamera(){
     }
     for(const mesh of tileRoot.children)if(mesh.visible){const p=mesh.geometry.attributes.position;for(let i=0;i<p.count;i++){const v=new THREE.Vector3().fromBufferAttribute(p,i);fitPoints.push(v);box.expandByPoint(v);}}
   }
-  if(state.view!=='3d'){box.makeEmpty();for(const entry of meshEntries)if(entry.mesh.visible)box.union(new THREE.Box3().setFromObject(entry.mesh));}
+  if(state.view!=='3d'){box.makeEmpty();for(const mesh of tileRoot.children)if(mesh.visible)box.expandByObject(mesh);for(const entry of meshEntries)if(entry.mesh.visible)box.union(new THREE.Box3().setFromObject(entry.mesh));}
   if((state.section>1||state.dimensions))for(const d of visibleDimensions().filter(d=>dimensionVisible(d,state.view,state.direction)))for(const p of d.endpoints){const v=toThree(p);box.expandByPoint(v);fitPoints.push(v);}
   if(box.isEmpty())box.copy(modelBounds);const target=box.getCenter(new THREE.Vector3()),size=box.getSize(new THREE.Vector3()),dir=viewDirection();camera=state.view==='3d'?perspective:ortho;controls.object=camera;camera.zoom=1;
   camera.up.set(0,1,0);if(state.view==='top')camera.up.set(0,0,-1);
@@ -819,7 +847,7 @@ function setSection(section){
   $('#surface-select').hidden=section===3;
   $('.tile-type-switch').hidden=section!==3;
   document.querySelectorAll('button[data-section]').forEach(button=>{const active=Number(button.dataset.section)===section;button.classList.toggle('active',active);if(active)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');});
-  document.title=`O.家庭装修 V.1.37 · ${section===1?'一楼硬装':section===2?'厨房橱柜、吊柜':'二楼硬装'}`;
+  document.title=`O.家庭装修 V.1.38 · ${section===1?'一楼硬装':section===2?'厨房橱柜、吊柜':'二楼硬装'}`;
   $('#layout').hidden=section===2;document.querySelector('nav a[href="#layout"]').hidden=section===2;$('#original-cutting').hidden=section===2;
   if(section===3)selectFloor2TileType('1200');else if(section===1)selectSurface('floor');
   $('#layout-title').textContent=section===3?`二楼瓷砖铺贴平面图 · ${floor2TileLabel(state.floor2TileType)}`:'铺贴排版平面图';$('#layout .section-heading .eyebrow').textContent=section===3?'03 / 独立排版图':'02 / 独立排版图';
@@ -829,7 +857,7 @@ function setSection(section){
   $('#measurement-title').textContent=section===1?'硬装尺寸':section===2?'橱柜吊柜尺寸':'二楼尺寸';
   $('#measurements .section-description').textContent=section===3&&!data.floor2Dimensions?.length?'二楼集合中没有单独的尺寸标尺。':`以下为源工程中的${sectionLabel}标尺；点击一行在模型中高亮。顶视只显示 X、Y 方向且不小于 100 mm 的尺寸。`;
   $('#model-canvas').setAttribute('aria-label',section===1?'一楼硬装三维视图':section===2?'橱柜吊柜区与一楼硬装三维视图':'二楼模型三维视图');
-  document.querySelector('.site-footer>span').textContent='O.家庭装修 / 一楼专用版 · V.1.37';
+  document.querySelector('.site-footer>span').textContent='O.家庭装修 / 一楼专用版 · V.1.38';
   const url=new URL(location);if(section===1)url.searchParams.delete('section');else url.searchParams.set('section',section);history.replaceState(null,'',url);
   applyPresentation();renderModelLabels();renderRulerTable();frameCamera();updateThumbnail();
 }
@@ -842,7 +870,7 @@ function bindEvents(){
   $('#ceiling-toggle').addEventListener('change',event=>{state.ceilingVisible=event.target.checked;applyPresentation();});
   $('#context-transparency').addEventListener('input',e=>{if(state.section===3)state.floor2Transparency=Number(e.target.value);else if(state.section===2)state.baseTransparency=Number(e.target.value);else state.contextTransparency=Number(e.target.value);applyPresentation();});
   document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.view)));$('#camera-preset-toggle').addEventListener('click',setPerspectiveView);$('#camera-preset-2-toggle').addEventListener('click',setPerspectiveView2);
-$('#edges-toggle').addEventListener('change',event=>{state.edges=event.target.checked;applyPresentation();});$('#tile-overlay-toggle').addEventListener('change',event=>{state.tileOverlayVisible=event.target.checked;applyPresentation();});$('#tiling-area-toggle').addEventListener('change',event=>{state.tilingAreasVisible=event.target.checked;setTilingAreasVisibility();});$('#dimension-toggle').addEventListener('change',e=>{state.dimensions=e.target.checked;renderModelLabels();});$('#reset-camera').addEventListener('click',frameCamera);$('#retry').addEventListener('click',()=>location.reload());
+$('#edges-toggle').addEventListener('change',event=>{state.edges=event.target.checked;applyPresentation();});$('#tile-overlay-toggle').addEventListener('change',event=>{state.tileOverlayVisible=event.target.checked;applyPresentation();frameCamera();});$('#tiling-area-toggle').addEventListener('change',event=>{state.tilingAreasVisible=event.target.checked;applyPresentation();});$('#dimension-toggle').addEventListener('change',e=>{state.dimensions=e.target.checked;renderModelLabels();});$('#reset-camera').addEventListener('click',frameCamera);$('#retry').addEventListener('click',()=>location.reload());
   $('#surface-select').addEventListener('change',e=>selectSurface(e.target.value));$('#tile-search').addEventListener('input',renderTileTable);$('#tile-label-toggle').addEventListener('change',updateDrawingLabels);
   document.querySelectorAll('[data-tile-type]').forEach(button=>button.addEventListener('click',()=>selectFloor2TileType(button.dataset.tileType)));
   $('#drawing-in').addEventListener('click',()=>zoomDrawing(.8));$('#drawing-out').addEventListener('click',()=>zoomDrawing(1.26));$('#drawing-reset').addEventListener('click',()=>{drawView={...initialDrawView};setDrawingView();});
